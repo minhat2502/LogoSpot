@@ -1,0 +1,7 @@
+{
+  "archive": "D:\\IUH\\TGMT\\Đồ án\\training\\logospot_v6\\08_v6_1_E6_E7_test_SAHI\\ket_qua_val\\yolo26s_1280_e7_seed2026.zip",
+  "archive_member": "logospot_v6_baselines/yolo26s_v6_1_img1280_b16_sc0.7_E5_combo_E6nwd_w0.5_C32_BS493_seed2026_full_20261109_064338/fit/weights/best.pt",
+  "checkpoint": "D:\\IUH\\TGMT\\Đồ án\\training\\logospot_v6\\08_v6_1_E6_E7_test_SAHI\\checkpoint_prototype\\e7_seed2026_best.pt",
+  "size_bytes": 20497093,
+  "sha256": "98ab54dc3de2800f97aef354b54209bdca8df72b671d9c5027466e49d7e0cdf4"
+}

@@ -1,0 +1,200 @@
+{
+  "analysis": "Phân tích độ nhạy hậu nghiệm theo số hộp bị sót",
+  "interpretation": "Ảnh bị loại được chọn bằng kết quả mô hình trên tập chấm. Số điểm sau lọc chỉ mô tả tập con đã chọn và bị lệch do lựa chọn theo kết quả.",
+  "model": "YOLO26s E7, seed 2026, 1280 px",
+  "classes": [
+    "adidas",
+    "apple",
+    "carlsberg",
+    "cocacola",
+    "ford",
+    "heineken",
+    "hp",
+    "pepsi",
+    "starbucks"
+  ],
+  "selection_rule": "Bỏ khoảng 5% ảnh có nhiều hộp được phân loại bỏ sót nhất trong viz/err.json ở SAHI-lọc, ngưỡng 0,60. Khi bằng nhau, sắp theo tên ảnh.",
+  "requested_fraction": 0.05,
+  "source_sha256": {
+    "ket_qua_RQ2_gmaps.zip": "c41338f5858f204e72e380c034d3307cefe22b86217e075a83a77a282a80197c",
+    "viz_scripts.zip": "a0840a7b2bc0343c4bfc69483d5e594ed747fa93eceede2529ab2238343afe78"
+  },
+  "excluded_images": [
+    {
+      "file_name": "cocacola_31.jpg",
+      "group_id": "gm098",
+      "n_boxes": 74,
+      "n_missed": 60
+    },
+    {
+      "file_name": "pepsi_11.jpg",
+      "group_id": "gm212",
+      "n_boxes": 52,
+      "n_missed": 51
+    },
+    {
+      "file_name": "heineken_34.jpg",
+      "group_id": "gm166",
+      "n_boxes": 42,
+      "n_missed": 42
+    },
+    {
+      "file_name": "pepsi_09.jpg",
+      "group_id": "gm210",
+      "n_boxes": 66,
+      "n_missed": 30
+    },
+    {
+      "file_name": "pepsi_06.jpg",
+      "group_id": "gm207",
+      "n_boxes": 26,
+      "n_missed": 24
+    },
+    {
+      "file_name": "adidas_03.jpg",
+      "group_id": "gm003",
+      "n_boxes": 17,
+      "n_missed": 17
+    },
+    {
+      "file_name": "adidas_20.jpg",
+      "group_id": "gm020",
+      "n_boxes": 17,
+      "n_missed": 17
+    },
+    {
+      "file_name": "pepsi_17.jpg",
+      "group_id": "gm091",
+      "n_boxes": 15,
+      "n_missed": 15
+    },
+    {
+      "file_name": "pepsi_26.jpg",
+      "group_id": "gm224",
+      "n_boxes": 98,
+      "n_missed": 15
+    },
+    {
+      "file_name": "adidas_19.jpg",
+      "group_id": "gm019",
+      "n_boxes": 14,
+      "n_missed": 14
+    },
+    {
+      "file_name": "adidas_04.jpg",
+      "group_id": "gm004",
+      "n_boxes": 11,
+      "n_missed": 11
+    },
+    {
+      "file_name": "adidas_06.jpg",
+      "group_id": "gm006",
+      "n_boxes": 10,
+      "n_missed": 10
+    },
+    {
+      "file_name": "cocacola_08.jpg",
+      "group_id": "gm076",
+      "n_boxes": 13,
+      "n_missed": 9
+    },
+    {
+      "file_name": "ford_20.jpg",
+      "group_id": "gm120",
+      "n_boxes": 10,
+      "n_missed": 9
+    }
+  ],
+  "modes": {
+    "single": {
+      "recall_threshold": 0.445,
+      "full_rq2": {
+        "n_images": 276,
+        "n_places": 257,
+        "n_boxes": 1109,
+        "n_small_boxes": 539,
+        "n_boxes_per_class": {
+          "adidas": 132,
+          "apple": 44,
+          "carlsberg": 62,
+          "cocacola": 168,
+          "ford": 85,
+          "heineken": 158,
+          "hp": 74,
+          "pepsi": 311,
+          "starbucks": 75
+        },
+        "AP50": 0.40629268851754036,
+        "AP": 0.25636565923043425,
+        "APs": 0.09209613152994539,
+        "Recall": 0.24256012905299512
+      },
+      "posthoc_subset": {
+        "n_images": 262,
+        "n_places": 244,
+        "n_boxes": 644,
+        "n_small_boxes": 195,
+        "n_boxes_per_class": {
+          "adidas": 64,
+          "apple": 44,
+          "carlsberg": 62,
+          "cocacola": 77,
+          "ford": 75,
+          "heineken": 72,
+          "hp": 73,
+          "pepsi": 102,
+          "starbucks": 75
+        },
+        "AP50": 0.4701890559252763,
+        "AP": 0.29725551863878114,
+        "APs": 0.11599729081386403,
+        "Recall": 0.27524015727452517
+      }
+    },
+    "sahi": {
+      "recall_threshold": 0.6,
+      "full_rq2": {
+        "n_images": 276,
+        "n_places": 257,
+        "n_boxes": 1109,
+        "n_small_boxes": 539,
+        "n_boxes_per_class": {
+          "adidas": 132,
+          "apple": 44,
+          "carlsberg": 62,
+          "cocacola": 168,
+          "ford": 85,
+          "heineken": 158,
+          "hp": 74,
+          "pepsi": 311,
+          "starbucks": 75
+        },
+        "AP50": 0.49706116688107693,
+        "AP": 0.2984100401679986,
+        "APs": 0.1955920246964867,
+        "Recall": 0.2984280535876618
+      },
+      "posthoc_subset": {
+        "n_images": 262,
+        "n_places": 244,
+        "n_boxes": 644,
+        "n_small_boxes": 195,
+        "n_boxes_per_class": {
+          "adidas": 64,
+          "apple": 44,
+          "carlsberg": 62,
+          "cocacola": 77,
+          "ford": 75,
+          "heineken": 72,
+          "hp": 73,
+          "pepsi": 102,
+          "starbucks": 75
+        },
+        "AP50": 0.5191039576518425,
+        "AP": 0.3190901865732969,
+        "APs": 0.19301563436028835,
+        "Recall": 0.31667200806452345
+      }
+    }
+  }
+}

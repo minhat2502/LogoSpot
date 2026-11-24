@@ -1,0 +1,14 @@
+{
+  "scope": "batch 1, ảnh đã nạp sẵn trong RAM → kết quả (gồm tiền xử lý, suy luận, hậu xử lý; không gồm đọc file)",
+  "precision": "FP32",
+  "device": "Tesla T4",
+  "warmup": 50,
+  "measured": 200,
+  "median_ms": 12.955343000157882,
+  "p95_ms": 16.045483649986636,
+  "fps_from_median": 77.18823036856789,
+  "inference_only_median_ms": 9.277492499904838,
+  "params": 8091120,
+  "GFLOPs": 25.0212864,
+  "best_pt_MB": 15.793581008911133
+}

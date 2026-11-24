@@ -1,0 +1,4 @@
+images/train/vn20_p17_t3419.jpg
+labels/train/vn20_p17_t3419.txt
+images/train/vn20_p17_t3419_off01.jpg
+labels/train/vn20_p17_t3419_off01.txt

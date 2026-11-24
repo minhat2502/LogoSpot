@@ -1,0 +1,52 @@
+{
+ "gpu": "Tesla T4",
+ "ultralytics": "8.4.174",
+ "torch": "2.11.0+cu130",
+ "weights": "best.pt",
+ "params_M": 9.99,
+ "gflops_1280": 94.8,
+ "file_MB": 19.5,
+ "n_images": 200,
+ "warmup": 50,
+ "conf": 0.001,
+ "results": {
+  "single": {
+   "model": {
+    "median_ms": 37.81,
+    "p95_ms": 54.14,
+    "mean_ms": 38.92,
+    "n": 200
+   },
+   "pipeline": {
+    "median_ms": 61.11,
+    "p95_ms": 101.42,
+    "mean_ms": 72.9,
+    "n": 200
+   },
+   "tiles_median": 0.0,
+   "tiles_mean": 0.0,
+   "passes_median": 1.0,
+   "vram_alloc_peak_mb": 280.8,
+   "vram_reserved_peak_mb": 394.0
+  },
+  "sahi": {
+   "model": {
+    "median_ms": 272.72,
+    "p95_ms": 739.75,
+    "mean_ms": 371.17,
+    "n": 200
+   },
+   "pipeline": {
+    "median_ms": 293.66,
+    "p95_ms": 795.35,
+    "mean_ms": 401.1,
+    "n": 200
+   },
+   "tiles_median": 4.0,
+   "tiles_mean": 5.72,
+   "passes_median": 5.0,
+   "vram_alloc_peak_mb": 239.5,
+   "vram_reserved_peak_mb": 394.0
+  }
+ }
+}

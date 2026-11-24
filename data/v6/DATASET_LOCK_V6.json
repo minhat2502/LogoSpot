@@ -1,0 +1,30 @@
+{
+  "protocol": "LogoSpot_protocol_v2",
+  "status": "DATA_LOCKED_TRAIN_RECIPES_PENDING_PILOT",
+  "dataset_version": "DATA_LOGOSPOT_52_20261102_v6_OFFLINE",
+  "supersedes": "DATA_LOGOSPOT_52_20261030_v5_OFFLINE",
+  "dataset_zip_sha256": null,
+  "zip_note": "Chưa tạo zip; hash theo SHA256SUMS.txt",
+  "seed_split": 42,
+  "seed_offline": 42,
+  "train_files": 3961,
+  "offline_files": 1250,
+  "val_files": 580,
+  "test_files": 580,
+  "classes": 52,
+  "hashes": {
+    "manifest.json": "becda2f14c5401df30489d4fdd1e72bc0033f1db638ce085a9e1eaea6b6e4fc1",
+    "groups.json": "cf96a6547166ac5d99fe5a4024264b1fd2b9925eb22f0dbdd71964f7e55754d9",
+    "class_mapping.json": "d74d5efd851c6377b8102be9e13425d20c418cbd3c18751abb3f2cd89249e84e",
+    "augmentation_config.json": "a55d46f1f3d45af0f2634fc9bd6250a65845d86470e3876ce8774c4290b763b5",
+    "augmentation_transforms.json": "3ef2fa9173a5a5f3748f8c84cd826f23fe25bda7ae014349a3047ea9a4c05d19",
+    "SHA256SUMS.txt": "fc89252fcabf3b7b2e06796cfb71d33e751177ab58f5b28ff6d5985a1b1376f7"
+  },
+  "split_content_digests": {
+    "train": "fce15c69e4e5c0adef513d585937a90569372cb82f24afe5624da148a06deaa6",
+    "val": "926aaa390e48ac6f742030491b923c7a22f83c4a791868229eea8238548e7075",
+    "test": "1768c7c31bc07e6e20b6722ff39f68c34939dfc380b085f6d9d5c2fe564cce63"
+  },
+  "digest_convention": "SHA256 of UTF-8 compact JSON sorted tuples [key,image_sha256,label_sha256]",
+  "semantic_release_gate": "v6 format/geometry PASS; 10 thương hiệu VN trong gói sửa đã tách symbol/text; 10 thương hiệu VN còn lại và FlickrLogos giữ chính sách cũ; vn20_p13_t2347 tạm loại."
+}

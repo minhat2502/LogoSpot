@@ -1,0 +1,57 @@
+{
+ "image": "cp_nhat_vn20_p4_t73_1.jpg",
+ "background": "vn20_p4_t73.jpg",
+ "creator": "nhat",
+ "created_at": "2026-11-06T12:53:10.639Z",
+ "width": 1280,
+ "height": 854,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 2,
+ "pasted": [
+  {
+   "class_id": 7,
+   "class_name": "vpbank",
+   "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+   "crop_source_image": "vn20_p4_t1601",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 16,
+   "short_side_at_train_px": 14.7,
+   "box_xyxy_px": [
+    344.8,
+    322.1,
+    362.3,
+    336.7
+   ],
+   "yolo": [
+    7,
+    0.27620045000000004,
+    0.385711175175644,
+    0.013634635479965417,
+    0.01717625952045769
+   ]
+  },
+  {
+   "class_id": 7,
+   "class_name": "vpbank",
+   "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+   "crop_source_image": "vn20_p4_t1601",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 16,
+   "short_side_at_train_px": 8,
+   "box_xyxy_px": [
+    365,
+    325.8,
+    397,
+    333.8
+   ],
+   "yolo": [
+    7,
+    0.29766349000000003,
+    0.3862023114754098,
+    0.025,
+    0.00936768149882904
+   ]
+  }
+ ]
+}

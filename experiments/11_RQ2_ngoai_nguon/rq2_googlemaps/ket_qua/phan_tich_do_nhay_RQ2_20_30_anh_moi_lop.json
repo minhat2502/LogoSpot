@@ -1,0 +1,2956 @@
+{
+  "analysis": "Phân tích độ nhạy hậu nghiệm RQ2 với 20–30 ảnh mỗi lớp",
+  "interpretation": "Ảnh được chọn theo lỗi của mô hình trên tập chấm. Kết quả chỉ mô tả tập con đã chọn. Kết quả RQ2 chính tính trên 276 ảnh thuộc 9 lớp.",
+  "model": "YOLO26s E7, seed 2026, 1280 px",
+  "selection_rule": "Xác định lớp theo hộp nhãn hợp lệ trên ảnh. Xếp ảnh theo tổng số hộp được phân loại bỏ sót ở SAHI-lọc 0,60 giảm dần, nếu bằng nhau xếp tên ảnh tăng dần. Với mỗi lớp, lấy tối đa 25 ảnh cuối bảng rồi hợp các danh sách. Ảnh có nhiều lớp chỉ xuất hiện một lần trong tập con và được tính cho từng lớp có hộp nhãn.",
+  "source_sha256": {
+    "ket_qua_RQ2_gmaps.zip": "c41338f5858f204e72e380c034d3307cefe22b86217e075a83a77a282a80197c",
+    "viz_scripts.zip": "a0840a7b2bc0343c4bfc69483d5e594ed747fa93eceede2529ab2238343afe78"
+  },
+  "n_source_images": 276,
+  "n_images": 219,
+  "n_places": 206,
+  "n_boxes": 526,
+  "n_small_boxes": 165,
+  "n_missed_boxes_at_sahi_threshold": 334,
+  "n_images_per_class": {
+    "adidas": {
+      "full": 22,
+      "posthoc": 22
+    },
+    "apple": {
+      "full": 28,
+      "posthoc": 25
+    },
+    "carlsberg": {
+      "full": 29,
+      "posthoc": 25
+    },
+    "cocacola": {
+      "full": 35,
+      "posthoc": 26
+    },
+    "ford": {
+      "full": 35,
+      "posthoc": 25
+    },
+    "heineken": {
+      "full": 38,
+      "posthoc": 26
+    },
+    "hp": {
+      "full": 36,
+      "posthoc": 27
+    },
+    "pepsi": {
+      "full": 30,
+      "posthoc": 25
+    },
+    "starbucks": {
+      "full": 34,
+      "posthoc": 25
+    }
+  },
+  "n_boxes_per_class": {
+    "adidas": 132,
+    "apple": 38,
+    "carlsberg": 53,
+    "cocacola": 47,
+    "ford": 41,
+    "heineken": 35,
+    "hp": 40,
+    "pepsi": 102,
+    "starbucks": 38
+  },
+  "kept_images": [
+    {
+      "image_id": 136,
+      "file_name": "adidas_01.jpg",
+      "group_id": "gm001",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 3,
+      "n_missed": 3
+    },
+    {
+      "image_id": 2,
+      "file_name": "adidas_02.jpg",
+      "group_id": "gm002",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 5,
+      "n_missed": 4
+    },
+    {
+      "image_id": 137,
+      "file_name": "adidas_03.jpg",
+      "group_id": "gm003",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 17,
+      "n_missed": 17
+    },
+    {
+      "image_id": 3,
+      "file_name": "adidas_04.jpg",
+      "group_id": "gm004",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 11,
+      "n_missed": 11
+    },
+    {
+      "image_id": 138,
+      "file_name": "adidas_05.jpg",
+      "group_id": "gm005",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 3,
+      "n_missed": 3
+    },
+    {
+      "image_id": 4,
+      "file_name": "adidas_06.jpg",
+      "group_id": "gm006",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 10,
+      "n_missed": 10
+    },
+    {
+      "image_id": 139,
+      "file_name": "adidas_07.jpg",
+      "group_id": "gm007",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 5,
+      "file_name": "adidas_08.jpg",
+      "group_id": "gm008",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 4,
+      "n_missed": 4
+    },
+    {
+      "image_id": 140,
+      "file_name": "adidas_09.jpg",
+      "group_id": "gm009",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 3,
+      "n_missed": 3
+    },
+    {
+      "image_id": 6,
+      "file_name": "adidas_10.jpg",
+      "group_id": "gm010",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 7,
+      "n_missed": 7
+    },
+    {
+      "image_id": 141,
+      "file_name": "adidas_11.jpg",
+      "group_id": "gm011",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 7,
+      "file_name": "adidas_12.jpg",
+      "group_id": "gm012",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 142,
+      "file_name": "adidas_13.jpg",
+      "group_id": "gm013",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 7,
+      "n_missed": 7
+    },
+    {
+      "image_id": 8,
+      "file_name": "adidas_14.jpg",
+      "group_id": "gm014",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 3,
+      "n_missed": 3
+    },
+    {
+      "image_id": 143,
+      "file_name": "adidas_15.jpg",
+      "group_id": "gm015",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 3,
+      "n_missed": 3
+    },
+    {
+      "image_id": 9,
+      "file_name": "adidas_16.jpg",
+      "group_id": "gm016",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 144,
+      "file_name": "adidas_17.jpg",
+      "group_id": "gm017",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 10,
+      "n_missed": 8
+    },
+    {
+      "image_id": 10,
+      "file_name": "adidas_18.jpg",
+      "group_id": "gm018",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 145,
+      "file_name": "adidas_19.jpg",
+      "group_id": "gm019",
+      "classes": [
+        "adidas",
+        "hp"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 14,
+      "n_missed": 14
+    },
+    {
+      "image_id": 11,
+      "file_name": "adidas_20.jpg",
+      "group_id": "gm020",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 17,
+      "n_missed": 17
+    },
+    {
+      "image_id": 146,
+      "file_name": "adidas_21.jpg",
+      "group_id": "gm021",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 12,
+      "file_name": "adidas_22.jpg",
+      "group_id": "gm022",
+      "classes": [
+        "adidas"
+      ],
+      "selected_for_classes": [
+        "adidas"
+      ],
+      "n_boxes": 7,
+      "n_missed": 7
+    },
+    {
+      "image_id": 147,
+      "file_name": "apple_03.jpg",
+      "group_id": "gm025",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 15,
+      "file_name": "apple_04.jpg",
+      "group_id": "gm026",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 148,
+      "file_name": "apple_05.jpg",
+      "group_id": "gm027",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 16,
+      "file_name": "apple_06.jpg",
+      "group_id": "gm028",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 149,
+      "file_name": "apple_07.jpg",
+      "group_id": "gm029",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 17,
+      "file_name": "apple_08.jpg",
+      "group_id": "gm030",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 150,
+      "file_name": "apple_09.jpg",
+      "group_id": "gm031",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 18,
+      "file_name": "apple_10.jpg",
+      "group_id": "gm032",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 151,
+      "file_name": "apple_11.jpg",
+      "group_id": "gm033",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 152,
+      "file_name": "apple_13.jpg",
+      "group_id": "gm035",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 20,
+      "file_name": "apple_14.jpg",
+      "group_id": "gm036",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 3,
+      "n_missed": 2
+    },
+    {
+      "image_id": 153,
+      "file_name": "apple_15.jpg",
+      "group_id": "gm037",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 21,
+      "file_name": "apple_16.jpg",
+      "group_id": "gm038",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 154,
+      "file_name": "apple_17.jpg",
+      "group_id": "gm039",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 155,
+      "file_name": "apple_18.jpg",
+      "group_id": "gm040",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 156,
+      "file_name": "apple_19.jpg",
+      "group_id": "gm040",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 22,
+      "file_name": "apple_20.jpg",
+      "group_id": "gm041",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 5,
+      "n_missed": 2
+    },
+    {
+      "image_id": 157,
+      "file_name": "apple_21.jpg",
+      "group_id": "gm042",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 23,
+      "file_name": "apple_22.jpg",
+      "group_id": "gm043",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 158,
+      "file_name": "apple_23.jpg",
+      "group_id": "gm044",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 24,
+      "file_name": "apple_24.jpg",
+      "group_id": "gm045",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 159,
+      "file_name": "apple_25.jpg",
+      "group_id": "gm046",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 25,
+      "file_name": "apple_26.jpg",
+      "group_id": "gm047",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 160,
+      "file_name": "carlsberg_01.jpg",
+      "group_id": "gm048",
+      "classes": [
+        "carlsberg",
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "carlsberg",
+        "heineken"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 161,
+      "file_name": "carlsberg_02.jpg",
+      "group_id": "gm049",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 162,
+      "file_name": "carlsberg_03.jpg",
+      "group_id": "gm050",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 3,
+      "n_missed": 0
+    },
+    {
+      "image_id": 163,
+      "file_name": "carlsberg_05.jpg",
+      "group_id": "gm052",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 164,
+      "file_name": "carlsberg_06.jpg",
+      "group_id": "gm053",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 27,
+      "file_name": "carlsberg_07.jpg",
+      "group_id": "gm054",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 165,
+      "file_name": "carlsberg_08.jpg",
+      "group_id": "gm052",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 28,
+      "file_name": "carlsberg_09.jpg",
+      "group_id": "gm055",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 29,
+      "file_name": "carlsberg_10.jpg",
+      "group_id": "gm056",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 30,
+      "file_name": "carlsberg_12.jpg",
+      "group_id": "gm058",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 5,
+      "n_missed": 1
+    },
+    {
+      "image_id": 168,
+      "file_name": "carlsberg_14.jpg",
+      "group_id": "gm060",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 4,
+      "n_missed": 1
+    },
+    {
+      "image_id": 31,
+      "file_name": "carlsberg_15.jpg",
+      "group_id": "gm061",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 3,
+      "n_missed": 2
+    },
+    {
+      "image_id": 169,
+      "file_name": "carlsberg_16.jpg",
+      "group_id": "gm062",
+      "classes": [
+        "carlsberg",
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "carlsberg",
+        "heineken"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 32,
+      "file_name": "carlsberg_17.jpg",
+      "group_id": "gm063",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 3,
+      "n_missed": 2
+    },
+    {
+      "image_id": 33,
+      "file_name": "carlsberg_18.jpg",
+      "group_id": "gm064",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 3,
+      "n_missed": 2
+    },
+    {
+      "image_id": 34,
+      "file_name": "carlsberg_20.jpg",
+      "group_id": "gm055",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 35,
+      "file_name": "carlsberg_21.jpg",
+      "group_id": "gm056",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 36,
+      "file_name": "carlsberg_22.jpg",
+      "group_id": "gm066",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 6,
+      "n_missed": 1
+    },
+    {
+      "image_id": 171,
+      "file_name": "carlsberg_23.jpg",
+      "group_id": "gm067",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 37,
+      "file_name": "carlsberg_24.jpg",
+      "group_id": "gm068",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 38,
+      "file_name": "carlsberg_25.jpg",
+      "group_id": "gm056",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 172,
+      "file_name": "carlsberg_26.jpg",
+      "group_id": "gm049",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 39,
+      "file_name": "carlsberg_27.jpg",
+      "group_id": "gm063",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 4,
+      "n_missed": 2
+    },
+    {
+      "image_id": 173,
+      "file_name": "carlsberg_28.jpg",
+      "group_id": "gm050",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 174,
+      "file_name": "carlsberg_29.jpg",
+      "group_id": "gm069",
+      "classes": [
+        "carlsberg"
+      ],
+      "selected_for_classes": [
+        "carlsberg"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 175,
+      "file_name": "cocacola_01.jpg",
+      "group_id": "gm070",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 40,
+      "file_name": "cocacola_02.jpg",
+      "group_id": "gm071",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 41,
+      "file_name": "cocacola_03.jpg",
+      "group_id": "gm071",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 176,
+      "file_name": "cocacola_04.jpg",
+      "group_id": "gm072",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 42,
+      "file_name": "cocacola_05.jpg",
+      "group_id": "gm073",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 177,
+      "file_name": "cocacola_06.jpg",
+      "group_id": "gm074",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 45,
+      "file_name": "cocacola_11.jpg",
+      "group_id": "gm079",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 180,
+      "file_name": "cocacola_13.jpg",
+      "group_id": "gm081",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 181,
+      "file_name": "cocacola_15.jpg",
+      "group_id": "gm083",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 4,
+      "n_missed": 2
+    },
+    {
+      "image_id": 182,
+      "file_name": "cocacola_17.jpg",
+      "group_id": "gm085",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 7,
+      "n_missed": 3
+    },
+    {
+      "image_id": 48,
+      "file_name": "cocacola_18.jpg",
+      "group_id": "gm086",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 183,
+      "file_name": "cocacola_19.jpg",
+      "group_id": "gm087",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 3,
+      "n_missed": 1
+    },
+    {
+      "image_id": 49,
+      "file_name": "cocacola_20.jpg",
+      "group_id": "gm088",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 184,
+      "file_name": "cocacola_21.jpg",
+      "group_id": "gm089",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 185,
+      "file_name": "cocacola_23.jpg",
+      "group_id": "gm091",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 186,
+      "file_name": "cocacola_24.jpg",
+      "group_id": "gm092",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 51,
+      "file_name": "cocacola_25.jpg",
+      "group_id": "gm093",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 52,
+      "file_name": "cocacola_26.jpg",
+      "group_id": "gm051",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 187,
+      "file_name": "cocacola_27.jpg",
+      "group_id": "gm094",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 53,
+      "file_name": "cocacola_28.jpg",
+      "group_id": "gm095",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 188,
+      "file_name": "cocacola_29.jpg",
+      "group_id": "gm096",
+      "classes": [
+        "cocacola",
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 4,
+      "n_missed": 4
+    },
+    {
+      "image_id": 54,
+      "file_name": "cocacola_30.jpg",
+      "group_id": "gm097",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 1,
+      "file_name": "cocacola_33.jpg",
+      "group_id": "gm099",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 190,
+      "file_name": "cocacola_34.jpg",
+      "group_id": "gm072",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 191,
+      "file_name": "cocacola_35.jpg",
+      "group_id": "gm100",
+      "classes": [
+        "cocacola"
+      ],
+      "selected_for_classes": [
+        "cocacola"
+      ],
+      "n_boxes": 3,
+      "n_missed": 3
+    },
+    {
+      "image_id": 56,
+      "file_name": "ford_01.jpg",
+      "group_id": "gm101",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 192,
+      "file_name": "ford_02.jpg",
+      "group_id": "gm102",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 57,
+      "file_name": "ford_03.jpg",
+      "group_id": "gm103",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 58,
+      "file_name": "ford_05.jpg",
+      "group_id": "gm105",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 3,
+      "n_missed": 1
+    },
+    {
+      "image_id": 194,
+      "file_name": "ford_06.jpg",
+      "group_id": "gm106",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 59,
+      "file_name": "ford_07.jpg",
+      "group_id": "gm107",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 196,
+      "file_name": "ford_10.jpg",
+      "group_id": "gm110",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 61,
+      "file_name": "ford_11.jpg",
+      "group_id": "gm111",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 62,
+      "file_name": "ford_13.jpg",
+      "group_id": "gm113",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 63,
+      "file_name": "ford_15.jpg",
+      "group_id": "gm115",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 199,
+      "file_name": "ford_16.jpg",
+      "group_id": "gm116",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 200,
+      "file_name": "ford_18.jpg",
+      "group_id": "gm118",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 65,
+      "file_name": "ford_19.jpg",
+      "group_id": "gm119",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 202,
+      "file_name": "ford_22.jpg",
+      "group_id": "gm122",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 3,
+      "n_missed": 2
+    },
+    {
+      "image_id": 203,
+      "file_name": "ford_25.jpg",
+      "group_id": "gm125",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 204,
+      "file_name": "ford_26.jpg",
+      "group_id": "gm126",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 69,
+      "file_name": "ford_27.jpg",
+      "group_id": "gm127",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 205,
+      "file_name": "ford_28.jpg",
+      "group_id": "gm128",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 70,
+      "file_name": "ford_29.jpg",
+      "group_id": "gm129",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 206,
+      "file_name": "ford_30.jpg",
+      "group_id": "gm130",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 207,
+      "file_name": "ford_31.jpg",
+      "group_id": "gm126",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 208,
+      "file_name": "ford_33.jpg",
+      "group_id": "gm132",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 71,
+      "file_name": "ford_34.jpg",
+      "group_id": "gm124",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 72,
+      "file_name": "ford_35.jpg",
+      "group_id": "gm133",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 209,
+      "file_name": "ford_36.jpg",
+      "group_id": "gm134",
+      "classes": [
+        "ford"
+      ],
+      "selected_for_classes": [
+        "ford"
+      ],
+      "n_boxes": 3,
+      "n_missed": 2
+    },
+    {
+      "image_id": 73,
+      "file_name": "heineken_01.jpg",
+      "group_id": "gm135",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 210,
+      "file_name": "heineken_02.jpg",
+      "group_id": "gm136",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 74,
+      "file_name": "heineken_03.jpg",
+      "group_id": "gm137",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 75,
+      "file_name": "heineken_05.jpg",
+      "group_id": "gm139",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 212,
+      "file_name": "heineken_06.jpg",
+      "group_id": "gm140",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 76,
+      "file_name": "heineken_07.jpg",
+      "group_id": "gm141",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 213,
+      "file_name": "heineken_09.jpg",
+      "group_id": "gm143",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 214,
+      "file_name": "heineken_10.jpg",
+      "group_id": "gm144",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 78,
+      "file_name": "heineken_11.jpg",
+      "group_id": "gm145",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 215,
+      "file_name": "heineken_12.jpg",
+      "group_id": "gm146",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 82,
+      "file_name": "heineken_19.jpg",
+      "group_id": "gm153",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 219,
+      "file_name": "heineken_20.jpg",
+      "group_id": "gm154",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 83,
+      "file_name": "heineken_21.jpg",
+      "group_id": "gm155",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 220,
+      "file_name": "heineken_22.jpg",
+      "group_id": "gm156",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 84,
+      "file_name": "heineken_23.jpg",
+      "group_id": "gm157",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 221,
+      "file_name": "heineken_24.jpg",
+      "group_id": "gm158",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 85,
+      "file_name": "heineken_25.jpg",
+      "group_id": "gm142",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 86,
+      "file_name": "heineken_26.jpg",
+      "group_id": "gm159",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 222,
+      "file_name": "heineken_27.jpg",
+      "group_id": "gm160",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 87,
+      "file_name": "heineken_30.jpg",
+      "group_id": "gm163",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 223,
+      "file_name": "heineken_31.jpg",
+      "group_id": "gm143",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 224,
+      "file_name": "heineken_32.jpg",
+      "group_id": "gm164",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 88,
+      "file_name": "heineken_33.jpg",
+      "group_id": "gm165",
+      "classes": [
+        "heineken"
+      ],
+      "selected_for_classes": [
+        "heineken"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 227,
+      "file_name": "hp_02.jpg",
+      "group_id": "gm168",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 228,
+      "file_name": "hp_05.jpg",
+      "group_id": "gm171",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 229,
+      "file_name": "hp_07.jpg",
+      "group_id": "gm173",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 92,
+      "file_name": "hp_08.jpg",
+      "group_id": "gm174",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 230,
+      "file_name": "hp_09.jpg",
+      "group_id": "gm175",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 93,
+      "file_name": "hp_10.jpg",
+      "group_id": "gm176",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 231,
+      "file_name": "hp_11.jpg",
+      "group_id": "gm177",
+      "classes": [
+        "apple",
+        "hp"
+      ],
+      "selected_for_classes": [
+        "apple",
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 94,
+      "file_name": "hp_12.jpg",
+      "group_id": "gm178",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 232,
+      "file_name": "hp_13.jpg",
+      "group_id": "gm179",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 95,
+      "file_name": "hp_14.jpg",
+      "group_id": "gm180",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 3,
+      "n_missed": 0
+    },
+    {
+      "image_id": 233,
+      "file_name": "hp_15.jpg",
+      "group_id": "gm181",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 96,
+      "file_name": "hp_16.jpg",
+      "group_id": "gm182",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 234,
+      "file_name": "hp_17.jpg",
+      "group_id": "gm183",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 97,
+      "file_name": "hp_18.jpg",
+      "group_id": "gm184",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 235,
+      "file_name": "hp_19.jpg",
+      "group_id": "gm185",
+      "classes": [
+        "apple",
+        "hp"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 3,
+      "n_missed": 2
+    },
+    {
+      "image_id": 98,
+      "file_name": "hp_20.jpg",
+      "group_id": "gm186",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 236,
+      "file_name": "hp_21.jpg",
+      "group_id": "gm187",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 99,
+      "file_name": "hp_22.jpg",
+      "group_id": "gm188",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 237,
+      "file_name": "hp_23.jpg",
+      "group_id": "gm189",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 100,
+      "file_name": "hp_24.jpg",
+      "group_id": "gm190",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 3,
+      "n_missed": 0
+    },
+    {
+      "image_id": 238,
+      "file_name": "hp_25.jpg",
+      "group_id": "gm191",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 101,
+      "file_name": "hp_26.jpg",
+      "group_id": "gm192",
+      "classes": [
+        "apple"
+      ],
+      "selected_for_classes": [
+        "apple"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 239,
+      "file_name": "hp_28.jpg",
+      "group_id": "gm193",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 103,
+      "file_name": "hp_29.jpg",
+      "group_id": "gm194",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 240,
+      "file_name": "hp_30.jpg",
+      "group_id": "gm195",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 104,
+      "file_name": "hp_31.jpg",
+      "group_id": "gm196",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 241,
+      "file_name": "hp_32.jpg",
+      "group_id": "gm197",
+      "classes": [
+        "hp"
+      ],
+      "selected_for_classes": [
+        "hp"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 107,
+      "file_name": "pepsi_01.jpg",
+      "group_id": "gm202",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 7,
+      "n_missed": 1
+    },
+    {
+      "image_id": 244,
+      "file_name": "pepsi_02.jpg",
+      "group_id": "gm203",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 108,
+      "file_name": "pepsi_03.jpg",
+      "group_id": "gm204",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 245,
+      "file_name": "pepsi_04.jpg",
+      "group_id": "gm205",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 246,
+      "file_name": "pepsi_05.jpg",
+      "group_id": "gm206",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 4,
+      "n_missed": 1
+    },
+    {
+      "image_id": 247,
+      "file_name": "pepsi_07.jpg",
+      "group_id": "gm208",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 22,
+      "n_missed": 0
+    },
+    {
+      "image_id": 110,
+      "file_name": "pepsi_08.jpg",
+      "group_id": "gm209",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 111,
+      "file_name": "pepsi_10.jpg",
+      "group_id": "gm211",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 112,
+      "file_name": "pepsi_12.jpg",
+      "group_id": "gm213",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 4,
+      "n_missed": 2
+    },
+    {
+      "image_id": 250,
+      "file_name": "pepsi_13.jpg",
+      "group_id": "gm214",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 113,
+      "file_name": "pepsi_14.jpg",
+      "group_id": "gm215",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 3,
+      "n_missed": 3
+    },
+    {
+      "image_id": 114,
+      "file_name": "pepsi_15.jpg",
+      "group_id": "gm216",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 4,
+      "n_missed": 1
+    },
+    {
+      "image_id": 251,
+      "file_name": "pepsi_16.jpg",
+      "group_id": "gm217",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 4,
+      "n_missed": 2
+    },
+    {
+      "image_id": 253,
+      "file_name": "pepsi_18.jpg",
+      "group_id": "gm059",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 115,
+      "file_name": "pepsi_19.jpg",
+      "group_id": "gm218",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 4,
+      "n_missed": 3
+    },
+    {
+      "image_id": 254,
+      "file_name": "pepsi_20.jpg",
+      "group_id": "gm219",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 3,
+      "n_missed": 0
+    },
+    {
+      "image_id": 255,
+      "file_name": "pepsi_22.jpg",
+      "group_id": "gm221",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 6,
+      "n_missed": 2
+    },
+    {
+      "image_id": 256,
+      "file_name": "pepsi_23.jpg",
+      "group_id": "gm206",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 5,
+      "n_missed": 1
+    },
+    {
+      "image_id": 116,
+      "file_name": "pepsi_24.jpg",
+      "group_id": "gm222",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 4,
+      "n_missed": 4
+    },
+    {
+      "image_id": 257,
+      "file_name": "pepsi_25.jpg",
+      "group_id": "gm223",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 258,
+      "file_name": "pepsi_27.jpg",
+      "group_id": "gm225",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 5,
+      "n_missed": 4
+    },
+    {
+      "image_id": 259,
+      "file_name": "pepsi_29.jpg",
+      "group_id": "gm227",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 9,
+      "n_missed": 7
+    },
+    {
+      "image_id": 118,
+      "file_name": "pepsi_30.jpg",
+      "group_id": "gm228",
+      "classes": [
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 4,
+      "n_missed": 0
+    },
+    {
+      "image_id": 260,
+      "file_name": "pepsi_32.jpg",
+      "group_id": "gm229",
+      "classes": [
+        "heineken",
+        "pepsi"
+      ],
+      "selected_for_classes": [
+        "pepsi"
+      ],
+      "n_boxes": 5,
+      "n_missed": 3
+    },
+    {
+      "image_id": 261,
+      "file_name": "starbucks_02.jpg",
+      "group_id": "gm231",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 262,
+      "file_name": "starbucks_04.jpg",
+      "group_id": "gm233",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 121,
+      "file_name": "starbucks_05.jpg",
+      "group_id": "gm234",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 122,
+      "file_name": "starbucks_07.jpg",
+      "group_id": "gm236",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 2,
+      "n_missed": 1
+    },
+    {
+      "image_id": 123,
+      "file_name": "starbucks_09.jpg",
+      "group_id": "gm238",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 124,
+      "file_name": "starbucks_11.jpg",
+      "group_id": "gm240",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 266,
+      "file_name": "starbucks_12.jpg",
+      "group_id": "gm241",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 125,
+      "file_name": "starbucks_13.jpg",
+      "group_id": "gm242",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 267,
+      "file_name": "starbucks_14.jpg",
+      "group_id": "gm243",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 126,
+      "file_name": "starbucks_15.jpg",
+      "group_id": "gm244",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 268,
+      "file_name": "starbucks_16.jpg",
+      "group_id": "gm245",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 127,
+      "file_name": "starbucks_17.jpg",
+      "group_id": "gm246",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 129,
+      "file_name": "starbucks_21.jpg",
+      "group_id": "gm250",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 130,
+      "file_name": "starbucks_23.jpg",
+      "group_id": "gm252",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 272,
+      "file_name": "starbucks_24.jpg",
+      "group_id": "gm253",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 273,
+      "file_name": "starbucks_26.jpg",
+      "group_id": "gm255",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 3,
+      "n_missed": 2
+    },
+    {
+      "image_id": 132,
+      "file_name": "starbucks_27.jpg",
+      "group_id": "gm256",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 274,
+      "file_name": "starbucks_28.jpg",
+      "group_id": "gm257",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 4,
+      "n_missed": 3
+    },
+    {
+      "image_id": 133,
+      "file_name": "starbucks_29.jpg",
+      "group_id": "gm258",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 276,
+      "file_name": "starbucks_32.jpg",
+      "group_id": "gm261",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 134,
+      "file_name": "starbucks_33.jpg",
+      "group_id": "gm262",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 277,
+      "file_name": "starbucks_34.jpg",
+      "group_id": "gm263",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 135,
+      "file_name": "starbucks_35.jpg",
+      "group_id": "gm264",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 2,
+      "n_missed": 2
+    },
+    {
+      "image_id": 278,
+      "file_name": "starbucks_36.jpg",
+      "group_id": "gm265",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 1
+    },
+    {
+      "image_id": 55,
+      "file_name": "starbucks_37.jpg",
+      "group_id": "gm266",
+      "classes": [
+        "starbucks"
+      ],
+      "selected_for_classes": [
+        "starbucks"
+      ],
+      "n_boxes": 1,
+      "n_missed": 0
+    }
+  ],
+  "modes": {
+    "single": {
+      "recall_threshold": 0.445,
+      "full_rq2": {
+        "AP50": 0.40629268851754036,
+        "AP": 0.25636565923043425,
+        "APs": 0.09209613152994539,
+        "Recall": 0.24256012905299512
+      },
+      "posthoc_subset": {
+        "AP50": 0.511026754400936,
+        "AP": 0.3271943844929035,
+        "APs": 0.15752321330051597,
+        "Recall": 0.33925702216478937
+      }
+    },
+    "sahi": {
+      "recall_threshold": 0.6,
+      "full_rq2": {
+        "AP50": 0.49706116688107693,
+        "AP": 0.2984100401679986,
+        "APs": 0.1955920246964867,
+        "Recall": 0.2984280535876618
+      },
+      "posthoc_subset": {
+        "AP50": 0.5457749162799936,
+        "AP": 0.3433087042905386,
+        "APs": 0.23932258009049118,
+        "Recall": 0.37633352275775794
+      }
+    }
+  }
+}

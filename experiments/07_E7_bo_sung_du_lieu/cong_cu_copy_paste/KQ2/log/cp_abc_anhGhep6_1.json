@@ -1,0 +1,82 @@
+{
+ "image": "cp_abc_anhGhep6_1.jpg",
+ "background": "anhGhep6.jpeg",
+ "background_external": true,
+ "background_dir": "nen_ghep",
+ "background_no_vn_logo_confirmed": true,
+ "creator": "abc",
+ "created_at": "2026-11-07T07:50:48.948Z",
+ "width": 1200,
+ "height": 800,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 0,
+ "pasted": [
+  {
+   "class_id": 13,
+   "class_name": "canifa",
+   "crop": "c13_canifa__vn20_p17_t3398__b0.png",
+   "crop_source_image": "vn20_p17_t3398",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 20,
+   "short_side_at_train_px": 11.2,
+   "box_xyxy_px": [
+    475.8,
+    225.8,
+    509.2,
+    236.4
+   ],
+   "yolo": [
+    13,
+    0.410435317663086,
+    0.2888712445946288,
+    0.02785362907733533,
+    0.013147692046993953
+   ]
+  },
+  {
+   "class_id": 13,
+   "class_name": "canifa",
+   "crop": "c13_canifa__vn20_p17_t3416__b0.png",
+   "crop_source_image": "vn20_p17_t3416",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 20,
+   "short_side_at_train_px": 10.9,
+   "box_xyxy_px": [
+    739,
+    272.1,
+    773.4,
+    282.3
+   ],
+   "yolo": [
+    13,
+    0.6301548589964192,
+    0.34645291499462894,
+    0.02870495792324031,
+    0.012757759076995683
+   ]
+  },
+  {
+   "class_id": 13,
+   "class_name": "canifa",
+   "crop": "c13_canifa__vn20_p17_t3416__b0.png",
+   "crop_source_image": "vn20_p17_t3416",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 20,
+   "short_side_at_train_px": 10.9,
+   "box_xyxy_px": [
+    971.2,
+    315.4,
+    1005.6,
+    325.6
+   ],
+   "yolo": [
+    13,
+    0.8236784557964193,
+    0.4006636765946288,
+    0.02870495792324031,
+    0.012757759076995683
+   ]
+  }
+ ]
+}

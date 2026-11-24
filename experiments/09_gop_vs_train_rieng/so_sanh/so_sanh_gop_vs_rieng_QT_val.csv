@@ -1,0 +1,5 @@
+﻿mo_hinh,imgsz,gop_AP50_95,gop_AP50,gop_AP_small,rieng_AP50_95,rieng_AP50,rieng_AP_small,chenh_AP50_95,ghi_chu
+YOLO26s,640,0.742,0.89,0.348,0.743,0.887,0.285,0.001,"gộp: COCO trên 336 ảnh val QT, lớp 1-32"
+YOLO11s,640,0.737,0.897,0.313,0.73,0.879,0.303,-0.007,"gộp: COCO trên 336 ảnh val QT, lớp 1-32"
+RT-DETR-L,640,0.765,0.917,0.356,0.763,0.911,0.383,-0.002,"gộp: COCO trên 336 ảnh val QT, lớp 1-32"
+RF-DETR-S,512,0.724,0.871,,0.731,0.877,0.222,0.007,"gộp: COCO trên 336 ảnh val QT, lớp 1-32; RF-DETR gộp lấy từ Bảng 3.3 (tách lớp QT trên cả val)"

@@ -1,0 +1,44 @@
+{
+ "created": "2026-11-09T22:48:36.780188+07:00",
+ "rule": "Truoc khi cham test: SAHI-loc duoc nhan tren val neu ca hai seed AP tang >=0.005, VN khong giam, AP-small tang. Sau do cham test mot lan cho ca 'full' va 'SAHI-loc' (hai seed), bao cao ca hai.",
+ "config": {
+  "slice": 640,
+  "overlap": 0.25,
+  "slice_imgsz": 1280,
+  "full_imgsz": 1280,
+  "slice_box_max_side_px": 64,
+  "drop_boxes_touching_inner_slice_edge_px": 2,
+  "merge": "NMS theo lop IoU 0.6",
+  "topk": 100,
+  "conf": 0.001
+ },
+ "val": {
+  "42": {
+   "full": [
+    0.713,
+    0.4234,
+    0.6345
+   ],
+   "sahi": [
+    0.7342,
+    0.4986,
+    0.6812
+   ]
+  },
+  "2026": {
+   "full": [
+    0.7213,
+    0.4454,
+    0.6426
+   ],
+   "sahi": [
+    0.7377,
+    0.5057,
+    0.6787
+   ]
+  },
+  "fields": "AP, AP_small, VN AP (pycocotools)"
+ },
+ "val_rule_met": true,
+ "note": "9 cach ghep da thu tren val seed 42; seed 2026 chi chay 4 cach de kiem chung."
+}

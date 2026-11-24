@@ -1,0 +1,26 @@
+# Trọng số, gói kết quả lớn: đưa lên GitHub Release
+*.pt
+*.pth
+*.onnx
+*.engine
+*.zip
+*.rar
+# Ảnh không được phân phối lại
+images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+# Môi trường, bộ nhớ đệm
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.bak*
+_cache/
+# Khóa bí mật
+MAPILLARY_TOKEN.txt
+kaggle.json
+.env
+# Nhật ký chạy demo
+prototype/ket_qua/nhat_ky_demo/

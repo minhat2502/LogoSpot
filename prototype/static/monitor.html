@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogoSpot – Theo dõi</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#193b33;--muted:#6b7f76;--line:#dce7df;--bg:#f1f5f2;--accent:#176d50;--bad:#b13e31;--mint:#eaf4ed;--blue:#285eb6}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg)}button{font:inherit;cursor:pointer}
+header{height:76px;background:#fff;border-bottom:1px solid var(--line);padding:0 24px;display:flex;align-items:center;gap:14px}header h1{font-size:25px;letter-spacing:-1px;margin:0}.logo-mark{width:37px;height:37px;display:grid;place-items:center;border-radius:11px;background:var(--accent);color:#fff;font-size:23px;font-weight:700}
+nav{display:flex;gap:4px;margin-left:18px}nav a{padding:7px 12px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:13px;font-weight:600}nav a:hover{background:var(--mint)}nav a.on{background:var(--accent);color:#fff}
+#conn{margin-left:auto;font-size:11px;color:var(--muted);text-align:right}#conn.err{color:var(--bad)}#reset{margin-left:12px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 12px;font-size:12px;color:var(--ink)}#reset.arm{background:var(--bad);color:#fff;border-color:var(--bad)}
+main{padding:18px;display:grid;gap:16px;grid-template-columns:repeat(12,1fr)}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px 18px;min-width:0}.card h2{margin:0 0 10px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:600}
+.kpi{grid-column:span 2}.kpi strong{display:block;font-size:30px;font-weight:700;letter-spacing:-1px;font-variant-numeric:tabular-nums}.kpi small{color:var(--muted);font-size:11px}.kpi.bad strong{color:var(--bad)}
+.wide{grid-column:span 7}.side{grid-column:span 5}.third{grid-column:span 4}
+canvas{width:100%;height:230px;display:block}.legend{display:flex;gap:14px;font-size:11px;color:var(--muted);margin-top:6px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.bars{display:flex;flex-direction:column;gap:7px}.bar{display:grid;grid-template-columns:110px 1fr 34px;gap:8px;align-items:center;font-size:12px}.bar span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}.bar div{height:14px;background:var(--mint);border-radius:4px;overflow:hidden}.bar div b{display:block;height:100%;background:var(--accent);border-radius:4px}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.big{font-size:34px;font-weight:700;letter-spacing:-1px;font-variant-numeric:tabular-nums}.row{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-end}.row small{display:block;color:var(--muted);font-size:11px}
+.note{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.6}.warn{background:#fff8e6;border:1px solid #f0dfae;border-radius:8px;padding:7px 9px;color:#7a5a12}
+table{width:100%;border-collapse:collapse;font-size:12px}td{padding:5px 0;border-bottom:1px solid #edf2ed;vertical-align:top}td:first-child{color:var(--muted);width:42%}.empty{color:var(--muted);font-size:12px;padding:20px 0;text-align:center}
+@media(max-width:1100px){.kpi{grid-column:span 4}.wide,.side,.third{grid-column:span 12}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-mark" aria-hidden="true">L</div><h1>LogoSpot</h1>
+  <nav><a href="/">Nhận diện</a><a href="/monitor" class="on">Theo dõi</a><a href="/docs" target="_blank" rel="noopener">API</a></nav>
+  <span id="conn">Đang kết nối…</span>
+  <button id="reset" type="button" title="Xóa số liệu để bắt đầu buổi trình diễn mới">Đặt lại số liệu</button>
+</header>
+<main>
+  <section class="card kpi"><h2>Ảnh đã xử lý</h2><strong id="k-ok">0</strong><small id="k-req">0 request</small></section>
+  <section class="card kpi"><h2>Logo phát hiện</h2><strong id="k-logos">0</strong><small id="k-brands">0 thương hiệu</small></section>
+  <section class="card kpi" id="kpi-err"><h2>Lỗi</h2><strong id="k-err">0</strong><small id="k-errlist">—</small></section>
+  <section class="card kpi"><h2>Độ trễ trung vị</h2><strong id="k-med">—</strong><small>ms, toàn luồng</small></section>
+  <section class="card kpi"><h2>P95</h2><strong id="k-p95">—</strong><small>ms</small></section>
+  <section class="card kpi"><h2>Lớn nhất</h2><strong id="k-max">—</strong><small id="k-limit">ms</small></section>
+
+  <section class="card wide"><h2>Độ trễ từng ảnh (60 ảnh gần nhất)</h2><canvas id="chart" aria-label="Biểu đồ độ trễ"></canvas>
+    <div class="legend"><span><i style="background:var(--accent)"></i>SAHI-lọc</span><span><i style="background:var(--blue)"></i>Một lượt</span><span><i style="background:var(--bad)"></i>Giới hạn yêu cầu (Mục 2.1.3)</span></div></section>
+  <section class="card side"><h2>Thương hiệu phát hiện nhiều nhất</h2><div class="bars" id="bars"><div class="empty">Chưa có ảnh nào.</div></div></section>
+
+  <section class="card third"><h2>Độ chính xác trên ảnh mẫu có nhãn</h2>
+    <div class="row"><div><small>Precision</small><span class="big" id="a-p">—</span></div><div><small>Recall</small><span class="big" id="a-r">—</span></div></div>
+    <div class="row" style="margin-top:8px"><div><small>Đúng</small><b id="a-tp">0</b></div><div><small>Sai</small><b id="a-fp">0</b></div><div><small>Bỏ sót</small><b id="a-fn">0</b></div><div><small>Số ảnh mẫu</small><b id="a-n">0</b></div></div>
+    <div class="note">Cộng dồn trên các ảnh mẫu đã chạy trong buổi này (tập test v6.1, rút ngẫu nhiên). Đúng = cùng thương hiệu, IoU ≥ 0,5 với hộp nhãn, tại ngưỡng hiển thị.</div></section>
+  <section class="card third"><h2>AP đã đo trên tập test</h2>
+    <div class="row"><div><small>Tự động</small><span class="big" id="r-auto">—</span></div><div><small>SAHI-lọc</small><b id="r-sahi">—</b></div><div><small>Một lượt</small><b id="r-single">—</b></div></div>
+    <div class="note">mAP@0.5:0.95 trên 580 ảnh test v6.1, trung bình hai seed (báo cáo Mục 3.7.4 và 3.8).</div>
+    <div class="note warn">Điểm tin cậy hiển thị cạnh mỗi logo là điểm của mô hình, không phải độ chính xác. Ảnh tải lên không có nhãn nên không tính được độ chính xác riêng cho ảnh đó.</div></section>
+  <section class="card third"><h2>Mô hình và máy chủ</h2><table id="info"><tr><td>Trạng thái</td><td>Đang kiểm tra…</td></tr></table></section>
+</main>
+<script>
+'use strict';
+const $=s=>document.querySelector(s);
+const vn=(x,d=0)=>x==null?'—':Number(x).toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const MODE={sahi:'SAHI-lọc',single:'Một lượt',auto:'Tự động'};
+let limit=1000,health=null,last=null;
+function drawChart(recent){const c=$('#chart'),dpr=devicePixelRatio||1,W=c.clientWidth,H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;const g=c.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+ const L=52,B=22,T=8,R=8,pw=W-L-R,ph=H-T-B;const maxv=Math.max(limit*1.1,...recent.map(r=>r.ms),1);const y=v=>T+ph-v/maxv*ph;
+ g.font='10px Segoe UI';g.fillStyle='#6b7f76';g.strokeStyle='#edf2ed';g.lineWidth=1;g.textAlign='right';g.textBaseline='middle';
+ const lab=v=>maxv>=2000?vn(v/1000,1)+' s':vn(v)+' ms';for(let k=0;k<=4;k++){const v=maxv*k/4;g.beginPath();g.moveTo(L,y(v));g.lineTo(W-R,y(v));g.stroke();g.fillText(lab(v),L-4,y(v));}
+ g.strokeStyle='#b13e31';g.setLineDash([5,4]);g.beginPath();g.moveTo(L,y(limit));g.lineTo(W-R,y(limit));g.stroke();g.setLineDash([]);
+ if(!recent.length){g.textAlign='center';g.fillText('Chưa có ảnh nào',L+pw/2,T+ph/2);return;}
+ const n=60,bw=pw/n;recent.forEach((r,i)=>{const x=L+(n-recent.length+i)*bw;g.fillStyle=r.mode_used==='single'?'#285eb6':'#176d50';const h=Math.max(1.5,r.ms/maxv*ph);g.fillRect(x+1,T+ph-h,Math.max(1,bw-2),h);});
+ g.textAlign='left';g.fillStyle='#6b7f76';g.fillText('cũ',L,H-8);g.textAlign='right';g.fillText('mới nhất',W-R,H-8);}
+function bars(list){const el=$('#bars');if(!list.length){el.innerHTML='<div class="empty">Chưa có logo nào được phát hiện.</div>';return;}const top=list.slice(0,10),mx=top[0][1];el.replaceChildren(...top.map(([b,n])=>{const row=document.createElement('div');row.className='bar';const a=document.createElement('span');a.textContent=b;a.title=b;const t=document.createElement('div'),fill=document.createElement('b');fill.style.width=(n/mx*100)+'%';t.append(fill);const c=document.createElement('span');c.textContent=vn(n);row.append(a,t,c);return row;}));}
+function info(m){const h=health||{},rows=[['Trạng thái',h.ok?'Sẵn sàng':'Chưa sẵn sàng'],['Checkpoint',h.weights||'—'],['SHA-256',(h.sha256||'—').slice(0,16)+'…'],['Thiết bị',m.device||h.device||'—'],['VRAM đang giữ',m.vram_mb==null?'— (CPU)':vn(m.vram_mb,0)+' MB'],['Ngưỡng hiển thị',h.thresholds?`SAHI-lọc ${vn(h.thresholds.sahi,2)} · Một lượt ${vn(h.thresholds.single,3)}`:'—'],['Tự động',h.auto_max_side?`SAHI-lọc nếu cạnh dài ≤ ${vn(h.auto_max_side)} px`:'—'],['Chế độ thực dùng',Object.entries(m.modes_used||{}).map(([k,v])=>`${MODE[k]||k}: ${v}`).join(' · ')||'—'],['Bắt đầu đếm',(m.started_at||'').replace('T',' ')]];
+ $('#info').replaceChildren(...rows.map(([a,b])=>{const tr=document.createElement('tr'),x=document.createElement('td'),y=document.createElement('td');x.textContent=a;y.textContent=b;tr.append(x,y);return tr;}));}
+function render(m){last=m;$('#k-ok').textContent=vn(m.n_ok);$('#k-req').textContent=vn(m.n_requests)+' request';$('#k-logos').textContent=vn(m.n_logos);$('#k-brands').textContent=vn(m.brands.length)+' thương hiệu';$('#k-err').textContent=vn(m.n_errors);$('#kpi-err').classList.toggle('bad',m.n_errors>0);$('#k-errlist').textContent=Object.entries(m.errors).map(([k,v])=>`${k}: ${v}`).join(' · ')||'Không có';
+ $('#k-med').textContent=vn(m.latency_ms.median,1);$('#k-p95').textContent=vn(m.latency_ms.p95,1);$('#k-max').textContent=vn(m.latency_ms.max,1);$('#k-limit').textContent=`ms · giới hạn ${vn(limit)} ms`;
+ const a=m.labeled;$('#a-p').textContent=vn(a.precision,2);$('#a-r').textContent=vn(a.recall,2);$('#a-tp').textContent=vn(a.tp);$('#a-fp').textContent=vn(a.fp);$('#a-fn').textContent=vn(a.fn);$('#a-n').textContent=vn(a.n_images);
+ bars(m.brands);drawChart(m.recent);info(m);}
+async function tick(){try{const r=await fetch('/api/metrics',{cache:'no-store'});const m=await r.json();render(m);$('#conn').className='';$('#conn').textContent='● Cập nhật lúc '+new Date().toLocaleTimeString('vi-VN');}catch(e){$('#conn').className='err';$('#conn').textContent='Mất kết nối máy chủ';}}
+fetch('/api/health').then(r=>r.json()).then(h=>{health=h;limit=String(h.device||'').toLowerCase()==='cpu'?3000:1000;const ref=h.reference_ap||{};$('#r-auto').textContent=vn(ref.auto,3);$('#r-sahi').textContent=vn(ref.sahi,3);$('#r-single').textContent=vn(ref.single,3);if(last)render(last);}).catch(()=>{});
+let armed=null;$('#reset').addEventListener('click',async()=>{const b=$('#reset');if(!armed){b.classList.add('arm');b.textContent='Bấm lần nữa để xóa';armed=setTimeout(()=>{armed=null;b.classList.remove('arm');b.textContent='Đặt lại số liệu';},3000);return;}clearTimeout(armed);armed=null;b.classList.remove('arm');b.textContent='Đặt lại số liệu';await fetch('/api/metrics/reset',{method:'POST'});tick();});
+new ResizeObserver(()=>last&&drawChart(last.recent)).observe($('#chart'));
+tick();setInterval(tick,2000);
+</script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+{
+ "meta": {
+  "time": "2026-11-14 23:35:25",
+  "health": {
+   "ok": true,
+   "status": "ready",
+   "weights": "e7_seed2026_best.pt",
+   "sha256": "98ab54dc3de2800f97aef354b54209bdca8df72b671d9c5027466e49d7e0cdf4",
+   "ultralytics": "8.4.174",
+   "torch": "2.14.1+cu126",
+   "cuda_runtime": "12.6",
+   "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+   "threads": null,
+   "load_s": 3.14,
+   "n_classes": 52,
+   "thresholds": {
+    "sahi": 0.6,
+    "single": 0.445
+   },
+   "imgsz": 1280,
+   "limits": {
+    "max_bytes": 10485760,
+    "max_side": 4096,
+    "formats": [
+     "JPEG",
+     "PNG",
+     "WEBP"
+    ]
+   }
+  },
+  "note": "CẦN XEM = đã chạy, chờ người kiểm tra ảnh trong anh_ket_qua; CHƯA CHẠY = thiếu dữ liệu đầu vào."
+ },
+ "cases": [
+  {
+   "nhom": "Khởi động",
+   "ca": "Thiếu checkpoint",
+   "mong_doi": "health 503, báo thiếu checkpoint",
+   "thuc_te": "HTTP 503: Không tìm thấy checkpoint: LOGOSPOT_WEIGHTS='..\\training\\logospot_v6\\0",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Khởi động",
+   "ca": "Sai SHA-256 checkpoint",
+   "mong_doi": "health 503, không nạp mô hình",
+   "thuc_te": "HTTP 503",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Khởi động",
+   "ca": "Nạp đúng checkpoint và mapping",
+   "mong_doi": "ready, 52 lớp, SHA-256 khớp manifest",
+   "thuc_te": "ready, 52 lớp, 98ab54dc3de2…, NVIDIA GeForce RTX 3060 Laptop GPU, nạp 3.14 s",
+   "dat": "ĐẠT",
+   "bang_chung": "{\"ok\": true, \"status\": \"ready\", \"weights\": \"e7_seed2026_best.pt\", \"sha256\": \"98ab54dc3de2800f97aef354b54209bdca8df72b671d9c5027466e49d7e0cdf4\", \"ultralytics\": \"8.4.174\", \"torch\": \"2.14.1+cu126\", \"cuda_runtime\": \"12.6\", \"device\": \"NVIDIA GeForce RTX 3060 Laptop GPU\", \"threads\": null, \"load_s\": 3.14, \"n_classes\": 52, \"thresholds\": {\"sahi\": 0.6, \"single\": 0.445}, \"imgsz\": 1280, \"limits\": {\"max_bytes\": 10485760, \"max_side\": 4096, \"formats\": [\"JPEG\", \"PNG\", \"WEBP\"]}}"
+  },
+  {
+   "nhom": "Chức năng",
+   "ca": "pepsi_cola.jpg (sahi)",
+   "mong_doi": "JSON hợp lệ; hộp/nhãn đúng khi xem ảnh",
+   "thuc_te": "5 hộp: pepsi; 734.6 ms",
+   "dat": "CẦN XEM",
+   "bang_chung": "ket_qua\\kiem_thu_anh_moi\\anh_ket_qua\\chuc_nang\\pepsi_cola_sahi.jpg"
+  },
+  {
+   "nhom": "Chức năng",
+   "ca": "pepsi_cola.jpg (single)",
+   "mong_doi": "JSON hợp lệ; hộp/nhãn đúng khi xem ảnh",
+   "thuc_te": "6 hộp: pepsi; 108.8 ms",
+   "dat": "CẦN XEM",
+   "bang_chung": "ket_qua\\kiem_thu_anh_moi\\anh_ket_qua\\chuc_nang\\pepsi_cola_single.jpg"
+  },
+  {
+   "nhom": "Chức năng",
+   "ca": "Screenshot 2026-11-14 195310.png (sahi)",
+   "mong_doi": "JSON hợp lệ; hộp/nhãn đúng khi xem ảnh",
+   "thuc_te": "1 hộp: vinamilk; 325.7 ms",
+   "dat": "CẦN XEM",
+   "bang_chung": "ket_qua\\kiem_thu_anh_moi\\anh_ket_qua\\chuc_nang\\Screenshot 2026-11-14 195310_sahi.jpg"
+  },
+  {
+   "nhom": "Chức năng",
+   "ca": "Screenshot 2026-11-14 195310.png (single)",
+   "mong_doi": "JSON hợp lệ; hộp/nhãn đúng khi xem ảnh",
+   "thuc_te": "0 hộp: -; 94.6 ms",
+   "dat": "CẦN XEM",
+   "bang_chung": "ket_qua\\kiem_thu_anh_moi\\anh_ket_qua\\chuc_nang\\Screenshot 2026-11-14 195310_single.jpg"
+  },
+  {
+   "nhom": "Chức năng",
+   "ca": "vina.jpg (sahi)",
+   "mong_doi": "JSON hợp lệ; hộp/nhãn đúng khi xem ảnh",
+   "thuc_te": "31 hộp: vinamilk; 662.5 ms",
+   "dat": "CẦN XEM",
+   "bang_chung": "ket_qua\\kiem_thu_anh_moi\\anh_ket_qua\\chuc_nang\\vina_sahi.jpg"
+  },
+  {
+   "nhom": "Chức năng",
+   "ca": "vina.jpg (single)",
+   "mong_doi": "JSON hợp lệ; hộp/nhãn đúng khi xem ảnh",
+   "thuc_te": "32 hộp: vinamilk; 123.3 ms",
+   "dat": "CẦN XEM",
+   "bang_chung": "ket_qua\\kiem_thu_anh_moi\\anh_ket_qua\\chuc_nang\\vina_single.jpg"
+  },
+  {
+   "nhom": "Âm tính",
+   "ca": "billiards-2795505_1280.jpg (sahi)",
+   "mong_doi": "HTTP 200, không lỗi; phát hiện sai được ghi lại",
+   "thuc_te": "HTTP 200; 0 phát hiện sai",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Âm tính",
+   "ca": "billiards-2795505_1280.jpg (single)",
+   "mong_doi": "HTTP 200, không lỗi; phát hiện sai được ghi lại",
+   "thuc_te": "HTTP 200; 0 phát hiện sai",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Âm tính",
+   "ca": "cay.jpg (sahi)",
+   "mong_doi": "HTTP 200, không lỗi; phát hiện sai được ghi lại",
+   "thuc_te": "HTTP 200; 0 phát hiện sai",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Âm tính",
+   "ca": "cay.jpg (single)",
+   "mong_doi": "HTTP 200, không lỗi; phát hiện sai được ghi lại",
+   "thuc_te": "HTTP 200; 0 phát hiện sai",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Âm tính",
+   "ca": "IMG_9369.jpg (sahi)",
+   "mong_doi": "HTTP 200, không lỗi; phát hiện sai được ghi lại",
+   "thuc_te": "HTTP 200; 0 phát hiện sai",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Âm tính",
+   "ca": "IMG_9369.jpg (single)",
+   "mong_doi": "HTTP 200, không lỗi; phát hiện sai được ghi lại",
+   "thuc_te": "HTTP 200; 0 phát hiện sai",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Đầu vào",
+   "ca": "Tệp rỗng",
+   "mong_doi": "Từ chối, mã lỗi empty_file",
+   "thuc_te": "HTTP 400, empty_file: Tệp rỗng",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Đầu vào",
+   "ca": "Tệp JPEG hỏng (cắt còn 200 byte)",
+   "mong_doi": "Từ chối, mã lỗi corrupt_image",
+   "thuc_te": "HTTP 400, corrupt_image: Tệp hỏng hoặc không phải ảnh (OSError)",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Đầu vào",
+   "ca": "Tệp văn bản đổi đuôi .jpg",
+   "mong_doi": "Từ chối, mã lỗi corrupt_image/bad_format",
+   "thuc_te": "HTTP 400, corrupt_image: Tệp hỏng hoặc không phải ảnh (UnidentifiedImageError)",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Đầu vào",
+   "ca": "Ảnh GIF",
+   "mong_doi": "Từ chối, mã lỗi bad_format",
+   "thuc_te": "HTTP 415, bad_format: Định dạng GIF không được hỗ trợ (JPEG, PNG, WebP)",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Giới hạn",
+   "ca": "Tệp đúng 10 MiB",
+   "mong_doi": "HTTP 200",
+   "thuc_te": "HTTP 200, 0 ô, không thu nhỏ (64x64)",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Giới hạn",
+   "ca": "Tệp 10 MiB + 1 byte",
+   "mong_doi": "HTTP 413",
+   "thuc_te": "HTTP 413, file_too_large",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Giới hạn",
+   "ca": "Ảnh 4096 x 64 px",
+   "mong_doi": "HTTP 200",
+   "thuc_te": "HTTP 200, 9 ô, không thu nhỏ (4096x64)",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Giới hạn",
+   "ca": "Ảnh 4097 x 64 px",
+   "mong_doi": "HTTP 413",
+   "thuc_te": "HTTP 413, image_too_large",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Giới hạn",
+   "ca": "Ảnh 64 x 4097 px",
+   "mong_doi": "HTTP 413",
+   "thuc_te": "HTTP 413, image_too_large",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Tọa độ",
+   "ca": "Ảnh ngang (gốc)",
+   "mong_doi": "Hộp nằm trong ảnh hiển thị",
+   "thuc_te": "5 hộp, {'width': 1000, 'height': 667}",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Tọa độ",
+   "ca": "Ảnh dọc (xoay 90°, không EXIF)",
+   "mong_doi": "Kích thước hoán đổi, hộp nằm trong ảnh",
+   "thuc_te": "{'width': 667, 'height': 1000}, 18 hộp",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Tọa độ",
+   "ca": "EXIF Orientation=6",
+   "mong_doi": "Kích thước = ảnh gốc; hộp score ≥ 0,05 trùng ảnh gốc (IoU ≥ 0,99)",
+   "thuc_te": "{'width': 1000, 'height': 667}; khớp 4/4 hộp",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Tọa độ",
+   "ca": "EXIF Orientation=3",
+   "mong_doi": "Kích thước = ảnh gốc; hộp score ≥ 0,05 trùng ảnh gốc (IoU ≥ 0,99)",
+   "thuc_te": "{'width': 1000, 'height': 667}; khớp 4/4 hộp",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Tọa độ",
+   "ca": "EXIF Orientation=8",
+   "mong_doi": "Kích thước = ảnh gốc; hộp score ≥ 0,05 trùng ảnh gốc (IoU ≥ 0,99)",
+   "thuc_te": "{'width': 1000, 'height': 667}; khớp 4/4 hộp",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Tích hợp",
+   "ca": "20 ảnh validation, SAHI-lọc, conf 0,001 so với luồng đã chấm AP",
+   "mong_doi": "Mọi hộp score ≥ 0,05 ghép được (cùng nhãn, IoU ≥ 0,99, |Δscore| ≤ 1e-3)",
+   "thuc_te": "20/20 ảnh đạt; 428 cặp; sát ngưỡng 0; tại 0,60: 58/58 hộp khớp",
+   "dat": "ĐẠT",
+   "bang_chung": "[{\"file\": \"fl47_train_000001360.png\", \"pairs\": 5, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_train_000001168.png\", \"pairs\": 1, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_train_000000730.png\", \"pairs\": 86, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_train_000000528.png\", \"pairs\": 3, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_train_000000148.png\", \"pairs\": 7, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_test_000001222.png\", \"pairs\": 4, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_test_000001997.png\", \"pairs\": 3, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_test_000002046.png\", \"pairs\": 5, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_test_000000923.png\", \"pairs\": 10, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_test_000000467.png\", \"pairs\": 2, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_test_000000023.png\", \"pairs\": 12, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"fl47_test_000000533.png\", \"pairs\": 10, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"vn20_p13_t2373.jpg\", \"pairs\": 5, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"vn20_p13_t2541.jpg\", \"pairs\": 54, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"vn20_p14_t2611.jpg\", \"pairs\": 40, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"vn20_p17_t3436.jpg\", \"pairs\": 11, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"vn20_p17_t3552.jpg\", \"pairs\": 100, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"vn20_p17_t3613.jpg\", \"pairs\": 52, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"vn20_p18_t3789.jpg\", \"pairs\": 13, \"fail_backend\": 0, \"fail_ref\": 0}, {\"file\": \"vn20_p18_t3878.jpg\", \"pairs\": 5, \"fail_backend\": 0, \"fail_ref\": 0}]"
+  },
+  {
+   "nhom": "Hiệu năng",
+   "ca": "single, tat_ca (n=200, NVIDIA GeForce RTX 3060 Laptop GPU)",
+   "mong_doi": "Toàn luồng ≤ 1000 ms",
+   "thuc_te": "trung vị 40.8 ms, P95 85.3 ms, max 225.3 ms, 0 ảnh vượt",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Hiệu năng",
+   "ca": "single, canh_dai<=2048 (n=188, NVIDIA GeForce RTX 3060 Laptop GPU)",
+   "mong_doi": "Toàn luồng ≤ 1000 ms",
+   "thuc_te": "trung vị 40.1 ms, P95 61.4 ms, max 125.3 ms, 0 ảnh vượt",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Hiệu năng",
+   "ca": "single, 2048<canh_dai<=4096 (n=12, NVIDIA GeForce RTX 3060 Laptop GPU)",
+   "mong_doi": "Toàn luồng ≤ 1000 ms",
+   "thuc_te": "trung vị 89.0 ms, P95 220.1 ms, max 225.3 ms, 0 ảnh vượt",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Hiệu năng",
+   "ca": "sahi, tat_ca (n=200, NVIDIA GeForce RTX 3060 Laptop GPU)",
+   "mong_doi": "Toàn luồng ≤ 1000 ms",
+   "thuc_te": "trung vị 199.0 ms, P95 838.3 ms, max 2286.9 ms, 5 ảnh vượt",
+   "dat": "BÁO ĐỘ LỆCH",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Hiệu năng",
+   "ca": "sahi, canh_dai<=2048 (n=188, NVIDIA GeForce RTX 3060 Laptop GPU)",
+   "mong_doi": "Toàn luồng ≤ 1000 ms",
+   "thuc_te": "trung vị 197.5 ms, P95 524.2 ms, max 602.9 ms, 0 ảnh vượt",
+   "dat": "ĐẠT",
+   "bang_chung": ""
+  },
+  {
+   "nhom": "Hiệu năng",
+   "ca": "sahi, 2048<canh_dai<=4096 (n=12, NVIDIA GeForce RTX 3060 Laptop GPU)",
+   "mong_doi": "Toàn luồng ≤ 1000 ms",
+   "thuc_te": "trung vị 909.6 ms, P95 2092.4 ms, max 2286.9 ms, 5 ảnh vượt",
+   "dat": "BÁO ĐỘ LỆCH",
+   "bang_chung": ""
+  }
+ ]
+}

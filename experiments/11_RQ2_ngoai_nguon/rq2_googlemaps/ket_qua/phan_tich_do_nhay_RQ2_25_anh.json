@@ -1,0 +1,236 @@
+{
+  "analysis": "Phân tích độ nhạy hậu nghiệm RQ2 trên 25 ảnh",
+  "interpretation": "Ảnh được chọn theo lỗi của chính mô hình trên tập chấm. Kết quả chỉ mô tả tập con đã chọn, không ước lượng khả năng tổng quát hóa. Kết quả RQ2 chính tính trên 276 ảnh.",
+  "model": "YOLO26s E7, seed 2026, 1280 px",
+  "selection_rule": "Xếp theo số hộp được phân loại bỏ sót ở SAHI-lọc 0,60 giảm dần, nếu bằng nhau xếp tên ảnh tăng dần. Giữ 25 ảnh cuối bảng xếp hạng, cùng quy tắc với lần lọc trước.",
+  "source_sha256": {
+    "ket_qua_RQ2_gmaps.zip": "c41338f5858f204e72e380c034d3307cefe22b86217e075a83a77a282a80197c",
+    "viz_scripts.zip": "a0840a7b2bc0343c4bfc69483d5e594ed747fa93eceede2529ab2238343afe78"
+  },
+  "kept_images": [
+    {
+      "image_id": 95,
+      "file_name": "hp_14.jpg",
+      "group_id": "gm180",
+      "n_boxes": 3,
+      "n_missed": 0
+    },
+    {
+      "image_id": 233,
+      "file_name": "hp_15.jpg",
+      "group_id": "gm181",
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 234,
+      "file_name": "hp_17.jpg",
+      "group_id": "gm183",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 98,
+      "file_name": "hp_20.jpg",
+      "group_id": "gm186",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 99,
+      "file_name": "hp_22.jpg",
+      "group_id": "gm188",
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 237,
+      "file_name": "hp_23.jpg",
+      "group_id": "gm189",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 100,
+      "file_name": "hp_24.jpg",
+      "group_id": "gm190",
+      "n_boxes": 3,
+      "n_missed": 0
+    },
+    {
+      "image_id": 238,
+      "file_name": "hp_25.jpg",
+      "group_id": "gm191",
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 239,
+      "file_name": "hp_28.jpg",
+      "group_id": "gm193",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 103,
+      "file_name": "hp_29.jpg",
+      "group_id": "gm194",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 240,
+      "file_name": "hp_30.jpg",
+      "group_id": "gm195",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 104,
+      "file_name": "hp_31.jpg",
+      "group_id": "gm196",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 241,
+      "file_name": "hp_32.jpg",
+      "group_id": "gm197",
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 108,
+      "file_name": "pepsi_03.jpg",
+      "group_id": "gm204",
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 245,
+      "file_name": "pepsi_04.jpg",
+      "group_id": "gm205",
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 247,
+      "file_name": "pepsi_07.jpg",
+      "group_id": "gm208",
+      "n_boxes": 22,
+      "n_missed": 0
+    },
+    {
+      "image_id": 254,
+      "file_name": "pepsi_20.jpg",
+      "group_id": "gm219",
+      "n_boxes": 3,
+      "n_missed": 0
+    },
+    {
+      "image_id": 118,
+      "file_name": "pepsi_30.jpg",
+      "group_id": "gm228",
+      "n_boxes": 4,
+      "n_missed": 0
+    },
+    {
+      "image_id": 261,
+      "file_name": "starbucks_02.jpg",
+      "group_id": "gm231",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 125,
+      "file_name": "starbucks_13.jpg",
+      "group_id": "gm242",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 129,
+      "file_name": "starbucks_21.jpg",
+      "group_id": "gm250",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 272,
+      "file_name": "starbucks_24.jpg",
+      "group_id": "gm253",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 132,
+      "file_name": "starbucks_27.jpg",
+      "group_id": "gm256",
+      "n_boxes": 2,
+      "n_missed": 0
+    },
+    {
+      "image_id": 134,
+      "file_name": "starbucks_33.jpg",
+      "group_id": "gm262",
+      "n_boxes": 1,
+      "n_missed": 0
+    },
+    {
+      "image_id": 55,
+      "file_name": "starbucks_37.jpg",
+      "group_id": "gm266",
+      "n_boxes": 1,
+      "n_missed": 0
+    }
+  ],
+  "n_source_images": 276,
+  "n_images": 25,
+  "n_places": 25,
+  "n_boxes": 62,
+  "n_small_boxes": 17,
+  "n_boxes_per_class": {
+    "adidas": 0,
+    "apple": 0,
+    "carlsberg": 0,
+    "cocacola": 0,
+    "ford": 0,
+    "heineken": 0,
+    "hp": 21,
+    "pepsi": 33,
+    "starbucks": 8
+  },
+  "n_classes_with_ground_truth": 3,
+  "modes": {
+    "single": {
+      "recall_threshold": 0.445,
+      "full_rq2": {
+        "AP50": 0.40629268851754036,
+        "AP": 0.25636565923043425,
+        "APs": 0.09209613152994539,
+        "Recall": 0.24256012905299512
+      },
+      "posthoc_subset": {
+        "AP50": 0.945509887123166,
+        "AP": 0.6377045861814661,
+        "APs": 0.5982856417509882,
+        "Recall": 0.9062049062049061
+      }
+    },
+    "sahi": {
+      "recall_threshold": 0.6,
+      "full_rq2": {
+        "AP50": 0.49706116688107693,
+        "AP": 0.2984100401679986,
+        "APs": 0.1955920246964867,
+        "Recall": 0.2984280535876618
+      },
+      "posthoc_subset": {
+        "AP50": 0.9604022026852544,
+        "AP": 0.6508356233348478,
+        "APs": 0.6982753632506108,
+        "Recall": 0.9682539682539683
+      }
+    }
+  }
+}

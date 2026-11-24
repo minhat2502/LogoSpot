@@ -1,0 +1,15 @@
+{
+  "scope": "batch 1, ảnh PIL đã nạp sẵn → Detections (gồm tiền xử lý, suy luận, hậu xử lý; không gồm đọc file)",
+  "precision": "FP32",
+  "runtime": "PyTorch (rfdetr.predict, chưa optimize_for_inference/TensorRT)",
+  "device": "Tesla T4",
+  "resolution": 512,
+  "warmup": 50,
+  "measured": 200,
+  "median_ms": 34.31389600063994,
+  "p95_ms": 36.680329099726805,
+  "fps_from_median": 29.142712328012834,
+  "params": 31902486,
+  "GFLOPs": 29.771254784,
+  "best_pth_MB": 122.00524806976318
+}

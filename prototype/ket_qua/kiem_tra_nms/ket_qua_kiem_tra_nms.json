@@ -1,0 +1,28 @@
+{
+ "mac_dinh_nms_None": {
+  "autobackend_end2end": false,
+  "head_end2end": false,
+  "median_ms": 28.8,
+  "n_dets": 9815,
+  "all": {
+   "AP": 0.7213,
+   "AP50": 0.8837,
+   "APs": 0.4454
+  },
+  "QT": 0.7705,
+  "VN": 0.6426
+ },
+ "khong_NMS_nms_False": {
+  "autobackend_end2end": true,
+  "head_end2end": true,
+  "median_ms": 25.0,
+  "n_dets": 10202,
+  "all": {
+   "AP": 0.7021,
+   "AP50": 0.8633,
+   "APs": 0.4248
+  },
+  "QT": 0.7546,
+  "VN": 0.618
+ }
+}

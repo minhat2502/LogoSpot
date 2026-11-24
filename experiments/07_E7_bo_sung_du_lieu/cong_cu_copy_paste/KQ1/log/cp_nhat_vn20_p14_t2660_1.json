@@ -1,0 +1,57 @@
+{
+ "image": "cp_nhat_vn20_p14_t2660_1.jpg",
+ "background": "vn20_p14_t2660.jpg",
+ "creator": "nhat",
+ "created_at": "2026-11-06T13:00:58.555Z",
+ "width": 1093,
+ "height": 815,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 7,
+ "pasted": [
+  {
+   "class_id": 18,
+   "class_name": "yody",
+   "crop": "c18_yody__vn20_p11_t1922__b0.png",
+   "crop_source_image": "vn20_p11_t1922",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 16,
+   "short_side_at_train_px": 10.3,
+   "box_xyxy_px": [
+    38.2,
+    658.1,
+    59.3,
+    666.9
+   ],
+   "yolo": [
+    18,
+    0.044625841537053984,
+    0.8128834355828221,
+    0.01933607841759617,
+    0.010837127440566242
+   ]
+  },
+  {
+   "class_id": 18,
+   "class_name": "yody",
+   "crop": "c18_yody__vn20_p11_t1922__b0.png",
+   "crop_source_image": "vn20_p11_t1922",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 16,
+   "short_side_at_train_px": 10.3,
+   "box_xyxy_px": [
+    1056.9,
+    317.1,
+    1078.1,
+    325.9
+   ],
+   "yolo": [
+    18,
+    0.9766697163769442,
+    0.39447852760736196,
+    0.01933607841759621,
+    0.010837127440566101
+   ]
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "label": "tu_dong",
+ "n_images": 50,
+ "warmup": 10,
+ "target_ms": 3000.0,
+ "image_list": [
+  "vn20_p4_t247.jpg",
+  "fl47_test_000001296.png",
+  "vn20_p12_t2064.jpg",
+  "OWEN_ADD_019.png",
+  "fl47_test_000000457.png",
+  "fl47_test_000000168.png",
+  "fl47_test_000002106.png",
+  "vn20_p11_t2019.jpg",
+  "fl47_test_000000023.png",
+  "vn20_p11_t2012.jpg",
+  "fl47_test_000002213.png",
+  "vn20_p12_t2206.jpg",
+  "vn20_p12_t2177.png",
+  "OWEN_ADD_016.png",
+  "fl47_test_000001857.png",
+  "fl47_test_000001840.png",
+  "vn20_p17_t3392.jpg",
+  "fl47_train_000000958.png",
+  "vn20_p18_t3794.jpg",
+  "fl47_train_000001789.png",
+  "fl47_test_000001364.png",
+  "fl47_test_000001317.png",
+  "vn20_p4_t27.jpg",
+  "fl47_test_000000704.png",
+  "fl47_test_000000632.png",
+  "fl47_test_000001447.png",
+  "fl47_test_000000420.png",
+  "fl47_test_000000546.png",
+  "fl47_test_000001145.png",
+  "vn20_p12_t2245.jpg",
+  "fl47_test_000001795.png",
+  "fl47_test_000000811.png",
+  "vn20_p4_t120.jpg",
+  "fl47_test_000001533.png",
+  "fl47_test_000000252.png",
+  "fl47_test_000001160.png",
+  "fl47_test_000000317.png",
+  "fl47_train_000001033.png",
+  "vn20_p4_t256.jpg",
+  "fl47_train_000000449.png",
+  "vn20_p17_t3378.png",
+  "fl47_test_000000859.png",
+  "fl47_test_000001845.png",
+  "fl47_test_000001153.png",
+  "vn20_p18_t3827.jpg",
+  "vn20_p12_t2267.jpg",
+  "vn20_p18_t3644.jpg",
+  "vn20_p14_t2671.jpg",
+  "vn20_p13_t2446.jpg",
+  "fl47_test_000000209.png"
+ ],
+ "env": {
+  "python": "3.11.9",
+  "os": "Windows-10-10.0.26200-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "torch": "2.14.1+cu126",
+  "cuda_runtime_torch": "12.6",
+  "cudnn": 91002,
+  "ultralytics": "8.4.174",
+  "device": "cpu",
+  "precision": "FP32",
+  "batch": 1,
+  "sahi": "0.14.0",
+  "threads": 4,
+  "ram_gb": 15.2,
+  "weights_sha256": "98ab54dc3de2800f97aef354b54209bdca8df72b671d9c5027466e49d7e0cdf4"
+ },
+ "load_checkpoint_s": 0.07,
+ "warmup_s": {
+  "single": 5.88,
+  "sahi": 14.0,
+  "auto": 14.61
+ },
+ "results": {
+  "single": {
+   "tat_ca": {
+    "model_ms": {
+     "n": 50,
+     "median_ms": 251.3,
+     "p95_ms": 305.8,
+     "max_ms": 324.5,
+     "mean_ms": 260.6,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "pipeline_ms": {
+     "n": 50,
+     "median_ms": 274.4,
+     "p95_ms": 339.7,
+     "max_ms": 389.9,
+     "mean_ms": 275.4,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "tiles_median": 0.0
+   },
+   "canh_dai<=2048": {
+    "model_ms": {
+     "n": 49,
+     "median_ms": 250.8,
+     "p95_ms": 305.8,
+     "max_ms": 324.5,
+     "mean_ms": 260.0,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "pipeline_ms": {
+     "n": 49,
+     "median_ms": 274.1,
+     "p95_ms": 329.3,
+     "max_ms": 378.4,
+     "mean_ms": 273.0,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "tiles_median": 0
+   },
+   "2048<canh_dai<=4096": {
+    "model_ms": {
+     "n": 1,
+     "median_ms": 287.0,
+     "p95_ms": 287.0,
+     "max_ms": 287.0,
+     "mean_ms": 287.0,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "pipeline_ms": {
+     "n": 1,
+     "median_ms": 389.9,
+     "p95_ms": 389.9,
+     "max_ms": 389.9,
+     "mean_ms": 389.9,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "tiles_median": 0
+   }
+  },
+  "sahi": {
+   "tat_ca": {
+    "model_ms": {
+     "n": 50,
+     "median_ms": 1820.7,
+     "p95_ms": 4954.9,
+     "max_ms": 8031.6,
+     "mean_ms": 1854.7,
+     "n_over_target": 4,
+     "pass_rate": 0.92
+    },
+    "pipeline_ms": {
+     "n": 50,
+     "median_ms": 1821.4,
+     "p95_ms": 4888.5,
+     "max_ms": 8472.2,
+     "mean_ms": 1877.5,
+     "n_over_target": 4,
+     "pass_rate": 0.92
+    },
+    "tiles_median": 4.0
+   },
+   "canh_dai<=2048": {
+    "model_ms": {
+     "n": 49,
+     "median_ms": 1820.7,
+     "p95_ms": 4829.1,
+     "max_ms": 4991.7,
+     "mean_ms": 1728.7,
+     "n_over_target": 3,
+     "pass_rate": 0.9388
+    },
+    "pipeline_ms": {
+     "n": 49,
+     "median_ms": 1819.4,
+     "p95_ms": 4876.7,
+     "max_ms": 5132.5,
+     "mean_ms": 1742.9,
+     "n_over_target": 3,
+     "pass_rate": 0.9388
+    },
+    "tiles_median": 4
+   },
+   "2048<canh_dai<=4096": {
+    "model_ms": {
+     "n": 1,
+     "median_ms": 8031.6,
+     "p95_ms": 8031.6,
+     "max_ms": 8031.6,
+     "mean_ms": 8031.6,
+     "n_over_target": 1,
+     "pass_rate": 0.0
+    },
+    "pipeline_ms": {
+     "n": 1,
+     "median_ms": 8472.2,
+     "p95_ms": 8472.2,
+     "max_ms": 8472.2,
+     "mean_ms": 8472.2,
+     "n_over_target": 1,
+     "pass_rate": 0.0
+    },
+    "tiles_median": 20
+   }
+  },
+  "auto": {
+   "tat_ca": {
+    "model_ms": {
+     "n": 50,
+     "median_ms": 1801.4,
+     "p95_ms": 2535.0,
+     "max_ms": 2667.5,
+     "mean_ms": 1442.5,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "pipeline_ms": {
+     "n": 50,
+     "median_ms": 1828.9,
+     "p95_ms": 2563.7,
+     "max_ms": 2625.3,
+     "mean_ms": 1459.2,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "tiles_median": 4.0
+   },
+   "canh_dai<=2048": {
+    "model_ms": {
+     "n": 49,
+     "median_ms": 1805.5,
+     "p95_ms": 2535.0,
+     "max_ms": 2667.5,
+     "mean_ms": 1465.6,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "pipeline_ms": {
+     "n": 49,
+     "median_ms": 1828.9,
+     "p95_ms": 2563.7,
+     "max_ms": 2625.3,
+     "mean_ms": 1481.0,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "tiles_median": 4
+   },
+   "2048<canh_dai<=4096": {
+    "model_ms": {
+     "n": 1,
+     "median_ms": 311.6,
+     "p95_ms": 311.6,
+     "max_ms": 311.6,
+     "mean_ms": 311.6,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "pipeline_ms": {
+     "n": 1,
+     "median_ms": 392.6,
+     "p95_ms": 392.6,
+     "max_ms": 392.6,
+     "mean_ms": 392.6,
+     "n_over_target": 0,
+     "pass_rate": 1.0
+    },
+    "tiles_median": 0
+   }
+  }
+ },
+ "note": "n=0 nghĩa là không có ảnh trong nhóm; không suy diễn. Mục tiêu so với 'pipeline_ms' (toàn luồng). Thời gian nạp checkpoint và khởi động ghi riêng."
+}

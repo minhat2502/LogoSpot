@@ -1,0 +1,388 @@
+{
+  "flickr47_to_combined52": [
+    {
+      "original_id": 0,
+      "original_name": "HP",
+      "combined_id": 19,
+      "combined_name": "hp"
+    },
+    {
+      "original_id": 1,
+      "original_name": "adidas_symbol",
+      "combined_id": 0,
+      "combined_name": "adidas"
+    },
+    {
+      "original_id": 2,
+      "original_name": "adidas_text",
+      "combined_id": 0,
+      "combined_name": "adidas"
+    },
+    {
+      "original_id": 3,
+      "original_name": "aldi",
+      "combined_id": 1,
+      "combined_name": "aldi"
+    },
+    {
+      "original_id": 4,
+      "original_name": "apple",
+      "combined_id": 2,
+      "combined_name": "apple"
+    },
+    {
+      "original_id": 5,
+      "original_name": "becks_symbol",
+      "combined_id": 3,
+      "combined_name": "becks"
+    },
+    {
+      "original_id": 6,
+      "original_name": "becks_text",
+      "combined_id": 3,
+      "combined_name": "becks"
+    },
+    {
+      "original_id": 7,
+      "original_name": "bmw",
+      "combined_id": 4,
+      "combined_name": "bmw"
+    },
+    {
+      "original_id": 8,
+      "original_name": "carlsberg_symbol",
+      "combined_id": 5,
+      "combined_name": "carlsberg"
+    },
+    {
+      "original_id": 9,
+      "original_name": "carlsberg_text",
+      "combined_id": 5,
+      "combined_name": "carlsberg"
+    },
+    {
+      "original_id": 10,
+      "original_name": "chimay_symbol",
+      "combined_id": 6,
+      "combined_name": "chimay"
+    },
+    {
+      "original_id": 11,
+      "original_name": "chimay_text",
+      "combined_id": 6,
+      "combined_name": "chimay"
+    },
+    {
+      "original_id": 12,
+      "original_name": "cocacola",
+      "combined_id": 7,
+      "combined_name": "cocacola"
+    },
+    {
+      "original_id": 13,
+      "original_name": "corona_symbol",
+      "combined_id": 8,
+      "combined_name": "corona"
+    },
+    {
+      "original_id": 14,
+      "original_name": "corona_text",
+      "combined_id": 8,
+      "combined_name": "corona"
+    },
+    {
+      "original_id": 15,
+      "original_name": "dhl",
+      "combined_id": 9,
+      "combined_name": "dhl"
+    },
+    {
+      "original_id": 16,
+      "original_name": "erdinger_symbol",
+      "combined_id": 10,
+      "combined_name": "erdinger"
+    },
+    {
+      "original_id": 17,
+      "original_name": "erdinger_text",
+      "combined_id": 10,
+      "combined_name": "erdinger"
+    },
+    {
+      "original_id": 18,
+      "original_name": "esso_symbol",
+      "combined_id": 11,
+      "combined_name": "esso"
+    },
+    {
+      "original_id": 19,
+      "original_name": "esso_text",
+      "combined_id": 11,
+      "combined_name": "esso"
+    },
+    {
+      "original_id": 20,
+      "original_name": "fedex",
+      "combined_id": 12,
+      "combined_name": "fedex"
+    },
+    {
+      "original_id": 21,
+      "original_name": "ferrari",
+      "combined_id": 13,
+      "combined_name": "ferrari"
+    },
+    {
+      "original_id": 22,
+      "original_name": "ford",
+      "combined_id": 14,
+      "combined_name": "ford"
+    },
+    {
+      "original_id": 23,
+      "original_name": "fosters_symbol",
+      "combined_id": 15,
+      "combined_name": "fosters"
+    },
+    {
+      "original_id": 24,
+      "original_name": "fosters_text",
+      "combined_id": 15,
+      "combined_name": "fosters"
+    },
+    {
+      "original_id": 25,
+      "original_name": "google",
+      "combined_id": 16,
+      "combined_name": "google"
+    },
+    {
+      "original_id": 26,
+      "original_name": "guinness_symbol",
+      "combined_id": 17,
+      "combined_name": "guinness"
+    },
+    {
+      "original_id": 27,
+      "original_name": "guinness_text",
+      "combined_id": 17,
+      "combined_name": "guinness"
+    },
+    {
+      "original_id": 28,
+      "original_name": "heineken",
+      "combined_id": 18,
+      "combined_name": "heineken"
+    },
+    {
+      "original_id": 29,
+      "original_name": "milka",
+      "combined_id": 20,
+      "combined_name": "milka"
+    },
+    {
+      "original_id": 30,
+      "original_name": "nvidia_symbol",
+      "combined_id": 21,
+      "combined_name": "nvidia"
+    },
+    {
+      "original_id": 31,
+      "original_name": "nvidia_text",
+      "combined_id": 21,
+      "combined_name": "nvidia"
+    },
+    {
+      "original_id": 32,
+      "original_name": "paulaner_symbol",
+      "combined_id": 22,
+      "combined_name": "paulaner"
+    },
+    {
+      "original_id": 33,
+      "original_name": "paulaner_text",
+      "combined_id": 22,
+      "combined_name": "paulaner"
+    },
+    {
+      "original_id": 34,
+      "original_name": "pepsi_symbol",
+      "combined_id": 23,
+      "combined_name": "pepsi"
+    },
+    {
+      "original_id": 35,
+      "original_name": "pepsi_text",
+      "combined_id": 23,
+      "combined_name": "pepsi"
+    },
+    {
+      "original_id": 36,
+      "original_name": "rittersport",
+      "combined_id": 24,
+      "combined_name": "rittersport"
+    },
+    {
+      "original_id": 37,
+      "original_name": "shell",
+      "combined_id": 25,
+      "combined_name": "shell"
+    },
+    {
+      "original_id": 38,
+      "original_name": "singha_symbol",
+      "combined_id": 26,
+      "combined_name": "singha"
+    },
+    {
+      "original_id": 39,
+      "original_name": "singha_text",
+      "combined_id": 26,
+      "combined_name": "singha"
+    },
+    {
+      "original_id": 40,
+      "original_name": "starbucks",
+      "combined_id": 27,
+      "combined_name": "starbucks"
+    },
+    {
+      "original_id": 41,
+      "original_name": "stellaartois_symbol",
+      "combined_id": 28,
+      "combined_name": "stellaartois"
+    },
+    {
+      "original_id": 42,
+      "original_name": "stellaartois_text",
+      "combined_id": 28,
+      "combined_name": "stellaartois"
+    },
+    {
+      "original_id": 43,
+      "original_name": "texaco",
+      "combined_id": 29,
+      "combined_name": "texaco"
+    },
+    {
+      "original_id": 44,
+      "original_name": "tsingtao_symbol",
+      "combined_id": 30,
+      "combined_name": "tsingtao"
+    },
+    {
+      "original_id": 45,
+      "original_name": "tsingtao_text",
+      "combined_id": 30,
+      "combined_name": "tsingtao"
+    },
+    {
+      "original_id": 46,
+      "original_name": "ups",
+      "combined_id": 31,
+      "combined_name": "ups"
+    }
+  ],
+  "vn20_to_combined52": [
+    {
+      "original_id": 0,
+      "original_name": "acb",
+      "combined_id": 32
+    },
+    {
+      "original_id": 1,
+      "original_name": "agribank",
+      "combined_id": 33
+    },
+    {
+      "original_id": 2,
+      "original_name": "bidv",
+      "combined_id": 34
+    },
+    {
+      "original_id": 3,
+      "original_name": "mbbank",
+      "combined_id": 35
+    },
+    {
+      "original_id": 4,
+      "original_name": "techcombank",
+      "combined_id": 36
+    },
+    {
+      "original_id": 5,
+      "original_name": "vietcombank",
+      "combined_id": 37
+    },
+    {
+      "original_id": 6,
+      "original_name": "vietinbank",
+      "combined_id": 38
+    },
+    {
+      "original_id": 7,
+      "original_name": "vpbank",
+      "combined_id": 39
+    },
+    {
+      "original_id": 8,
+      "original_name": "fpt",
+      "combined_id": 40
+    },
+    {
+      "original_id": 9,
+      "original_name": "mobifone",
+      "combined_id": 41
+    },
+    {
+      "original_id": 10,
+      "original_name": "viettel",
+      "combined_id": 42
+    },
+    {
+      "original_id": 11,
+      "original_name": "vnpt",
+      "combined_id": 43
+    },
+    {
+      "original_id": 12,
+      "original_name": "bitis",
+      "combined_id": 44
+    },
+    {
+      "original_id": 13,
+      "original_name": "canifa",
+      "combined_id": 45
+    },
+    {
+      "original_id": 14,
+      "original_name": "sabeco",
+      "combined_id": 46
+    },
+    {
+      "original_id": 15,
+      "original_name": "vinfast",
+      "combined_id": 47
+    },
+    {
+      "original_id": 16,
+      "original_name": "vinamilk",
+      "combined_id": 48
+    },
+    {
+      "original_id": 17,
+      "original_name": "thtruemilk",
+      "combined_id": 49
+    },
+    {
+      "original_id": 18,
+      "original_name": "yody",
+      "combined_id": 50
+    },
+    {
+      "original_id": 19,
+      "original_name": "owen",
+      "combined_id": 51
+    }
+  ]
+}

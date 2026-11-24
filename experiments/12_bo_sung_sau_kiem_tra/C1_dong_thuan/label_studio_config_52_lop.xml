@@ -1,0 +1,57 @@
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true"/>
+  <RectangleLabels name="label" toName="image">
+    <Label value="adidas"/>
+    <Label value="aldi"/>
+    <Label value="apple"/>
+    <Label value="becks"/>
+    <Label value="bmw"/>
+    <Label value="carlsberg"/>
+    <Label value="chimay"/>
+    <Label value="cocacola"/>
+    <Label value="corona"/>
+    <Label value="dhl"/>
+    <Label value="erdinger"/>
+    <Label value="esso"/>
+    <Label value="fedex"/>
+    <Label value="ferrari"/>
+    <Label value="ford"/>
+    <Label value="fosters"/>
+    <Label value="google"/>
+    <Label value="guinness"/>
+    <Label value="heineken"/>
+    <Label value="hp"/>
+    <Label value="milka"/>
+    <Label value="nvidia"/>
+    <Label value="paulaner"/>
+    <Label value="pepsi"/>
+    <Label value="rittersport"/>
+    <Label value="shell"/>
+    <Label value="singha"/>
+    <Label value="starbucks"/>
+    <Label value="stellaartois"/>
+    <Label value="texaco"/>
+    <Label value="tsingtao"/>
+    <Label value="ups"/>
+    <Label value="acb"/>
+    <Label value="agribank"/>
+    <Label value="bidv"/>
+    <Label value="mbbank"/>
+    <Label value="techcombank"/>
+    <Label value="vietcombank"/>
+    <Label value="vietinbank"/>
+    <Label value="vpbank"/>
+    <Label value="fpt"/>
+    <Label value="mobifone"/>
+    <Label value="viettel"/>
+    <Label value="vnpt"/>
+    <Label value="bitis"/>
+    <Label value="canifa"/>
+    <Label value="sabeco"/>
+    <Label value="vinfast"/>
+    <Label value="vinamilk"/>
+    <Label value="thtruemilk"/>
+    <Label value="yody"/>
+    <Label value="owen"/>
+  </RectangleLabels>
+</View>

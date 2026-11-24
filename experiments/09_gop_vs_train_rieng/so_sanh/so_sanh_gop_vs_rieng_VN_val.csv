@@ -1,0 +1,8 @@
+﻿mo_hinh,imgsz,gop_AP,gop_AP50,gop_AP_small,rieng_AP,rieng_AP50,rieng_AP_small,chenh_AP,rieng_lr_gop_AP,chenh_lr_gop,ghi_chu
+YOLOv8s,640,0.429,0.621,0.209,0.456,0.651,0.254,0.026,0.437,0.008,"COCO, 244 ảnh val VN; lr auto AdamW: gộp 1,79e-4, VN 4,17e-4"
+YOLOv9s,640,0.445,0.629,0.216,0.469,0.658,0.242,0.025,0.436,-0.008,"COCO, 244 ảnh val VN; lr auto AdamW: gộp 1,79e-4, VN 4,17e-4"
+YOLOv10s,640,0.455,0.652,0.246,0.47,0.668,0.261,0.016,0.452,-0.003,"COCO, 244 ảnh val VN; lr auto AdamW: gộp 1,79e-4, VN 4,17e-4"
+YOLO11s,640,0.45,0.641,0.245,0.475,0.688,0.271,0.024,0.458,0.007,"COCO, 244 ảnh val VN; lr auto AdamW: gộp 1,79e-4, VN 4,17e-4"
+YOLO26s,640,0.456,0.637,0.243,0.48,0.678,0.268,0.024,,,"COCO, 244 ảnh val VN; lr auto AdamW: gộp 1,79e-4, VN 4,17e-4"
+RT-DETR-L,640,0.527,0.737,0.339,0.529,0.738,0.329,0.002,,,"COCO, 244 ảnh val VN; lr auto AdamW: gộp 1,79e-4, VN 4,17e-4"
+RF-DETR-S,512,0.43,0.63,,0.458,0.654,0.262,0.028,,,"gộp lấy từ Bảng 3.3 (không có file dự đoán gộp, không ghép cặp); rfdetr dùng lr cố định, không phụ thuộc số lớp"

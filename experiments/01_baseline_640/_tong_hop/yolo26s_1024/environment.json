@@ -1,0 +1,16 @@
+{
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "ultralytics": "8.4.174",
+  "gpu": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "cuda": "13.0",
+  "device": [
+    0,
+    1
+  ],
+  "mode": "full",
+  "dataset_root": "/kaggle/input/datasets/khuunhat/logospotv6/DATA_LOGOSPOT_52_20261102_v6_OFFLINE"
+}

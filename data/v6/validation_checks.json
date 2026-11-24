@@ -1,0 +1,19 @@
+{
+  "orphan_files": [],
+  "orphan_count": 0,
+  "missing_files": [],
+  "boxes_checked": 16052,
+  "max_yolo_coco_error_px": 5.791152943857014e-07,
+  "images_dims_checked": 1311,
+  "unaffected_identical_to_v5": 4110,
+  "relabeled_or_child": 1011,
+  "aug_children": 1250,
+  "aug_max_error_px": 0,
+  "groups_cross_split": [],
+  "split_changed": [],
+  "excluded_present": [],
+  "dropped_outside_crop": [],
+  "errors": {},
+  "error_counts": {},
+  "status": "PASS"
+}

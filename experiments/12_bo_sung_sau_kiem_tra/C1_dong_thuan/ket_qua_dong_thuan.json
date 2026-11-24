@@ -1,0 +1,29 @@
+{
+ "N_A": 172,
+ "N_B": 161,
+ "M": 155,
+ "dong_thuan": 0.9309309309309309,
+ "dong_thuan_vi_tri": 0.9429429429429429,
+ "iou_tb": 0.8620882410729417,
+ "theo_co": {
+  "large": [
+   38,
+   38,
+   38
+  ],
+  "small": [
+   68,
+   60,
+   56
+  ],
+  "medium": [
+   66,
+   63,
+   61
+  ]
+ },
+ "lech_lop": {
+  "mbbank->vpbank": 1,
+  "vietinbank->vietcombank": 1
+ }
+}

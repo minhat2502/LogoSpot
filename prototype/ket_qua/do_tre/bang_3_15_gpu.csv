@@ -1,0 +1,13 @@
+﻿mode,group,stage,tiles_median,n,median_ms,p95_ms,max_ms,mean_ms,n_over_target,pass_rate
+single,tat_ca,model_ms,0.0,200,25.5,32.3,35.5,25.5,0,1.0
+single,tat_ca,pipeline_ms,0.0,200,40.8,85.3,225.3,45.2,0,1.0
+single,canh_dai<=2048,model_ms,0.0,188,25.2,31.4,35.4,25.3,0,1.0
+single,canh_dai<=2048,pipeline_ms,0.0,188,40.1,61.4,125.3,40.5,0,1.0
+single,2048<canh_dai<=4096,model_ms,0.0,12,27.7,32.6,35.5,28.7,0,1.0
+single,2048<canh_dai<=4096,pipeline_ms,0.0,12,89.0,220.1,225.3,117.3,0,1.0
+sahi,tat_ca,model_ms,4.0,200,182.0,781.5,2070.3,237.4,4,0.98
+sahi,tat_ca,pipeline_ms,4.0,200,199.0,838.3,2286.9,261.4,5,0.975
+sahi,canh_dai<=2048,model_ms,4.0,188,181.2,489.2,554.2,182.9,0,1.0
+sahi,canh_dai<=2048,pipeline_ms,4.0,188,197.5,524.2,602.9,199.8,0,1.0
+sahi,2048<canh_dai<=4096,model_ms,20.0,12,860.5,1829.5,2070.3,1091.2,4,0.6667
+sahi,2048<canh_dai<=4096,pipeline_ms,20.0,12,909.6,2092.4,2286.9,1226.1,5,0.5833

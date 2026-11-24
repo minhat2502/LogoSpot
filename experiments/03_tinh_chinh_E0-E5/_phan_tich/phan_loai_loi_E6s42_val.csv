@@ -1,0 +1,9 @@
+﻿nhom,kich_thuoc,so_hop,recall,bo_sot,dinh_vi_kem,nham_thuong_hieu
+QT,small,109,0.624,39,2,0
+QT,medium,346,0.827,53,7,0
+QT,large,419,0.95,17,4,0
+QT,all,874,0.86,109,13,0
+VN,small,379,0.591,142,12,1
+VN,medium,313,0.834,49,2,1
+VN,large,214,0.902,19,2,0
+VN,all,906,0.748,210,16,2

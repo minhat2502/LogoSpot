@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-11-14T19:41:57.217019+07:00",
+  "NVIDIA_TF32_OVERRIDE": "0",
+  "PYTHONUTF8": "1",
+  "source_unchanged": true,
+  "thresholds": {
+    "single": 0.445,
+    "sahi": 0.6
+  },
+  "sampling_manifest": "ket_qua/val_hop_le_manifest.json",
+  "scope": "pipeline decode through JSON; excludes HTTP/browser",
+  "sources_sha256": {
+    "app.py": "90eef2e6d183d96c38b677c82d231db605e837f753b4eea405ccff3696f6ce38",
+    "logospot_core.py": "2023c8360d61e514518cd3fe242ce800a2f3c44e44192c79409fde3607314ce4",
+    "bench.py": "d0c1ae8f74f7d4b179cb77ebb7cfe92bcf75337cf766d899f8d40993508159f2",
+    "integ_test.py": "243fba9363f67d69bfd4060a267b3398435e1149b7613724addcef4076379b79",
+    "kiem_thu_bang316.py": "e7a237c0c6de9b2aaca5acf994b663314affe07eb2957f96a23fa96a212376f0"
+  }
+}

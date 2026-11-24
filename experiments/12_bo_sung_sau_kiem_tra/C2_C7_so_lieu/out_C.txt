@@ -1,0 +1,81 @@
+== C2b tỉ lệ hộp nhỏ v6.1 (ảnh gốc + tăng cường như Bảng 3.1)
+train FL hop 6660 small% 17.7 anh 2449
+train VN hop 6011 small% 44.9 anh 1500
+train tong anh 3959 hop 12671
+val FL hop 874 small% 12.5 anh 336
+val VN hop 963 small% 46.3 anh 241
+val tong anh 580 hop 1837
+test FL hop 866 small% 10.3 anh 335
+test VN hop 952 small% 45.1 anh 243
+test tong anh 580 hop 1818
+== VAL v6.1 E7 seed42 một lượt thr 0.445: P 0.939 R 0.808 (TB theo lớp)
+   loại {'TP': 1429, 'bosot': 390, 'dinhvi': 17, 'nham': 1} tổng 1837
+   bỏ sót nhỏ 245
+   QT small 56/109=0.514; medium 283/346=0.818; large 390/419=0.931
+   VN small 247/446=0.554; medium 256/310=0.826; large 197/207=0.952
+== VAL v6.1 E7 seed2026 một lượt thr 0.445: P 0.939 R 0.817 (TB theo lớp)
+   loại {'TP': 1441, 'bosot': 382, 'dinhvi': 13, 'nham': 1} tổng 1837
+   bỏ sót nhỏ 240
+   QT small 62/109=0.569; medium 287/346=0.829; large 398/419=0.950
+   VN small 245/446=0.549; medium 256/310=0.826; large 193/207=0.932
+== VAL v6.1 E7 seed2026 SAHI-lọc (đối chiếu 323 bỏ sót) thr 0.6: P 0.950 R 0.841 (TB theo lớp)
+   loại {'TP': 1510, 'bosot': 315, 'dinhvi': 12} tổng 1837
+   bỏ sót nhỏ 174
+   QT small 71/109=0.651; medium 286/346=0.827; large 393/419=0.938
+   VN small 306/446=0.686; medium 263/310=0.848; large 191/207=0.923
+== C3 TEST
+seed42: AP 0.7345 AP50 0.8913 | QT AP50 0.9358 VN AP50 0.8201 | P@0.445 0.948 R 0.827
+seed2026: AP 0.7326 AP50 0.8921 | QT AP50 0.9332 VN AP50 0.8263 | P@0.445 0.944 R 0.840
+== C7 AP theo lớp
+adidas         QT val 0.706 test 0.641
+aldi           QT val 0.829 test 0.748
+apple          QT val 0.674 test 0.733
+becks          QT val 0.779 test 0.797
+bmw            QT val 0.801 test 0.762
+carlsberg      QT val 0.764 test 0.826
+chimay         QT val 0.676 test 0.793
+cocacola       QT val 0.634 test 0.626
+corona         QT val 0.877 test 0.858
+dhl            QT val 0.715 test 0.674
+erdinger       QT val 0.869 test 0.744
+esso           QT val 0.748 test 0.735
+fedex          QT val 0.823 test 0.756
+ferrari        QT val 0.911 test 0.936
+ford           QT val 0.817 test 0.769
+fosters        QT val 0.739 test 0.840
+google         QT val 0.843 test 0.889
+guinness       QT val 0.669 test 0.866
+heineken       QT val 0.724 test 0.763
+hp             QT val 0.754 test 0.728
+milka          QT val 0.671 test 0.661
+nvidia         QT val 0.607 test 0.643
+paulaner       QT val 0.871 test 0.820
+pepsi          QT val 0.609 test 0.693
+rittersport    QT val 0.776 test 0.800
+shell          QT val 0.899 test 0.887
+singha         QT val 0.877 test 0.936
+starbucks      QT val 0.847 test 0.889
+stellaartois   QT val 0.746 test 0.817
+texaco         QT val 0.701 test 0.914
+tsingtao       QT val 0.806 test 0.800
+ups            QT val 0.870 test 0.920
+acb            VN val 0.752 test 0.715
+agribank       VN val 0.647 test 0.544
+bidv           VN val 0.804 test 0.687
+mbbank         VN val 0.575 test 0.733
+techcombank    VN val 0.540 test 0.662
+vietcombank    VN val 0.600 test 0.670
+vietinbank     VN val 0.812 test 0.794
+vpbank         VN val 0.620 test 0.749
+fpt            VN val 0.772 test 0.495
+mobifone       VN val 0.578 test 0.670
+viettel        VN val 0.764 test 0.738
+vnpt           VN val 0.593 test 0.436
+bitis          VN val 0.786 test 0.602
+canifa         VN val 0.496 test 0.654
+sabeco         VN val 0.666 test 0.674
+vinfast        VN val 0.514 test 0.694
+vinamilk       VN val 0.642 test 0.601
+thtruemilk     VN val 0.590 test 0.596
+yody           VN val 0.494 test 0.551
+owen           VN val 0.601 test 0.614

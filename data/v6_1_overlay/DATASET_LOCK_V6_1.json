@@ -1,0 +1,25 @@
+{
+  "protocol": "LogoSpot_protocol_v2",
+  "dataset_version": "DATA_LOGOSPOT_52_20261109_v6_1_OFFLINE",
+  "supersedes": "DATA_LOGOSPOT_52_20261102_v6_OFFLINE",
+  "train_files": 3959,
+  "offline_files": 1249,
+  "val_files": 580,
+  "test_files": 580,
+  "classes": 52,
+  "hashes": {
+    "manifest.json": "f5118af1d7701dc7666d64100ecef9714a73b25f33434ade8b0c55f191d0f455",
+    "groups.json": "dc477399675aacc498da2f2234f0c3819da1696e76766311deeb195af4da59fb",
+    "class_mapping.json": "d74d5efd851c6377b8102be9e13425d20c418cbd3c18751abb3f2cd89249e84e",
+    "augmentation_config.json": "a55d46f1f3d45af0f2634fc9bd6250a65845d86470e3876ce8774c4290b763b5",
+    "augmentation_transforms.json": "c555167ed47cb558088181c04692f5fe9680e198ebaffdbbb7967a3cac37760f",
+    "SHA256SUMS.txt": "62652b9bfdd27404b1266e5583dc8ad836784b62f96f44b1df19de80c4d542e0"
+  },
+  "split_content_digests": {
+    "train": "13fdcf4635c6e618eadd8e16b9bbb92390a2191b703aa47e3b49bc601b52279d",
+    "val": "26c0a1606d6c57226971ebd20da7ddee457d0b79b95a3098b365b24596deafec",
+    "test": "dfaf78b55f4a7b968b857154a886bab4a8c01d7889ee2fffba59854fbbd099fa"
+  },
+  "digest_convention": "SHA256 of UTF-8 compact JSON sorted tuples [key,image_sha256,label_sha256]",
+  "note": "v6 + rà soát nhãn VN (v6.1); ảnh và bộ chia giữ nguyên v6"
+}

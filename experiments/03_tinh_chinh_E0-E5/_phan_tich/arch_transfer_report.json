@@ -1,0 +1,119 @@
+{
+ "base": {
+  "variant": "base",
+  "params_M": 9.988112,
+  "target_tensors": 708,
+  "loaded_from_coco": 696,
+  "coco_tensors": 708,
+  "coco_skipped_shape": 12,
+  "coco_no_target": 0,
+  "new_or_reinit_tensors": 12,
+  "new_or_reinit_layers": [
+   23
+  ],
+  "coco_skipped_examples": [
+   "model.23.cv3.0.2.weight",
+   "model.23.cv3.0.2.bias",
+   "model.23.cv3.1.2.weight",
+   "model.23.cv3.1.2.bias",
+   "model.23.cv3.2.2.weight",
+   "model.23.cv3.2.2.bias",
+   "model.23.one2one_cv3.0.2.weight",
+   "model.23.one2one_cv3.0.2.bias"
+  ],
+  "naive_loaded": 696,
+  "gflops_640": 23.0,
+  "gflops_1280": 94.8
+ },
+ "p2": {
+  "variant": "p2",
+  "params_M": 9.689984,
+  "target_tensors": 902,
+  "loaded_from_coco": 540,
+  "coco_tensors": 708,
+  "coco_skipped_shape": 168,
+  "coco_no_target": 0,
+  "new_or_reinit_tensors": 362,
+  "new_or_reinit_layers": [
+   19,
+   20,
+   22,
+   29
+  ],
+  "coco_skipped_examples": [
+   "model.23.cv2.0.0.conv.weight",
+   "model.23.cv2.0.0.bn.weight",
+   "model.23.cv2.0.0.bn.bias",
+   "model.23.cv2.0.0.bn.running_mean",
+   "model.23.cv2.0.0.bn.running_var",
+   "model.23.cv2.0.1.conv.weight",
+   "model.23.cv2.0.1.bn.weight",
+   "model.23.cv2.0.1.bn.bias"
+  ],
+  "naive_loaded": 360,
+  "gflops_640": 27.0,
+  "gflops_1280": 111.1
+ },
+ "ca": {
+  "variant": "ca",
+  "params_M": 10.023763,
+  "target_tensors": 741,
+  "loaded_from_coco": 696,
+  "coco_tensors": 708,
+  "coco_skipped_shape": 12,
+  "coco_no_target": 0,
+  "new_or_reinit_tensors": 45,
+  "new_or_reinit_layers": [
+   23,
+   24,
+   25,
+   26
+  ],
+  "coco_skipped_examples": [
+   "model.23.cv3.0.2.weight",
+   "model.23.cv3.0.2.bias",
+   "model.23.cv3.1.2.weight",
+   "model.23.cv3.1.2.bias",
+   "model.23.cv3.2.2.weight",
+   "model.23.cv3.2.2.bias",
+   "model.23.one2one_cv3.0.2.weight",
+   "model.23.one2one_cv3.0.2.bias"
+  ],
+  "naive_loaded": 468,
+  "gflops_640": 23.0,
+  "gflops_1280": 94.9
+ },
+ "p2ca": {
+  "variant": "p2ca",
+  "params_M": 9.727316,
+  "target_tensors": 946,
+  "loaded_from_coco": 540,
+  "coco_tensors": 708,
+  "coco_skipped_shape": 168,
+  "coco_no_target": 0,
+  "new_or_reinit_tensors": 406,
+  "new_or_reinit_layers": [
+   19,
+   20,
+   22,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "coco_skipped_examples": [
+   "model.23.cv2.0.0.conv.weight",
+   "model.23.cv2.0.0.bn.weight",
+   "model.23.cv2.0.0.bn.bias",
+   "model.23.cv2.0.0.bn.running_mean",
+   "model.23.cv2.0.0.bn.running_var",
+   "model.23.cv2.0.1.conv.weight",
+   "model.23.cv2.0.1.bn.weight",
+   "model.23.cv2.0.1.bn.bias"
+  ],
+  "naive_loaded": 360,
+  "gflops_640": 27.1,
+  "gflops_1280": 111.3
+ }
+}

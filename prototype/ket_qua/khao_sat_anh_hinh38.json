@@ -1,0 +1,556 @@
+[
+  {
+    "file": "prototype\\anh_kiem_thu\\am_tinh\\billiards-2795505_1280.jpg",
+    "sha256": "f7c2d767cb0d4946102c0ad426eda88bc7020667cb448c9b675a957f2bd6002d",
+    "response": {
+      "ok": true,
+      "model_version": "YOLO26s-E7-v6.1-seed2026 (98ab54dc3de2)",
+      "mode": "sahi",
+      "threshold": 0.6,
+      "image_size": {
+        "width": 1280,
+        "height": 720
+      },
+      "exif_orientation": 1,
+      "n_tiles": 6,
+      "n_passes": 7,
+      "detections": [],
+      "processing_time_ms": {
+        "decode": 10.6,
+        "inference": 234.0,
+        "pipeline": 244.6,
+        "server_total": 244.6
+      }
+    }
+  },
+  {
+    "file": "prototype\\anh_kiem_thu\\am_tinh\\cay.jpg",
+    "sha256": "b271652fdbc1e8ce921155b5176cdf2a08dd83384dd388195b18ef4eb9398ec8",
+    "response": {
+      "ok": true,
+      "model_version": "YOLO26s-E7-v6.1-seed2026 (98ab54dc3de2)",
+      "mode": "sahi",
+      "threshold": 0.6,
+      "image_size": {
+        "width": 858,
+        "height": 1113
+      },
+      "exif_orientation": 1,
+      "n_tiles": 4,
+      "n_passes": 5,
+      "detections": [],
+      "processing_time_ms": {
+        "decode": 11.0,
+        "inference": 240.0,
+        "pipeline": 251.0,
+        "server_total": 251.0
+      }
+    }
+  },
+  {
+    "file": "prototype\\anh_kiem_thu\\am_tinh\\IMG_9369.jpg",
+    "sha256": "c37ccbacea183629f7285b89efc562aa4b68ee3de73548754a4de09778f9fdc7",
+    "response": {
+      "ok": true,
+      "model_version": "YOLO26s-E7-v6.1-seed2026 (98ab54dc3de2)",
+      "mode": "sahi",
+      "threshold": 0.6,
+      "image_size": {
+        "width": 3519,
+        "height": 2346
+      },
+      "exif_orientation": 1,
+      "n_tiles": 35,
+      "n_passes": 36,
+      "detections": [],
+      "processing_time_ms": {
+        "decode": 187.5,
+        "inference": 1280.7,
+        "pipeline": 1468.2,
+        "server_total": 1472.7
+      }
+    }
+  },
+  {
+    "file": "prototype\\anh_kiem_thu\\chuc_nang\\pepsi_cola.jpg",
+    "sha256": "5af96427d295cc8f5478bec850a0d10d7502a31f5c626dc8c68080190438fe1c",
+    "response": {
+      "ok": true,
+      "model_version": "YOLO26s-E7-v6.1-seed2026 (98ab54dc3de2)",
+      "mode": "sahi",
+      "threshold": 0.6,
+      "image_size": {
+        "width": 2073,
+        "height": 1626
+      },
+      "exif_orientation": 1,
+      "n_tiles": 16,
+      "n_passes": 17,
+      "detections": [
+        {
+          "brand_id": 23,
+          "brand_name": "pepsi",
+          "confidence": 0.901013,
+          "bbox_xyxy": [
+            576.58,
+            738.91,
+            939.4,
+            1210.86
+          ]
+        },
+        {
+          "brand_id": 23,
+          "brand_name": "pepsi",
+          "confidence": 0.890598,
+          "bbox_xyxy": [
+            1382.17,
+            696.04,
+            1741.89,
+            1134.53
+          ]
+        },
+        {
+          "brand_id": 23,
+          "brand_name": "pepsi",
+          "confidence": 0.856829,
+          "bbox_xyxy": [
+            197.35,
+            736.86,
+            554.76,
+            1227.22
+          ]
+        },
+        {
+          "brand_id": 23,
+          "brand_name": "pepsi",
+          "confidence": 0.854094,
+          "bbox_xyxy": [
+            1026.18,
+            716.04,
+            1393.54,
+            1172.75
+          ]
+        },
+        {
+          "brand_id": 23,
+          "brand_name": "pepsi",
+          "confidence": 0.668739,
+          "bbox_xyxy": [
+            1393.83,
+            829.63,
+            1688.74,
+            974.44
+          ]
+        }
+      ],
+      "processing_time_ms": {
+        "decode": 37.9,
+        "inference": 651.5,
+        "pipeline": 689.4,
+        "server_total": 689.5
+      }
+    }
+  },
+  {
+    "file": "prototype\\anh_kiem_thu\\chuc_nang\\Screenshot 2026-11-14 195310.png",
+    "sha256": "453ca0fa01980f0c7c039b5a0157e825b79f4603e563eadc990473f4396c42c0",
+    "response": {
+      "ok": true,
+      "model_version": "YOLO26s-E7-v6.1-seed2026 (98ab54dc3de2)",
+      "mode": "sahi",
+      "threshold": 0.6,
+      "image_size": {
+        "width": 1260,
+        "height": 691
+      },
+      "exif_orientation": 1,
+      "n_tiles": 6,
+      "n_passes": 7,
+      "detections": [
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.833664,
+          "bbox_xyxy": [
+            700.28,
+            222.93,
+            762.46,
+            245.43
+          ]
+        }
+      ],
+      "processing_time_ms": {
+        "decode": 31.0,
+        "inference": 283.4,
+        "pipeline": 314.5,
+        "server_total": 316.0
+      }
+    }
+  },
+  {
+    "file": "prototype\\anh_kiem_thu\\chuc_nang\\vina.jpg",
+    "sha256": "d9b24ccd6b293cd14e6ed7e84cc6495f17bb05791ba0f10e4c4051807e550ce1",
+    "response": {
+      "ok": true,
+      "model_version": "YOLO26s-E7-v6.1-seed2026 (98ab54dc3de2)",
+      "mode": "sahi",
+      "threshold": 0.6,
+      "image_size": {
+        "width": 2556,
+        "height": 1590
+      },
+      "exif_orientation": 1,
+      "n_tiles": 15,
+      "n_passes": 16,
+      "detections": [
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.959006,
+          "bbox_xyxy": [
+            1574.14,
+            413.6,
+            1762.24,
+            483.68
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.95839,
+          "bbox_xyxy": [
+            1063.46,
+            413.44,
+            1250.83,
+            484.34
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.952727,
+          "bbox_xyxy": [
+            805.53,
+            413.82,
+            994.66,
+            484.28
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.951064,
+          "bbox_xyxy": [
+            1343.06,
+            1027.52,
+            1530.64,
+            1094.86
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.942819,
+          "bbox_xyxy": [
+            1316.81,
+            412.1,
+            1505.16,
+            482.7
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.939608,
+          "bbox_xyxy": [
+            13.14,
+            435.08,
+            209.32,
+            505.86
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.938966,
+          "bbox_xyxy": [
+            557.25,
+            1023.47,
+            742.94,
+            1092.09
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.933953,
+          "bbox_xyxy": [
+            269.73,
+            426.18,
+            460.42,
+            498.27
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.926814,
+          "bbox_xyxy": [
+            522.67,
+            416.64,
+            711.42,
+            492.75
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.926285,
+          "bbox_xyxy": [
+            1604.67,
+            1027.67,
+            1792.71,
+            1095.63
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.916687,
+          "bbox_xyxy": [
+            828.53,
+            1027.89,
+            1018.35,
+            1096.45
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.903955,
+          "bbox_xyxy": [
+            47.91,
+            1044.3,
+            232.65,
+            1112.53
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.896598,
+          "bbox_xyxy": [
+            293.67,
+            1037.84,
+            484.9,
+            1106.36
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.892504,
+          "bbox_xyxy": [
+            1325.71,
+            5.93,
+            1442.29,
+            51.94
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.89119,
+          "bbox_xyxy": [
+            1011.74,
+            6.71,
+            1128.57,
+            50.45
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.889958,
+          "bbox_xyxy": [
+            1169.55,
+            6.98,
+            1286.01,
+            53.93
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.888539,
+          "bbox_xyxy": [
+            1976.76,
+            4.96,
+            2091.81,
+            42.27
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.886526,
+          "bbox_xyxy": [
+            1084.28,
+            1029.32,
+            1271.19,
+            1098.21
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.886087,
+          "bbox_xyxy": [
+            508.05,
+            5.25,
+            628.16,
+            49.66
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.884662,
+          "bbox_xyxy": [
+            185.34,
+            13.71,
+            304.33,
+            54.21
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.884634,
+          "bbox_xyxy": [
+            1489.28,
+            6.47,
+            1607.43,
+            51.67
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.875856,
+          "bbox_xyxy": [
+            23.33,
+            12.37,
+            146.18,
+            55.73
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.874636,
+          "bbox_xyxy": [
+            1840.44,
+            1007.7,
+            2019.47,
+            1076.64
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.870383,
+          "bbox_xyxy": [
+            2128.7,
+            4.31,
+            2242.6,
+            43.54
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.868867,
+          "bbox_xyxy": [
+            1815.25,
+            6.78,
+            1929.98,
+            45.17
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.867185,
+          "bbox_xyxy": [
+            342.23,
+            6.01,
+            465.38,
+            49.52
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.864052,
+          "bbox_xyxy": [
+            669.96,
+            3.22,
+            790.04,
+            44.46
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.861907,
+          "bbox_xyxy": [
+            832.9,
+            3.3,
+            951.45,
+            46.81
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.846257,
+          "bbox_xyxy": [
+            1653.89,
+            6.34,
+            1769.15,
+            43.97
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.843211,
+          "bbox_xyxy": [
+            1862.32,
+            416.79,
+            2053.77,
+            489.65
+          ]
+        },
+        {
+          "brand_id": 48,
+          "brand_name": "vinamilk",
+          "confidence": 0.781902,
+          "bbox_xyxy": [
+            2129.94,
+            413.52,
+            2315.16,
+            485.32
+          ]
+        }
+      ],
+      "processing_time_ms": {
+        "decode": 46.9,
+        "inference": 584.3,
+        "pipeline": 631.4,
+        "server_total": 632.8
+      }
+    }
+  }
+]

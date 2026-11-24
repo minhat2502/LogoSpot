@@ -1,0 +1,35 @@
+{
+ "image": "cp_nhat_vn20_p4_t79_1.jpg",
+ "background": "vn20_p4_t79.jpg",
+ "creator": "nhat",
+ "created_at": "2026-11-06T17:25:53.078Z",
+ "width": 1600,
+ "height": 982,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 5,
+ "pasted": [
+  {
+   "class_id": 13,
+   "class_name": "canifa",
+   "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+   "crop_source_image": "vn20_p17_t3397",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 13,
+   "short_side_at_train_px": 7.3,
+   "box_xyxy_px": [
+    1257.9,
+    429.9,
+    1286.9,
+    439
+   ],
+   "yolo": [
+    13,
+    0.7952650446229825,
+    0.44243174253980616,
+    0.018121645977495292,
+    0.00927422479395557
+   ]
+  }
+ ]
+}

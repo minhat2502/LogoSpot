@@ -1,0 +1,5002 @@
+[
+  {
+    "parent_key": "fl47_test_000001199",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001175",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001149",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2215",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000169",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000280",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000333",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000549",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000057",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000641",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000615",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001030",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001126",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001141",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001436",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001237",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001847",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000577",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000352",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000959",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2215",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p13_t2390",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000137",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000169",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000280",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000297",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000549",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000057",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000074",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000615",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000001030",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000001126",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000001143",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001446",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001507",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000789",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001869",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001274",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000610",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000627",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2193",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2387",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000190",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000257",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000286",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000500",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000647",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000074",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000572",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000959",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000001043",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001127",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000051",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001163",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001446",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000001382",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000625",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001867",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001507",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000001274",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000610",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2218",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2390",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000170",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000277",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000286",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000493",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000496",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000669",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000727",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000590",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000572",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000936",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000994",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001125",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000048",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001140",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001436",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000001237",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000001861",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001942",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000577",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000002052",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000352",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000366",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2266",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2387",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000137",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000198",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000233",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000297",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000493",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000532",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000690",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000745",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000891",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000924",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001045",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001076",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000011",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001176",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001464",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001402",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000789",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000001884",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001907",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002010",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002068",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002138",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000366",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2302",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2560",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000123",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000179",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000244",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000333",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000510",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000667",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000757",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000907",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000979",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001052",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001105",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000014",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001185",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001418",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001382",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000625",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000001754",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001865",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001939",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001964",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002044",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002115",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000627",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p18_t3771",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2197",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3412",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2365",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t1971",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000090",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000145",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000214",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000298",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000454",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000527",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000709",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000732",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000641",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000878",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000945",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001006",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001118",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000043",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001173",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001430",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001402",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000001571",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001635",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001722",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001811",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001859",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001936",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002018",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002089",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002132",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002214",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t49",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t153",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2217",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3412",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p13_t2372",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3457",
+    "variant": 1
+  },
+  {
+    "parent_key": "OWEN_ADD_007",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000109",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000206",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000263",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000303",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000407",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000443",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000559",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000701",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000754",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000590",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000870",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000925",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000999",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001109",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000054",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001161",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001467",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001511",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001591",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001657",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001692",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001757",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001832",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001899",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001989",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002054",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002105",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002199",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t49",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p18_t3849",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2199",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3425",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2378",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3458",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2791",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000102",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000205",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000267",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000310",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000422",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000454",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000000520",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000698",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000736",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000827",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000853",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000955",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001047",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001102",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000030",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001179",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001421",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001547",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001556",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001666",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001698",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001821",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001854",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001952",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001990",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002047",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002140",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002229",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3475",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3771",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2213",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3544",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2544",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3458",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p11_t1927",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000092",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000166",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000239",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000292",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000358",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000443",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_test_000000524",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000696",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000779",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000826",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000881",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000984",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001032",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001103",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000035",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001186",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001356",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001415",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001522",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001604",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001620",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001748",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001786",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001835",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001961",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001971",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002099",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002163",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002196",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3467",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2142",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t153",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2198",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3435",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2367",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3457",
+    "variant": 2
+  },
+  {
+    "parent_key": "OWEN_ADD_010",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000107",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000171",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000266",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000314",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000365",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000463",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000501",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000689",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000773",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000798",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000911",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000941",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001004",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001115",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000013",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001194",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001250",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001379",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001442",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001503",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001578",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001684",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001726",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001762",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001825",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001957",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001993",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002060",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002155",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002222",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t1608",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3384",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2142",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p18_t3849",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2290",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3416",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2381",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2427",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3459",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2809",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000094",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000141",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000238",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000318",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000423",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000435",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000555",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000652",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000731",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000819",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000864",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000937",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001027",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001073",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000006",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001178",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001250",
+    "variant": 2
+  },
+  {
+    "parent_key": "fl47_train_000001384",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001432",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001540",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001574",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001664",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001709",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001761",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001894",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001945",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002029",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002033",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002148",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002221",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t1608",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p17_t3369",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t183",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2592",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3772",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2255",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3398",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2502",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2462",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3454",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2794",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000111",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000167",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000222",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000290",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000393",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000426",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000498",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000708",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000778",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000836",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000875",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000985",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001044",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001091",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000005",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001135",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001308",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001393",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001448",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001528",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001600",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001678",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001728",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001816",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001886",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001923",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002015",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002041",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002129",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002192",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3691",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3700",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3394",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t183",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2227",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3762",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2289",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3403",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2375",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2417",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2052",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2825",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000119",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000185",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000258",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000282",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000419",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000452",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000542",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000697",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000728",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000805",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000902",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000957",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001046",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001121",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000064",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001152",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001278",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001407",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001433",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001537",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001553",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001630",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001745",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001784",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001872",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001924",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001967",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002074",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002160",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002218",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3691",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p18_t3699",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3480",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t215",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2758",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2135",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3779",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2192",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3501",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2363",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2453",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2026",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2806",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000103",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000172",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000224",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000322",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000415",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000495",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000557",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000670",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000744",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000804",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000861",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000930",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001042",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001129",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000061",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001156",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001243",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001310",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001410",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001479",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001489",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001602",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001683",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001737",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001764",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001875",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001926",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001970",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002098",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002134",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002232",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3844",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3826",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3372",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t208",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2757",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2135",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p18_t3769",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2202",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3432",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2501",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2438",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2055",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2776",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000130",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000189",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000248",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000342",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000414",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000460",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000515",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000648",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000780",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000787",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000901",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000934",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001041",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001088",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000033",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001147",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001270",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001277",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001386",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001468",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001524",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001606",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001627",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001727",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001774",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001893",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001902",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001983",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002051",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002153",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002185",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3842",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3880",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3362",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t156",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2520",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2592",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p18_t3754",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2246",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3408",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2522",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2425",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3461",
+    "variant": 1
+  },
+  {
+    "parent_key": "OWEN_ADD_001",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000127",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000149",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000210",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000339",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000413",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000453",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000561",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000705",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000763",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000794",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000906",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000935",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001020",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001130",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000041",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001193",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001241",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001334",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001358",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001429",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001484",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001572",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001663",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001687",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001768",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001892",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001951",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001987",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002066",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002102",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002187",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3683",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3724",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3370",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t71",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t141",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2519",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2227",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p18_t3791",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2273",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3427",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2361",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2430",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2047",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2774",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000134",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000207",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000221",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000330",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000410",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000459",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000539",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000684",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000747",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000797",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000872",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000971",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001025",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001078",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001132",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001181",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001259",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001340",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001342",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001419",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001510",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001552",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001625",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001739",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001817",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001878",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001906",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002003",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002087",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002137",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002210",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3650",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3743",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3390",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t93",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t115",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2521",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2166",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3750",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2207",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3556",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2356",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2454",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3632",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t1980",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000139",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000196",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000215",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000328",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000368",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000434",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000516",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000691",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000756",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000795",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000877",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000953",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001024",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001084",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000000",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001150",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001266",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001332",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001403",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001476",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001546",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001610",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001680",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001733",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001776",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001873",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001954",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001988",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002056",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002149",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002194",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3697",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2750",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3729",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3519",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t197",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t113",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2756",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2176",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3788",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2203",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3476",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2538",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2471",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2030",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3635",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2821",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000112",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000158",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000231",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000325",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000353",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000470",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000543",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000703",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000719",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000830",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000890",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000926",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000997",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001071",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000040",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001151",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001209",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001276",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001400",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001459",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001539",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001597",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001634",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001690",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001819",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001848",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001947",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001984",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002094",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002147",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002220",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3818",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2115",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3858",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3379",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t175",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t127",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2756",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2155",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3787",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2208",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3484",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2524",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2473",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3535",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3566",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2817",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000121",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000146",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000246",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000304",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000360",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000430",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000513",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000707",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000784",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000851",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000854",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000952",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001010",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001085",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000046",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001164",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001220",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001305",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001350",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001417",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001543",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001613",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001658",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001702",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001758",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001871",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001948",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001991",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002057",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002113",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002177",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3823",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2220",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3731",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3366",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t188",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t105",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2757",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2167",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3763",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2191",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3401",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2353",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2407",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3441",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3570",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t1963",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000133",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000154",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000274",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000281",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000371",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000468",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000548",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000658",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000748",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000847",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000885",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000921",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001005",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001116",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000050",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001136",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001228",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001283",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001357",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001480",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001509",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001607",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001667",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001755",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001760",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001858",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001934",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002031",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002091",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002159",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002233",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3647",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2220",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p4_t1619",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3873",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3395",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t89",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t145",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2519",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2134",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3800",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2247",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3418",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2352",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2443",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3489",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t1938",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2778",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000097",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000177",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000213",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000344",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000390",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000472",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000526",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000654",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000725",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000810",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000867",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000931",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001058",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001114",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000042",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001142",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001213",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001293",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001389",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001437",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001532",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001603",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001682",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001751",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001792",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001874",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001956",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001976",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002070",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002150",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002217",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3693",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2115",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p4_t55",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3704",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3361",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t65",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t146",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2758",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2144",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3848",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2308",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3423",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2383",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2444",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3524",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3605",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t1956",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000083",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000188",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000261",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000299",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000377",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000440",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000551",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000675",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000737",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000842",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000894",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000948",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000996",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001108",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000007",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001158",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001219",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001335",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001391",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001431",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001527",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001569",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001662",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001697",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001802",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001841",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001922",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002013",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002077",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002114",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002209",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3682",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2568",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t223",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3742",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3469",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t1597",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t157",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2521",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2161",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3803",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2185",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3485",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2354",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2424",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2037",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3607",
+    "variant": 1
+  },
+  {
+    "parent_key": "OWEN_ADD_002",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000125",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000153",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000220",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000305",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000370",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000473",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000525",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000676",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000770",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000849",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000909",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000990",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001023",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001086",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000044",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001187",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001257",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001281",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001392",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001423",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001529",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001595",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001636",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001705",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001791",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001843",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001930",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001979",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002090",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002127",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002206",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3676",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2745",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t1591",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3706",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3389",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t1600",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t106",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2520",
+    "variant": 2
+  },
+  {
+    "parent_key": "vn20_p12_t2270",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3869",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2212",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3397",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2479",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2461",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3446",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3601",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2775",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000104",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000157",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000275",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000289",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000356",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000483",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000523",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000714",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000774",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000841",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000860",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000969",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000993",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001083",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000062",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001197",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001251",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001329",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001355",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001471",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001515",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001596",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001679",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001744",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001763",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001834",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001901",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001978",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002100",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002135",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002188",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3652",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2607",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t34",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3747",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3381",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t70",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t143",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2674",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2164",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3802",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2189",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3410",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2368",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2398",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3465",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3633",
+    "variant": 1
+  },
+  {
+    "parent_key": "OWEN_ADD_003",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000117",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000199",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000243",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000285",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000381",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000485",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000563",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000663",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000768",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000844",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000913",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000960",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001051",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001122",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000045",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001180",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001265",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001279",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001346",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001481",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001502",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001609",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001655",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001708",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001778",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001889",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001929",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001975",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002078",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002162",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002170",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3658",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2567",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t39",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3711",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3391",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t96",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t122",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2634",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2131",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3770",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2219",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3512",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2355",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2428",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2028",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3629",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2780",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000114",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000147",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000256",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000350",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000389",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000476",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000562",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000666",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000723",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000825",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000869",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000977",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001059",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001099",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000024",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001154",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001263",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001318",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001341",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001470",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001488",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001589",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001623",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001707",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001824",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001842",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001897",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001980",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002063",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002164",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002200",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3688",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2580",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t51",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3727",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3385",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t63",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t104",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2645",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2158",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3780",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2183",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3406",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2380",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2420",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2035",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3594",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2807",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000072",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000203",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000216",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000316",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000421",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000469",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000535",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000715",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000726",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000809",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000884",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000943",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001018",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001128",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000031",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001196",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001244",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001337",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001397",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001414",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001526",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001559",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001639",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001747",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001775",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001862",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001914",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001999",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002076",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002145",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002224",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3660",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2582",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t21",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3714",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3360",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t87",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t1593",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2754",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2172",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3862",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2204",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3407",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2362",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2418",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3447",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3592",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t1926",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000093",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000194",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000219",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000341",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000387",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000477",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000530",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000629",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000679",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000782",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000846",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000916",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000920",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001002",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001064",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000015",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001170",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001233",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001295",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001370",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001455",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001493",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001565",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001681",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001693",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001765",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001876",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001946",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001966",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002097",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002112",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002171",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3695",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2581",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t24",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2105",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3713",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3481",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t187",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t124",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2733",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2136",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3756",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2239",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3419",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2408",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t2045",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3568",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p11_t1969",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000115",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000161",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000229",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000296",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000396",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000466",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000522",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000626",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000668",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000785",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000000821",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000904",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000970",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001029",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001101",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000000019",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001184",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001255",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001307",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001380",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001422",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001548",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001590",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001649",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001731",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001771",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000001877",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001917",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000001996",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002084",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_train_000002109",
+    "variant": 1
+  },
+  {
+    "parent_key": "fl47_test_000002211",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3681",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2598",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t22",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2088",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3867",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2314",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3374",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t205",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p4_t160",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p14_t2636",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2132",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p18_t3796",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p12_t2196",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3433",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2369",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p13_t2399",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3491",
+    "variant": 1
+  },
+  {
+    "parent_key": "vn20_p17_t3589",
+    "variant": 1
+  },
+  {
+    "parent_key": "OWEN_ADD_006",
+    "variant": 1
+  }
+]

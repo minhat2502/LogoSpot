@@ -1,0 +1,4 @@
+Ước tính độ trễ chế độ Tự động từ số đo từng ảnh đã có (không phải phép đo mới).
+Ảnh có cạnh dài vượt ngưỡng lấy thời gian của chế độ một lượt, còn lại lấy thời gian SAHI-lọc.
+RTX 3060 Laptop, 200 ảnh val: ngưỡng 2048 px, 12 ảnh chuyển sang một lượt; toàn luồng trung vị 196.3 ms, lớn nhất 602.9 ms; 200/200 ảnh <= 1000 ms
+CPU máy trình diễn 4 luồng, 50 ảnh: ngưỡng 1440 px, 4 ảnh chuyển sang một lượt; toàn luồng trung vị 1450.1 ms, lớn nhất 2947.1 ms; 50/50 ảnh <= 3000 ms

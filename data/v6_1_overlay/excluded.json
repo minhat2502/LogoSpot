@@ -1,0 +1,136 @@
+[
+  {
+    "key": "vn20_p13_t2347",
+    "annotator": "Người 02",
+    "reason": "PENDING_UNLABELED",
+    "note": "Task còn trong Label Studio nhưng chưa có annotation; tạm loại, bổ sung ở bản sau"
+  },
+  {
+    "key": "vn20_p13_t2371",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2385",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2457",
+    "annotator": "Người 03",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2531",
+    "annotator": "Người 02",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2536",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2537",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2545",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2548",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2554",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p14_t2570",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p14_t2614",
+    "annotator": "Người 01",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p17_t3507",
+    "annotator": "Người 02",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p17_t3513",
+    "annotator": "Người 02",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p17_t3521",
+    "annotator": "Người 02",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p4_t207",
+    "annotator": "Người 03",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p4_t242",
+    "annotator": "Người 02",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p4_t257",
+    "annotator": "Người 02",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p4_t40",
+    "annotator": "Người 02",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p4_t47",
+    "annotator": "Người 02",
+    "reason": "USER_DELETED_DUPLICATE",
+    "note": "Người dùng xác nhận ảnh trùng (02/11); pHash không phát hiện trùng pixel trong VN20"
+  },
+  {
+    "key": "vn20_p13_t2385_off01",
+    "annotator": "",
+    "reason": "PARENT_EXCLUDED",
+    "note": "Ảnh tăng cường của ảnh cha bị loại"
+  },
+  {
+    "key": [
+      "vn20_p17_t3419",
+      "vn20_p17_t3419_off01"
+    ],
+    "reason": "USER_DELETED_IN_REVIEW_V6_1",
+    "note": "người dùng xóa ảnh khi rà soát nhãn train (09/11/2026); loại cả ảnh tăng cường con"
+  }
+]

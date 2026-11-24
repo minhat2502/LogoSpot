@@ -1,0 +1,29 @@
+{
+  "scope": "existing server, not controlled cold-start test",
+  "measurements": [
+    {
+      "attempt": 1,
+      "pipeline_ms": 1228.6,
+      "http_ms": 1292.27,
+      "n_tiles": 12
+    },
+    {
+      "attempt": 2,
+      "pipeline_ms": 465.3,
+      "http_ms": 509.51,
+      "n_tiles": 12
+    },
+    {
+      "attempt": 3,
+      "pipeline_ms": 471.9,
+      "http_ms": 491.26,
+      "n_tiles": 12
+    },
+    {
+      "attempt": 4,
+      "pipeline_ms": 462.1,
+      "http_ms": 496.71,
+      "n_tiles": 12
+    }
+  ]
+}

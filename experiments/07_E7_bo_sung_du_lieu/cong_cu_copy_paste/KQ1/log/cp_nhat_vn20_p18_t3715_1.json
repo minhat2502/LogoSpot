@@ -1,0 +1,35 @@
+{
+ "image": "cp_nhat_vn20_p18_t3715_1.png",
+ "background": "vn20_p18_t3715.png",
+ "creator": "nhat",
+ "created_at": "2026-11-06T17:20:05.972Z",
+ "width": 994,
+ "height": 830,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 5,
+ "pasted": [
+  {
+   "class_id": 19,
+   "class_name": "owen",
+   "crop": "c19_owen__OWEN_ADD_002__b0.png",
+   "crop_source_image": "OWEN_ADD_002",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 20,
+   "short_side_at_train_px": 9,
+   "box_xyxy_px": [
+    950.6,
+    357.4,
+    985,
+    364.4
+   ],
+   "yolo": [
+    19,
+    0.9736469479313083,
+    0.43480916947535403,
+    0.03458741190809155,
+    0.008453377781323657
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "base_version": "DATA_LOGOSPOT_52_20261030_v4",
+  "target_train_image_incidence_per_class": 80,
+  "max_variants_per_original": 2,
+  "selection": "greedy remaining multilabel incidence deficits; prefer unused parents and less repeated scene groups",
+  "base_balance": "v4 curated original set retained; 66–105 positive image incidences/class, max/min 1.591; no further real-image removal",
+  "transforms": {
+    "variant_1": "resize 0.88–0.97 and place entirely inside original canvas; constant border = median RGB; mild brightness/contrast/color",
+    "variant_2": "geometry unchanged; mild gamma, brightness/contrast/color",
+    "brightness": [
+      0.9,
+      1.1
+    ],
+    "contrast": [
+      0.92,
+      1.08
+    ],
+    "color": [
+      0.9,
+      1.1
+    ],
+    "gamma": [
+      0.9,
+      1.1
+    ]
+  },
+  "crop_flip_rotation_mosaic_mixup": false,
+  "output": "JPEG quality 95, subsampling 0; original dimensions retained; no crop or dropped objects",
+  "empty_labels": "preserve originals; no synthetic empty images",
+  "evaluation": "all original splits locked to v4; augment only train; no synthetic independent scene groups",
+  "online_training_note": "for an offline-only experiment disable further stochastic online augmentation explicitly in the chosen trainer; no training executed",
+  "v6_note": "v6 không lập lại kế hoạch cân bằng; giữ biến thể v5, tính lại nhãn con từ nhãn cha mới bằng đúng (sx,sy,tx,ty) đã lưu; bỏ con của ảnh cha bị loại."
+}

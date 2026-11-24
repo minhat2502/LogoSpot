@@ -1,0 +1,96 @@
+{
+  "version": "DATA_LOGOSPOT_52_20261109_v6_1_OFFLINE",
+  "base_version": "DATA_LOGOSPOT_52_20261102_v6_OFFLINE",
+  "seed": 42,
+  "classes": 52,
+  "images": 5119,
+  "boxes": 16326,
+  "original_images": 3870,
+  "offline_images": 1249,
+  "negative_images": 15,
+  "groups": 3360,
+  "splits": {
+    "train": {
+      "images": 3959,
+      "boxes": 12671,
+      "offline_images": 1249
+    },
+    "val": {
+      "images": 580,
+      "boxes": 1837,
+      "offline_images": 0
+    },
+    "test": {
+      "images": 580,
+      "boxes": 1818,
+      "offline_images": 0
+    }
+  },
+  "vn20_relabel": {
+    "package_images": 840,
+    "relabeled_images": 820,
+    "excluded": {
+      "PENDING_UNLABELED": 1,
+      "USER_DELETED_DUPLICATE": 19,
+      "PARENT_EXCLUDED": 1
+    },
+    "boxes_v5_on_relabeled": 2114,
+    "boxes_v6_on_relabeled": 3825,
+    "new_crops": {
+      "vn20_p18_t3715": [
+        0,
+        90,
+        994,
+        920
+      ],
+      "vn20_p18_t3856": [
+        0,
+        133,
+        1992,
+        1165
+      ],
+      "vn20_p13_t2342": [
+        0,
+        0,
+        633,
+        300
+      ]
+    },
+    "dropped_box_ids": {
+      "vn20_p13_t2380": [
+        "9vCovUzCpn"
+      ],
+      "vn20_p13_t2542": [
+        "rFLYQgoX0l",
+        "cCUaoZJo2N",
+        "G5Qx2HfjDf",
+        "TgcD4ywn9F",
+        "_KKxwHbqtb",
+        "nC_Ku-sg3W"
+      ],
+      "vn20_p17_t3361": [
+        "oMvVhZ78XW",
+        "lbw-gG-KbJ",
+        "miAmeIR6PP",
+        "J77Vi8d_78"
+      ]
+    }
+  },
+  "box_policy": "10 thương hiệu VN trong gói sửa (agribank, bidv, mbbank, sabeco, techcombank, vietcombank, vietinbank, vinfast, vnpt, vpbank): symbol và wordmark tách rời là hai box cùng class. VCBR tính vào vietcombank; Bia Sài Gòn tính vào sabeco. FlickrLogos giữ hộp thành phần như v5.",
+  "limitations": [
+    "10 thương hiệu VN còn lại (acb, fpt, mobifone, viettel, bitis, canifa, vinamilk, thtruemilk, yody, owen) chưa qua lượt tách symbol/text",
+    "Ảnh tăng cường không phải cảnh độc lập; kế hoạch cân bằng v5 không lập lại",
+    "Kiểm tra trực quan là lấy mẫu, không phải toàn bộ"
+  ],
+  "review_v6_1": {
+    "date": "2026-11-09",
+    "scope": "toàn bộ nhãn VN20 (train gốc, val, test) rà soát trên Label Studio theo tiêu chí cố định, không dùng dự đoán mô hình; nhãn ảnh tăng cường VN tính lại từ nhãn cha",
+    "changed_label_files": 1659,
+    "unchanged_kept_v6": [],
+    "removed": [
+      "vn20_p17_t3419",
+      "vn20_p17_t3419_off01"
+    ],
+    "log": "RA_SOAT_V6_1/NHAT_KY_THAY_DOI_*.csv"
+  }
+}

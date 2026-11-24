@@ -1,0 +1,42 @@
+{
+  "tao_luc": "2026-11-21T14:45:00+07:00",
+  "ghi_chu": "Ghi trước khi chạy bất kỳ thí nghiệm cải tiến nào. Không sửa sau khi đã có kết quả.",
+  "moc_so_sanh": "E7 trên v6.1 cùng seed (notebook 08_v6_1_E6_E7_test_SAHI, ket_qua_val/yolo26s_1280_e7_seed*.zip, receipt.json)",
+  "moc_E7_validation_v6_1": {
+    "42": {
+      "mAP50_95": 0.7229253028145978,
+      "VN": 0.6512046046945069,
+      "AP_small": 0.4333600847964419
+    },
+    "2026": {
+      "mAP50_95": 0.7231085037820462,
+      "VN": 0.6458220579557122,
+      "AP_small": 0.45713766894624536
+    }
+  },
+  "thi_nghiem": {
+    "K3_p2side": "P2 nhánh phụ, nạp đủ COCO cho tầng 0-22 và đầu P3-P5, STAL stride_val 16",
+    "K4_ca2": "CoordAtt P3/P4/P5, gamma khởi tạo 0,1, không weight decay",
+    "E8a_nwdassign": "Độ khớp TAL = 0,5 CIoU + 0,5 NWD (C 32 px)",
+    "E8b_scale09": "scale 0,9",
+    "E8c_tile": "Thêm ô 640 px có logo nhỏ (≤ 64 px) cắt từ ảnh train gốc, lưới SAHI, tối đa 4 ô/ảnh",
+    "E8d_yolo26m": "YOLO26m, batch 8",
+    "E8e_kd": "Chưng cất tri thức (feature KD của Ultralytics, dis 6,0) từ YOLO26m E8d cùng seed sang YOLO26s; công thức còn lại như E7",
+    "K5_p2ft": "Gắn nhánh P2 (như K3) vào E7 đã huấn luyện; mọi tầng và đầu P3-P5 lấy từ E7 (708/708 tensor), chỉ nhánh P2 mới; huấn luyện tiếp 30 epoch, lr0 0,002, warmup 1, batch 8",
+    "E7ft_ref": "Đối chứng của K5: E7 huấn luyện tiếp đúng công thức đó, không có P2"
+  },
+  "quy_tac_chinh": "Trên validation v6.1, chỉ số Ultralytics: trung bình hai seed (42, 2026) mAP@0.5:0.95 tăng >= 0,005 so với E7; nhóm Việt Nam trung bình không giảm; không seed nào thấp hơn E7 cùng seed.",
+  "nguong": {
+    "delta_mAP_tb_2_seed": 0.005
+  },
+  "chi_so_phu": "AP SAHI-lọc (pycocotools) so với E7 cùng seed đo trong cùng notebook; AP-small; độ trễ T4. Báo cáo cả khi không đạt.",
+  "xac_nhan": "Có 6 thí nghiệm nên có thể một thí nghiệm đạt do dao động seed (E0 dao động 0,007 giữa hai seed). Thí nghiệm đạt phải chạy thêm seed 7 và vẫn hơn E7 trước khi dùng; nếu nhiều thí nghiệm đạt, ghép lại thành một cấu hình và chạy 2 seed.",
+  "test": "Không mở tập test trong vòng này. Nếu sau cùng chấm test cho cấu hình mới thì ghi là lần chấm thứ tư, chỉ để báo cáo.",
+  "rang_buoc_RQ5": "Ghi độ trễ; cấu hình cho prototype vẫn phải đạt <= 1 s/ảnh GPU và <= 3 s/ảnh CPU (Mục 2.1.3).",
+  "bo_sung": "21/11/2026 14:55: thêm E8e_kd trước khi chạy bất kỳ thí nghiệm nào; quy tắc giữ nguyên.",
+  "ke_hoach": "21/11/2026 14:52 (trước khi có kết quả): chia hai giai đoạn. Giai đoạn 1: K3_p2side, K4_ca2, E8a_nwdassign, E8b_scale09, E8c_tile (YOLO26s, 2 seed). Giai đoạn 2, sau khi có kết quả giai đoạn 1: (a) chỉ ghép các thay đổi ĐẠT quy tắc chính thành một cấu hình YOLO26s, chạy 2 seed và phải đạt quy tắc so với E7; (b) áp cấu hình ghép lên YOLO26m; (c) nếu YOLO26m tốt hơn nhưng chậm, chưng cất sang YOLO26s. E8d_yolo26m và E8e_kd chuyển sang giai đoạn 2. Thay đổi không đạt quy tắc không được đưa vào cấu hình ghép.",
+  "sua_doi_K3": "21/11/2026 18:50, trước khi có kết quả K3: K3_p2side hết bộ nhớ GPU ngay iteration đầu ở batch 16 (2×T4, 14,1 GB/GPU). Chạy K3 ở batch 8 (nbs 64 giữ batch hiệu dụng 64). Thêm đối chứng E7ref_b8 (E7 nguyên bản, batch 8, 2 seed). K3 được nhận khi đạt quy tắc chính so với E7 (batch 16); kết quả so với E7ref_b8 được báo cáo kèm để tách ảnh hưởng của batch.",
+  "sua_doi_K3_2": "21/11/2026 18:50, trước khi có kết quả K3: tạm chỉ chạy K3 batch 8 (2 seed). E7ref_b8 không bắt buộc; chỉ chạy nếu cần giải thích kết quả K3 (ví dụ K3 không đạt). E7ref_b8 không làm thay đổi kết luận nhận/không nhận K3, vốn luôn so với E7 batch 16.",
+  "quy_tac_K5": "21/11/2026 20:15, trước khi chạy K5: K5 so với E7ft_ref cùng seed (cùng điểm xuất phát, cùng số epoch, cùng batch). Nhận khi trung bình 2 seed mAP@0.5:0.95 validation v6.1 tăng >= 0,005 so với E7ft_ref, nhóm Việt Nam không giảm, không seed nào thấp hơn E7ft_ref. Báo cáo thêm so với E7 gốc. Đạt thì chạy thêm seed 7 (cả K5 và E7ft_ref). Lý do thêm K5: yêu cầu đề tài phải có cải tiến kiến trúc; K5 là cách gắn P2 không phá phần đã học của E7.",
+  "quy_tac_K6_K7": "22/11/2026 00:17, trước khi chạy K6/K7: thêm 2 biến thể kiến trúc chọn từ tài liệu, mỗi biến thể đúng MỘT thay đổi so với E7, khởi tạo COCO như K3/K4, cùng công thức E7 (1280 px, batch 16, 50 epoch, NWD, +493 ảnh). K6_dys: DySample (Liu và cộng sự, ICCV 2023) thay 2 tầng phóng nearest ở neck. K7_spd: space-to-depth P2/4 (SPD-Conv, Sunkara & Luo 2022) chiếu 1×1 cộng vào P3/8 neck, BN zero-init, không thêm đầu dò P2 (ý tưởng SOEP/ASFP, arXiv 2412.12562). Quy tắc nhận giữ nguyên quy_tac_chinh: so với E7 cùng seed (42, 2026), trung bình mAP@0.5:0.95 validation v6.1 tăng >= 0,005, nhóm VN không giảm, không seed nào thấp hơn E7. Đạt thì chạy seed 7. Không chỉnh siêu tham số theo kết quả; không ghép K6+K7 trừ khi ít nhất một biến thể đạt. Nếu hết bộ nhớ GPU ở batch 16 thì ghi nhận, không tự đổi batch trong đêm."
+}

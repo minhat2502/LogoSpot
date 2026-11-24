@@ -1,0 +1,35 @@
+{
+ "image": "cp_nhat_vn20_p4_t145_1.png",
+ "background": "vn20_p4_t145.png",
+ "creator": "nhat",
+ "created_at": "2026-11-06T13:13:15.866Z",
+ "width": 1920,
+ "height": 1280,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 2,
+ "pasted": [
+  {
+   "class_id": 18,
+   "class_name": "yody",
+   "crop": "c18_yody__vn20_p11_t1922__b0.png",
+   "crop_source_image": "vn20_p11_t1922",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 16,
+   "short_side_at_train_px": 10.3,
+   "box_xyxy_px": [
+    1881.9,
+    680,
+    1919,
+    695.5
+   ],
+   "yolo": [
+    18,
+    0.9898065721507857,
+    0.5373186613913618,
+    0.019336078417596287,
+    0.012121123784164745
+   ]
+  }
+ ]
+}

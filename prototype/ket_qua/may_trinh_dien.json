@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-11-14T19:23:02.200406+07:00",
+  "ac_connected": true,
+  "battery_percent": 100,
+  "power_scheme": "Power Scheme GUID: 27fa6203-3987-4dcc-918d-748559d549ec  (Performance)",
+  "nvidia_smi": "name, driver_version, power.limit [W], temperature.gpu\nNVIDIA GeForce RTX 3060 Laptop GPU, 576.28, [N/A], 59",
+  "manufacturer_turbo_mode": "not verified",
+  "other_apps_closed": "not verified"
+}

@@ -1,0 +1,13 @@
+{
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "rfdetr": "1.11.2",
+  "gpu": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "cuda": "13.0",
+  "device": "cuda:0",
+  "mode": "full",
+  "dataset_root": "/kaggle/input/datasets/embarrassed123/logospotv6/DATA_LOGOSPOT_52_20261102_v6_OFFLINE"
+}

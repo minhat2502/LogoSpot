@@ -1,0 +1,35 @@
+{
+ "image": "cp_nhat_vn20_p18_t3799_1.jpg",
+ "background": "vn20_p18_t3799.jpg",
+ "creator": "nhat",
+ "created_at": "2026-11-06T14:44:42.933Z",
+ "width": 2568,
+ "height": 1926,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 4,
+ "pasted": [
+  {
+   "class_id": 15,
+   "class_name": "vinfast",
+   "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+   "crop_source_image": "vn20_p13_t2444",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 14,
+   "short_side_at_train_px": 13.9,
+   "box_xyxy_px": [
+    2376,
+    1319.6,
+    2403.8,
+    1347.9
+   ],
+   "yolo": [
+    15,
+    0.9306484303388081,
+    0.6925054677263607,
+    0.010851036193218314,
+    0.014699537029746409
+   ]
+  }
+ ]
+}

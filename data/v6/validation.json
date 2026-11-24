@@ -1,0 +1,16 @@
+{
+  "status": "PASS_FORMAT_GEOMETRY_SPLIT",
+  "images": 5121,
+  "boxes": 16052,
+  "yolo_coco_boxes_checked": 16052,
+  "max_yolo_coco_error_pixels": 5.791152943857014e-07,
+  "unaffected_images_byte_identical_to_v5": 4110,
+  "relabeled_or_augmented_child_images": 1011,
+  "augmented_children_recomputed_from_parent_max_error_px": 0,
+  "cross_split_group_overlap": 0,
+  "split_changed_vs_v5": 0,
+  "orphan_or_missing_files": 0,
+  "boxes_dropped_by_crop": 0,
+  "official_ultralytics_parser": "NOT_RUN (ultralytics chưa cài trên máy kiểm tra)",
+  "visual_review": "qa/v6_overlay_samples.jpg (14 ảnh: 3 crop mới, crop áp lại, box xoay, cặp cha–con tăng cường) + rà soát VN20_KIEM_TRA_CLAUDE_20261102; lấy mẫu, không phải toàn bộ"
+}

@@ -1,0 +1,12 @@
+# torch cài riêng theo GPU (xem README): bản CUDA cho RTX 3060
+ultralytics==8.4.174
+sahi==0.14.0
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+pillow>=10
+numpy
+requests
+psutil
+pytest
+httpx

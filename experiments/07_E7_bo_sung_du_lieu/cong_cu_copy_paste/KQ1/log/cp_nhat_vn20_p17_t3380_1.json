@@ -1,0 +1,57 @@
+{
+ "image": "cp_nhat_vn20_p17_t3380_1.png",
+ "background": "vn20_p17_t3380.png",
+ "creator": "nhat",
+ "created_at": "2026-11-06T13:05:04.804Z",
+ "width": 966,
+ "height": 787,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 6,
+ "pasted": [
+  {
+   "class_id": 15,
+   "class_name": "vinfast",
+   "crop": "c15_vinfast__vn20_p13_t2412__b0.png",
+   "crop_source_image": "vn20_p13_t2412",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 14,
+   "short_side_at_train_px": 13.6,
+   "box_xyxy_px": [
+    609.1,
+    709.7,
+    619.3,
+    720.6
+   ],
+   "yolo": [
+    15,
+    0.6358235296066252,
+    0.9087325844980939,
+    0.010624935273208007,
+    0.013820133335512467
+   ]
+  },
+  {
+   "class_id": 15,
+   "class_name": "vinfast",
+   "crop": "c15_vinfast__vn20_p13_t2412__b0.png",
+   "crop_source_image": "vn20_p13_t2412",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 14,
+   "short_side_at_train_px": 13.6,
+   "box_xyxy_px": [
+    537.4,
+    713.3,
+    547.6,
+    724.2
+   ],
+   "yolo": [
+    15,
+    0.5615765333333335,
+    0.9132626459974587,
+    0.010624935273208007,
+    0.013820133335512467
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2669 @@
+{
+ "dataset": "DATA_LOGOSPOT_CP_E7_20261107",
+ "base": "DATA_LOGOSPOT_52_20261102_v6_OFFLINE",
+ "split": "train (chỉ bổ sung)",
+ "created": "2026-11-06T17:53:23",
+ "images": 101,
+ "pasted_boxes": 204,
+ "pasted_per_class": {
+  "yody": 32,
+  "techcombank": 30,
+  "canifa": 32,
+  "vinfast": 39,
+  "mbbank": 39,
+  "vpbank": 32
+ },
+ "crops_used": 23,
+ "dropped": [
+  {
+   "image": "cp_nhat_vn20_p18_t3680_1.png",
+   "reason": "dán bằng bản công cụ cũ (cỡ theo cạnh ngắn 32 px → logo cỡ vừa) và sai ngữ cảnh (logo Techcombank trên tòa nhà ACB)"
+  },
+  {
+   "image": "cp_nhat_vn20_p18_t3715_1.png",
+   "reason": "chỉ dán owen — lớp không thuộc nhóm tăng cường"
+  }
+ ],
+ "items": [
+  {
+   "image": "images/cp_nhat_vn20_p11_t1964_1.jpg",
+   "label": "labels/cp_nhat_vn20_p11_t1964_1.txt",
+   "image_sha256": "818539208a92f799c4ba00853f2aacfd28414055b87b255e4eb95a34ecdad81b",
+   "label_sha256": "2db94e9151ca86653f988eef578bb487f35ca71447bec03b79dce5297723e587",
+   "background": "vn20_p11_t1964.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 18
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2063_1.jpg",
+   "label": "labels/cp_nhat_vn20_p12_t2063_1.txt",
+   "image_sha256": "bae202652a6e8038bd3e1c47727301ba2bb13681284cf4f41a83959c90d4bec4",
+   "label_sha256": "d6a9b5bd8fcc7607090587828a8cebfb3bfa44758aec51099a07c7bbf7876627",
+   "background": "vn20_p12_t2063.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3723__b0.png",
+     "crop_source_image": "vn20_p18_t3723",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3723__b0.png",
+     "crop_source_image": "vn20_p18_t3723",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2106_1.png",
+   "label": "labels/cp_nhat_vn20_p12_t2106_1.txt",
+   "image_sha256": "7c74bdaaf10a9aa05a9f40ffb68d0bbc1b9bb1cfd3f9bd1cee2a4bebc263e5f3",
+   "label_sha256": "42242d1717eb8e941da42af739e817767318139311052f860b977a2b25b9ab78",
+   "background": "vn20_p12_t2106.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 7,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3723__b7.png",
+     "crop_source_image": "vn20_p18_t3723",
+     "size_sqrt_area_at_1280": 22
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2140_1.png",
+   "label": "labels/cp_nhat_vn20_p12_t2140_1.txt",
+   "image_sha256": "94114bf860462b68beb428fb5eec89bce479c31aa803a51ddefd75c940ddb653",
+   "label_sha256": "98a915cc71777f284ca78f696953087bc65c4277bb58f7b1b28f2422cdf0a86b",
+   "background": "vn20_p12_t2140.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 24
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 24
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 24
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2146_1.jpg",
+   "label": "labels/cp_nhat_vn20_p12_t2146_1.txt",
+   "image_sha256": "6226202dc0440584839fb0f54f5cf6a479f8de8cbee9a6c656aa749f885b7aad",
+   "label_sha256": "a4897943e511deab464d98ac82c5df823c86fd2d5d711ed8a8bb41db9a231ee0",
+   "background": "vn20_p12_t2146.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2410__b0.png",
+     "crop_source_image": "vn20_p13_t2410",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2410__b0.png",
+     "crop_source_image": "vn20_p13_t2410",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2149_1.png",
+   "label": "labels/cp_nhat_vn20_p12_t2149_1.txt",
+   "image_sha256": "707240dae77ac3dc9605ecd183986f2f964dc8068288923545efb6a43214d8ff",
+   "label_sha256": "e90aac660e044702cbfe52a740bc52b79163445398d4dd16b2a2f06d5dc5ca3f",
+   "background": "vn20_p12_t2149.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2166_1.png",
+   "label": "labels/cp_nhat_vn20_p12_t2166_1.txt",
+   "image_sha256": "edd98590c65f359081f376f396ae1a2dbf290af36b74e12c7d6d4df9f3adf9a2",
+   "label_sha256": "e43f8f6cf3b9fe07c4709f68d1e07a2108a961889d327c8893a34ddb5239c453",
+   "background": "vn20_p12_t2166.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1923__b0.png",
+     "crop_source_image": "vn20_p11_t1923",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2171_1.jpg",
+   "label": "labels/cp_nhat_vn20_p12_t2171_1.txt",
+   "image_sha256": "33f98e02efe7d1423bad7382faa9a114e377d192fb283c14400b0650003732d9",
+   "label_sha256": "5e744d40a164f449f43bdde29471fc90a19f575a09b3261fb7283a2a37f15c5c",
+   "background": "vn20_p12_t2171.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2410__b0.png",
+     "crop_source_image": "vn20_p13_t2410",
+     "size_sqrt_area_at_1280": 8
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2172_1.jpg",
+   "label": "labels/cp_nhat_vn20_p12_t2172_1.txt",
+   "image_sha256": "a4e7cb6295da032f749729408d65ad937bf7aab79fc8777f23c258070248d4cb",
+   "label_sha256": "151b0509845a3259016335214d4e9d22661a9b370b72685aa4d1a5cd87d55721",
+   "background": "vn20_p12_t2172.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2185_1.png",
+   "label": "labels/cp_nhat_vn20_p12_t2185_1.txt",
+   "image_sha256": "82e2ccca52498564df6bb5785155d09afdd9a458841a6eeea6ec1ac53b005924",
+   "label_sha256": "0b8762fbd6ad76a16420dbdb4381849be012a0ba3ab32420b86200da0ab6f9e7",
+   "background": "vn20_p12_t2185.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2412__b0.png",
+     "crop_source_image": "vn20_p13_t2412",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2191_1.png",
+   "label": "labels/cp_nhat_vn20_p12_t2191_1.txt",
+   "image_sha256": "540b562b6742b25341b0828454b493024fd429bf29c219fad4872c168910b4d3",
+   "label_sha256": "5ed7d02255642739f6338c9acd4e53fbc75c042a9572cef3ee4039428e7e7e9f",
+   "background": "vn20_p12_t2191.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2410__b0.png",
+     "crop_source_image": "vn20_p13_t2410",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2193_1.jpg",
+   "label": "labels/cp_nhat_vn20_p12_t2193_1.txt",
+   "image_sha256": "70688d44636c40eff3fb302cfe16ab771db821b0b004327e11b8a65de74cf7bd",
+   "label_sha256": "68579bc00c5beb5a6e94d8429d60dab79d98f89dc97424e8d5290d24a450bbed",
+   "background": "vn20_p12_t2193.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2208_1.png",
+   "label": "labels/cp_nhat_vn20_p12_t2208_1.txt",
+   "image_sha256": "b7b38048ce7b49f774cedbb4f7f487778b2ea0fccd35c281f36f4138a2b9ea06",
+   "label_sha256": "304b43cb18bc5d4e0f6c865aae446f6f62625385929d9726cf60c23f7719b8b4",
+   "background": "vn20_p12_t2208.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1923__b0.png",
+     "crop_source_image": "vn20_p11_t1923",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p12_t2272_1.jpg",
+   "label": "labels/cp_nhat_vn20_p12_t2272_1.txt",
+   "image_sha256": "349b6336d30eed93a4d96b1d3df6a22457a6d98f598c04531e5d28ed9b909b12",
+   "label_sha256": "1b68dbe91773638b554d1e11a763910bc454ad6243dffdf0fbdd983990446a7e",
+   "background": "vn20_p12_t2272.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 7,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1624__b0.png",
+     "crop_source_image": "vn20_p4_t1624",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 19
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p13_t2312_1.jpg",
+   "label": "labels/cp_nhat_vn20_p13_t2312_1.txt",
+   "image_sha256": "745aff85201fa1ad82de57f75c96b4361ef3b147b67173ae689a95524d19880f",
+   "label_sha256": "221d09c7a080d5d347b4fb6e61502870af5e0c37575254a6840ed02fbdbc83e6",
+   "background": "vn20_p13_t2312.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p13_t2337_1.jpg",
+   "label": "labels/cp_nhat_vn20_p13_t2337_1.txt",
+   "image_sha256": "60ae7b380c123132f5b7483d9eff392ce16ce71aca61bba27f5036afbccf60a2",
+   "label_sha256": "29def7fa8d37c1bdde08a4f5c936c64991945db156ed6005babd5b60ee570f50",
+   "background": "vn20_p13_t2337.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 6,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 17
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 18
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p13_t2402_1.jpg",
+   "label": "labels/cp_nhat_vn20_p13_t2402_1.txt",
+   "image_sha256": "0ff72e159d9ca370045785fde26a1f41adc3dd798102fd232cdd73b3c873f452",
+   "label_sha256": "8f51f7e098702bc82465b230edbe0aed74335ed558e14e687dacc4a3929f6b23",
+   "background": "vn20_p13_t2402.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3723__b0.png",
+     "crop_source_image": "vn20_p18_t3723",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3723__b7.png",
+     "crop_source_image": "vn20_p18_t3723",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3723__b7.png",
+     "crop_source_image": "vn20_p18_t3723",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p13_t2407_1.jpg",
+   "label": "labels/cp_nhat_vn20_p13_t2407_1.txt",
+   "image_sha256": "0cfaf0632391cd3f0ee832c8a854cc426b6e7eee880b1e1fe6f954740a34372a",
+   "label_sha256": "5a78461e9ad1d6febf183acfbf6f6ab90760de67c4ddfeb6d9266f10f5832a1e",
+   "background": "vn20_p13_t2407.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p13_t2465_1.jpg",
+   "label": "labels/cp_nhat_vn20_p13_t2465_1.txt",
+   "image_sha256": "a80505ecc2b88c52d2059e5b3876d25876229a2056e255d1c82db8afdac2e362",
+   "label_sha256": "5778f8884bb905ece6a95ec4b41916ceb47bc5aa3baf7da7d63b288c75d70b84",
+   "background": "vn20_p13_t2465.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 10,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 22
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p13_t2501_1.jpg",
+   "label": "labels/cp_nhat_vn20_p13_t2501_1.txt",
+   "image_sha256": "a288714b44f7a4de431a86c0a59c05f15d40af3cc762e2d0ce4f31b62e43e772",
+   "label_sha256": "ab7a5a337b9c831035be9bc23bba3eb107de90c844a5cc35112cbe1cc1b6b231",
+   "background": "vn20_p13_t2501.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 19
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p13_t2522_1.jpg",
+   "label": "labels/cp_nhat_vn20_p13_t2522_1.txt",
+   "image_sha256": "d98a22cde092cbf4af9440698b5604df7f548cebed50e8cee32861aaca0af021",
+   "label_sha256": "8e17c1fbb681d7f3b2f77da096000817998c7da503cf2bb64887993c04154816",
+   "background": "vn20_p13_t2522.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2607_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2607_1.txt",
+   "image_sha256": "d2d4a78423eae7e878293c4cf18e76220d14a7cd27b66420776a87174c66e092",
+   "label_sha256": "601bb8ae52c9a83b119941933cd47b663905d1fded9332a8e09355d46d82a504",
+   "background": "vn20_p14_t2607.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 6,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2615_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2615_1.txt",
+   "image_sha256": "26c919df8f6e456971ae70a2141d697c80ec4dce584b5f8c6e835c07d977ac20",
+   "label_sha256": "bca6767b7dfeb9dfb3a5574fcfa8dc00a36eb867b549ee123ee009fefc8c3e9e",
+   "background": "vn20_p14_t2615.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2617_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2617_1.txt",
+   "image_sha256": "548e7e1b8b2e78082aa63688ec871831418040d50c5b9a43364f4a4261551c4a",
+   "label_sha256": "ebd9f0149cfdd1ffafd1e8a4b6f5a63502429737356af9eff5a896b34c9ff359",
+   "background": "vn20_p14_t2617.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2639_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2639_1.txt",
+   "image_sha256": "313da7d91dc47da85cff85e8fe1c1b46de5620eb03f8fdc46e7046cfef2611aa",
+   "label_sha256": "d0153af31d85718245dc88664c69f02d3462a5825e6c2dd107cff5afd0f5bf8f",
+   "background": "vn20_p14_t2639.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 23
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 23
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2645_1.png",
+   "label": "labels/cp_nhat_vn20_p14_t2645_1.txt",
+   "image_sha256": "5517e22056437f514c113fbc7a788bec6655556baae57f25fccb0a53a2696db7",
+   "label_sha256": "c6a9ab2376574f5fe89728418b8bce2029e435aec7deb7bb6cb9770cfb8b1d0b",
+   "background": "vn20_p14_t2645.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b1.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 23
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2647_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2647_1.txt",
+   "image_sha256": "6920f5a21e89fd70a7ba5a414efbcce4f6f37539855866c334c4ecc6292163b0",
+   "label_sha256": "24dd692aa14a2b5bab1ab206ff59717309892d5127ad9c52058c1077afcf8276",
+   "background": "vn20_p14_t2647.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b1.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2651_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2651_1.txt",
+   "image_sha256": "f12f7fafc784f96bbcc7d277375535aad4c80595f8ea8e83c74356f3b4707c50",
+   "label_sha256": "f7eaa553695ac527dac89a2447ed70847e49a19f8b8ea2c6ebd095ce851f4ee8",
+   "background": "vn20_p14_t2651.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b1.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b1.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2657_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2657_1.txt",
+   "image_sha256": "3dc06fe0f4f1fe0ec0872869350fcb9418f0d1573fb385ea061f8259cb5ff673",
+   "label_sha256": "4227688bdcf7eb1f4fca829545fa41d9cf4ddf52c53ca7399e5ca5aafafec15f",
+   "background": "vn20_p14_t2657.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 19
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2659_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2659_1.txt",
+   "image_sha256": "0c52a841e73d95031e237cb18af05ad4855f0d6081943481e493f2e230ae4892",
+   "label_sha256": "d2dcf3e199104681f538e30effba4589a4bf522e8a731f0f4713e5c3a7b309a4",
+   "background": "vn20_p14_t2659.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2660_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2660_1.txt",
+   "image_sha256": "a1ab59265a15b8bbbc457c1d9ffc031f271e424de0582d7a7418b5e0f8bd6705",
+   "label_sha256": "926eb1ab924b50c45828494bb9e563342e2af5db76733ba40dc330cc9a4ab61c",
+   "background": "vn20_p14_t2660.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 7,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2663_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2663_1.txt",
+   "image_sha256": "9060a422ae9d7b995c1203c28f05c340d67b7ca8e70417058bde732ab86d0908",
+   "label_sha256": "6533c68e5ad3bde0cdec06d52591cec3439df1e385200ab3ba69b1ac23b537db",
+   "background": "vn20_p14_t2663.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2666_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2666_1.txt",
+   "image_sha256": "baeb4a077e826407c4341ea0bcbd486251956111726bef6bb527aeb66817a1c7",
+   "label_sha256": "b278762bc5fb472d7c0f0d3c44f31eb6bb3d921cf82726b68b1832352b69b44d",
+   "background": "vn20_p14_t2666.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2672_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2672_1.txt",
+   "image_sha256": "47ecec6efe0c786cad1b86d2755a446a8633bf44e2b6cca60b7a0dd93c244f8a",
+   "label_sha256": "442805b7de7e3be507639d67f9d01a865d6d4579160e3d8368a4a0f4f9bc88de",
+   "background": "vn20_p14_t2672.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2729_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2729_1.txt",
+   "image_sha256": "37dc6c97741ec9bcdb1accfcd51cbd9e126af1a1481a535beda5654fbe507c1d",
+   "label_sha256": "c8679f9ed7a9794ad247df7b643a87ca56bfe20504524fb428fe76bfa8e1f1c9",
+   "background": "vn20_p14_t2729.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2750_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2750_1.txt",
+   "image_sha256": "7ac13d2b3b0555b3767110b326b35568afa02cf63b65d092c8ae9ed18d7b1e9c",
+   "label_sha256": "db12c13724f5bb87c2999d6a3f933b120a9d4fc70f0e471d7a6024b954bd402e",
+   "background": "vn20_p14_t2750.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2767_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2767_1.txt",
+   "image_sha256": "68f1e4f07b88482eefc5cf26bb2ce9393cf99b7a2a9a5fa3fa6528a97dd112e0",
+   "label_sha256": "090709d79b2af5babd52945495d3d065ae9b520171b78da3c4eadae3917ba1d1",
+   "background": "vn20_p14_t2767.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2410__b0.png",
+     "crop_source_image": "vn20_p13_t2410",
+     "size_sqrt_area_at_1280": 17
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p14_t2815_1.jpg",
+   "label": "labels/cp_nhat_vn20_p14_t2815_1.txt",
+   "image_sha256": "d7a4491c30c55464612c28a04f0431b9359324fe3afce9bd6778a95d6ee80658",
+   "label_sha256": "3619a45270904e824ca4bea6f4ccccfec658cbe27e83fc22a78b939f7d13c782",
+   "background": "vn20_p14_t2815.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3376_1.jpg",
+   "label": "labels/cp_nhat_vn20_p17_t3376_1.txt",
+   "image_sha256": "829837c1d6fc4623bc2f05f4802ac997c23a9d9af31c4de5fe83b7d6a20638d9",
+   "label_sha256": "955fb03e384325338127546ca300780bb35407b33414800443063d78442152ef",
+   "background": "vn20_p17_t3376.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3377_1.jpg",
+   "label": "labels/cp_nhat_vn20_p17_t3377_1.txt",
+   "image_sha256": "6c59cd237c36133c307e95f681e8b9a61d374833df88d68cb585ecc2039723da",
+   "label_sha256": "b857feeed4245e005e402bf730d2c3510f86a262970580a0a3d3090ee09b7517",
+   "background": "vn20_p17_t3377.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 14
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 14
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 14
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3380_1.png",
+   "label": "labels/cp_nhat_vn20_p17_t3380_1.txt",
+   "image_sha256": "6931083976a4604519371e9fa0804325449697cc291670d077bd84cb2b8e1500",
+   "label_sha256": "0fb8417dda22814e248f8755a5cbeb7a222d2f12c736b10db465d78b5cc2ffdf",
+   "background": "vn20_p17_t3380.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 6,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2412__b0.png",
+     "crop_source_image": "vn20_p13_t2412",
+     "size_sqrt_area_at_1280": 14
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2412__b0.png",
+     "crop_source_image": "vn20_p13_t2412",
+     "size_sqrt_area_at_1280": 14
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3381_1.png",
+   "label": "labels/cp_nhat_vn20_p17_t3381_1.txt",
+   "image_sha256": "6bef0cc87b6aebc006ff36dec3b524366377ce06dd09210996fa98c68b24c240",
+   "label_sha256": "a2a9fc14333e752014a4aec246edc0b939dac46c5d7f95594279a1b45de19b9c",
+   "background": "vn20_p17_t3381.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3398__b0.png",
+     "crop_source_image": "vn20_p17_t3398",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3398__b0.png",
+     "crop_source_image": "vn20_p17_t3398",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2412__b0.png",
+     "crop_source_image": "vn20_p13_t2412",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3389_1.jpg",
+   "label": "labels/cp_nhat_vn20_p17_t3389_1.txt",
+   "image_sha256": "82d0bee336eff047cce57f52a629850da9ef91c0ed26aa45c5aded773f314927",
+   "label_sha256": "d1ef5b74cea82046ddd7b1183ce7743af04ab1c2a4a534f761973eeaa193d16d",
+   "background": "vn20_p17_t3389.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 7,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3414_1.png",
+   "label": "labels/cp_nhat_vn20_p17_t3414_1.txt",
+   "image_sha256": "80d42d78e06eb6dbbb141c9d397e1f6c9656cad516564e28820da057f7e22b50",
+   "label_sha256": "d37bf5013f74cffdf474dead8bdbd71c9dc06932efb034243f49c3729433be3d",
+   "background": "vn20_p17_t3414.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3459_1.png",
+   "label": "labels/cp_nhat_vn20_p17_t3459_1.txt",
+   "image_sha256": "f9aa14998c0a21be8fdb822c56070cba8023b31a0d006b2bc13de9165b6b4096",
+   "label_sha256": "e334f335dfc489a82c14f5396660572ff5b1f2450a70128c36c013ff714270aa",
+   "background": "vn20_p17_t3459.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p17_t3589__b0.png",
+     "crop_source_image": "vn20_p17_t3589",
+     "size_sqrt_area_at_1280": 18
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p17_t3589__b0.png",
+     "crop_source_image": "vn20_p17_t3589",
+     "size_sqrt_area_at_1280": 18
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3464_1.jpg",
+   "label": "labels/cp_nhat_vn20_p17_t3464_1.txt",
+   "image_sha256": "eb2e944f1ca225f56febb37bdf0b73ce1bac801524f069cebe25cb51f3e44f71",
+   "label_sha256": "f02ed6241ca6391e9a3f06fed9484f6e9558d635bef16c928fe50378ffecb4ad",
+   "background": "vn20_p17_t3464.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3485_1.jpg",
+   "label": "labels/cp_nhat_vn20_p17_t3485_1.txt",
+   "image_sha256": "bcc9cdd920400b52780cfef0b838878cb765d6b81dec56b1723f2f29108dae87",
+   "label_sha256": "0d1eed68f2dea37a5a34e97c03983753609bd13a53820f54bb9b3407ebb5b3f2",
+   "background": "vn20_p17_t3485.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 15
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3398__b0.png",
+     "crop_source_image": "vn20_p17_t3398",
+     "size_sqrt_area_at_1280": 15
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 15
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3501_1.png",
+   "label": "labels/cp_nhat_vn20_p17_t3501_1.txt",
+   "image_sha256": "6deda8b915c79fa9ebc8ba5a1cd895a6aaa146ebbfa1575dc741e646df9a6f47",
+   "label_sha256": "2c698e637234bfc4916e8b854dd86aa7df619b0190e2d1ecf5e54015f8025a2a",
+   "background": "vn20_p17_t3501.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 13
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3398__b0.png",
+     "crop_source_image": "vn20_p17_t3398",
+     "size_sqrt_area_at_1280": 14
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 14
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3512_1.jpg",
+   "label": "labels/cp_nhat_vn20_p17_t3512_1.txt",
+   "image_sha256": "666e215db47e17fa4d06347ecb46cae4b0fc418edb914ebfeef9592b3db8c50f",
+   "label_sha256": "a7202b447b2d15db6a9203005a9fcfc21fb6eaa1171249233ae3e4c2bf20a947",
+   "background": "vn20_p17_t3512.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 13
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 17
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p17_t3561_1.png",
+   "label": "labels/cp_nhat_vn20_p17_t3561_1.txt",
+   "image_sha256": "26ae06f9f095eb0969763278737482bfeadf2d2655c63d540540d545d348b8b8",
+   "label_sha256": "8b0efe47fb99aba6d300def0c9dd570870c1e9adaca6274e164d5963989b847e",
+   "background": "vn20_p17_t3561.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p17_t3589__b0.png",
+     "crop_source_image": "vn20_p17_t3589",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3664_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3664_1.txt",
+   "image_sha256": "8e990aca9dbef54520cf4c0182f4ec8660b56f2695160010daef6e64450f22f9",
+   "label_sha256": "c44bdf8ae69e6a39ace58651bf0a87f0822577ee3d7bad9033d0f108af884155",
+   "background": "vn20_p18_t3664.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 10,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3665_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3665_1.txt",
+   "image_sha256": "afce1598ef6018040813eedc75d0c56923cbc75d93bf2d7dcc8740633df14116",
+   "label_sha256": "7b01cfd459dc57934289221442bfb65eb629d3ef0aaed0df0f0885d83489da70",
+   "background": "vn20_p18_t3665.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 22
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 22
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2412__b0.png",
+     "crop_source_image": "vn20_p13_t2412",
+     "size_sqrt_area_at_1280": 10
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3670_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3670_1.txt",
+   "image_sha256": "92c98da3a2b898607486432afc3a7b536ad4c4cf790855e14c6aea9404d0694e",
+   "label_sha256": "54e68a89cc95801081aca9d4dda2f7f36dcbf4b30561e0eb1babab0daec62e7a",
+   "background": "vn20_p18_t3670.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 6,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 17
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 23
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3673_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3673_1.txt",
+   "image_sha256": "2cc3ba62033c4b767380ef0567a50ec96f3b4404e01eb6025b8ab210baffc059",
+   "label_sha256": "01d46273df786d9056a887d62e14acd121e68177b0c75c603e8b71d773a3f18b",
+   "background": "vn20_p18_t3673.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 6,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3676_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3676_1.txt",
+   "image_sha256": "ee5ccd0ff83c0abe05f27cc29e9cbb34b05f4c3311a3a1df0f844adfeda8cdf8",
+   "label_sha256": "48d29ef22bfb76e686fe3ab34aa560df5a67773f1e99e4e87bc28c785ab6cc9c",
+   "background": "vn20_p18_t3676.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 14
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3677_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3677_1.txt",
+   "image_sha256": "4b70822b38c3b1cab9fbceb405c750e60e0fe26bce7fe4990dd58e2ae3dcf05b",
+   "label_sha256": "bb29654ac72721e9bc5b5ff8a1da213a55cfee0588b6ffb6155c86138d60d424",
+   "background": "vn20_p18_t3677.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 17
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3398__b0.png",
+     "crop_source_image": "vn20_p17_t3398",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 15
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3684_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3684_1.txt",
+   "image_sha256": "b3c88e7721a82a512aa25744c5232fdce18e838fd3e7996f4ae57f6a270f0c2f",
+   "label_sha256": "3f7f7125e98b968451fb918a9f94ab16de6a10d56700848b79452ddf1283839a",
+   "background": "vn20_p18_t3684.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3685_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3685_1.txt",
+   "image_sha256": "b81b4c42b01c502bb4a042a8f8844723556a82c63030b45aaa316ed8b408d806",
+   "label_sha256": "083a5b9e308ea6e54e478f1c14cd53d9f5fd64dc37343e9ace59c47bfd8e4278",
+   "background": "vn20_p18_t3685.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p17_t3589__b0.png",
+     "crop_source_image": "vn20_p17_t3589",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3694_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3694_1.txt",
+   "image_sha256": "a6dd6046ced46c020aee970bcbf883a5bff699ab1d99af4250001ead07e5bca8",
+   "label_sha256": "011f752e5f7b4ee6bf49d83d25c90c153c98891c02e1b7f699e6aca2e563f7ce",
+   "background": "vn20_p18_t3694.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p17_t3589__b0.png",
+     "crop_source_image": "vn20_p17_t3589",
+     "size_sqrt_area_at_1280": 17
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3731_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3731_1.txt",
+   "image_sha256": "3a37ae567d50dbd7b672a9faf3bfa3fa29facc9a6ef1ff1daf5ed7e81642bd80",
+   "label_sha256": "c355cfa5e2515f71ebff48476d364959225e02a1d935cfdf023a84d345765403",
+   "background": "vn20_p18_t3731.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 6,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3736_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3736_1.txt",
+   "image_sha256": "70a002d5bf78ad75ebc4a9e9b3f7cfeeb8c06027ae5e1cf6d73d224253e4d33c",
+   "label_sha256": "0faceca7619fadab24b6f393e56fa84ea01de2baabc836357ab3a4fcc2735cea",
+   "background": "vn20_p18_t3736.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 10,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 13
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3747_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3747_1.txt",
+   "image_sha256": "015b4a2d477b837ac7182631b3e8bc6262a75dc4dfc449225b1ccc1d31913d63",
+   "label_sha256": "8f30e1365de02b3c02ff29aa2fab79fbf63c6261bc85c04e23870612bc49f093",
+   "background": "vn20_p18_t3747.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 10,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3754_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3754_1.txt",
+   "image_sha256": "a115f155393a63c6b1107ebd4519397653456a098c7128749a0fc9e25579af36",
+   "label_sha256": "706985a957dbe66dc958ac25bb537a48f789741f0a2518e15b51b137d898d300",
+   "background": "vn20_p18_t3754.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2447__b0.png",
+     "crop_source_image": "vn20_p13_t2447",
+     "size_sqrt_area_at_1280": 18
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2447__b0.png",
+     "crop_source_image": "vn20_p13_t2447",
+     "size_sqrt_area_at_1280": 25
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3777_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3777_1.txt",
+   "image_sha256": "02afad1ecb5866bac5f0399eef77d1e80f0d38a2f570f7189b6de8eefab4ffe0",
+   "label_sha256": "a85c59c38f5524dee42fe2a7551b9fc7250eddd7d302b9b47e4bff9841f46128",
+   "background": "vn20_p18_t3777.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 8,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2114__b0.png",
+     "crop_source_image": "vn20_p12_t2114",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 19
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3784_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3784_1.txt",
+   "image_sha256": "acc3344e8d0edbd6bf7458d044b9af3221c4708c3a22364afa3eb312b631c7c6",
+   "label_sha256": "8c9a9efb0984ab84a4517f5f6322615a8c943ccc12a70408c8067fd41dc84dc9",
+   "background": "vn20_p18_t3784.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2410__b0.png",
+     "crop_source_image": "vn20_p13_t2410",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b1.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 25
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3791_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3791_1.txt",
+   "image_sha256": "be81d9d5ba5c8fa2b8822351184f4c3b073edb603d00852ee4ed5446a00fe788",
+   "label_sha256": "a66b40f491d76440dbb0f864e32d605347d19487e635231d6722e7de4ab1a5cf",
+   "background": "vn20_p18_t3791.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 14
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 14
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3799_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3799_1.txt",
+   "image_sha256": "9f833a0acb714bb4bc2f99084b9f74b46f5f8fab95e182bbb37dc6b343775433",
+   "label_sha256": "a861d0ac09b4318454638a25a120cab3c02f7b90f28597db0925156081234f82",
+   "background": "vn20_p18_t3799.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 14
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3819_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3819_1.txt",
+   "image_sha256": "801674254be0402727175c15012bf3456401bad022d309ce99f6e877acc6d4b7",
+   "label_sha256": "1ec8ffecd7856c0522cae17b39dbba4fe10fc41ebc2b704afebba0386e6f683c",
+   "background": "vn20_p18_t3819.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2443__b1.png",
+     "crop_source_image": "vn20_p13_t2443",
+     "size_sqrt_area_at_1280": 17
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3820_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3820_1.txt",
+   "image_sha256": "012098697f472f689b56f52a0a94c79cdfa6f685f422d322c0cb1580b03f5cd5",
+   "label_sha256": "6af4fcebf4dd9720c2c9a6118750cd1932e1a729a56ceb0e08b3b79a8a2df47a",
+   "background": "vn20_p18_t3820.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2447__b0.png",
+     "crop_source_image": "vn20_p13_t2447",
+     "size_sqrt_area_at_1280": 17
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3823_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3823_1.txt",
+   "image_sha256": "11bf7d4f373d7a38a6e03d4312a5992b7c5394ca368b07efe860f23db6b75e33",
+   "label_sha256": "802a1fa225e91a6bc25b3af6a1664a37ffc40b791ba9bb5005764f4ffd571be8",
+   "background": "vn20_p18_t3823.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 12
+    },
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 12
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3834_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3834_1.txt",
+   "image_sha256": "c61744c07a7f2775a5b141446f19e9c914c196f6cd2efe18cf26411b573bdcc8",
+   "label_sha256": "8d6bd982f88efe2019a075e7c8ff0e8dd33ac4006b8b8db737b13e75917a98f5",
+   "background": "vn20_p18_t3834.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2114__b0.png",
+     "crop_source_image": "vn20_p12_t2114",
+     "size_sqrt_area_at_1280": 15
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3837_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3837_1.txt",
+   "image_sha256": "b12032e2697e742e2b89d346bd8d9362029e9cf0f665dd63981dd26cf9d78e42",
+   "label_sha256": "161a4d68103f249fd89fa1ad139cbdbd0b59e1fc276fedf7de8b30060d4fc3a8",
+   "background": "vn20_p18_t3837.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 15
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3842_1.png",
+   "label": "labels/cp_nhat_vn20_p18_t3842_1.txt",
+   "image_sha256": "d23bbcc14ccd5ec3bdba3b99b67b2366ef95fe1c16dcf1a48fd17f570f027dd4",
+   "label_sha256": "98c8fce4458d5432b36c1d12f44b53ac7321064ecec9e6142be0755b6fce6b6e",
+   "background": "vn20_p18_t3842.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3845_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3845_1.txt",
+   "image_sha256": "b0e25f5faee6fd34e373a45d48e29c6981770b2a08eeebd0c31f137f98a21f19",
+   "label_sha256": "cd6b0e97f15b09afc4aa7637f6c2f5e8595e80d50037ab0a413bd821061f5f3e",
+   "background": "vn20_p18_t3845.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 18
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 18
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t174__b0.png",
+     "crop_source_image": "vn20_p4_t174",
+     "size_sqrt_area_at_1280": 18
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3853_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3853_1.txt",
+   "image_sha256": "4ac4635d254311caadb53a293fdc025921ea16265ed4aa0c9584b9c855fa7a7c",
+   "label_sha256": "106e5c0f634de53c8681169c030418bd2558f951c233d793d2999e2c488a42e3",
+   "background": "vn20_p18_t3853.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2447__b0.png",
+     "crop_source_image": "vn20_p13_t2447",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2447__b0.png",
+     "crop_source_image": "vn20_p13_t2447",
+     "size_sqrt_area_at_1280": 19
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3858_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3858_1.txt",
+   "image_sha256": "7c995dbc0fa7f49cae7af235f5f93bc7e292c35e117dfc5bfefbc1658f555c8c",
+   "label_sha256": "0a8838395f65fbf1edb9c067486a082dddd7902cedd6fc8e77219d751fcf85a7",
+   "background": "vn20_p18_t3858.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p18_t3860_1.jpg",
+   "label": "labels/cp_nhat_vn20_p18_t3860_1.txt",
+   "image_sha256": "12cbe44675a4066c9711a29399947a97034e62e26e0d3108f26be99936c6ad40",
+   "label_sha256": "dcb8d43871db42d10302d40bbcb3832bb3ac890f503fa7a1eace415bc3956c7a",
+   "background": "vn20_p18_t3860.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 23,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 14
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 12
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 12
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t124_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t124_1.txt",
+   "image_sha256": "2f61e1d715323d6f7b8e99dec49108e784c1359d172b22fc37b2a42084475c04",
+   "label_sha256": "cd2ce5ea88e3723c226db4da1553f9ba591f3e84be59d46f2dc652aa7d0268f4",
+   "background": "vn20_p4_t124.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 3,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3398__b0.png",
+     "crop_source_image": "vn20_p17_t3398",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t127_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t127_1.txt",
+   "image_sha256": "c75d60661e7ee64bc5d073392389597f6c3511a4d28168010b6ab0da754901d5",
+   "label_sha256": "e8b3f26756660b2331deb205dd3750882f1f556b4c877cdd34a7039f85f6f3b5",
+   "background": "vn20_p4_t127.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 13
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t129_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t129_1.txt",
+   "image_sha256": "7d5fcc729b2d96ceaefd7d2a76e60f71cefbc0ec89ed0cdbe70c0ca8b460daf1",
+   "label_sha256": "c729bb7c94c583dd7b219f18471624d60f7009d2cb855d4d873fff18a5e33468",
+   "background": "vn20_p4_t129.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1923__b0.png",
+     "crop_source_image": "vn20_p11_t1923",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 19
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t138_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t138_1.txt",
+   "image_sha256": "25090c8f4556944fefb1d19cd04afc0bf6dd981bd554196e8dc6f30a59370e50",
+   "label_sha256": "bee49d296e0cb9b9f0118c329c90d42dd89e1fcad53682b72ac8fb7255ed084d",
+   "background": "vn20_p4_t138.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t138_2.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t138_2.txt",
+   "image_sha256": "cd743beb017ba7ade09f6f8b1ef9aae12c2155b3f37598ee8f393d2bb4696b24",
+   "label_sha256": "45d8afc1a9798c327783d397e462b99347bd159f7d889adc6cb2060b58264004",
+   "background": "vn20_p4_t138.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 19
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t141_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t141_1.txt",
+   "image_sha256": "c856898ed93a5f5f37ca85042acc64bde498ffacc7ca5308d87e921359f8148e",
+   "label_sha256": "fcc77c7c37c9189bf39e593501685c79891e7c9947fdc1e2a630b566bc30563b",
+   "background": "vn20_p4_t141.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t142_1.png",
+   "label": "labels/cp_nhat_vn20_p4_t142_1.txt",
+   "image_sha256": "a4f42c4a98499ca3908cafc90bcde2fc592600ee3bcc66b0756e611db5f80e5b",
+   "label_sha256": "336c2df0f14907ab9382bd3b814ad1dca111d3c52d83dcbd7b41edade71db0a6",
+   "background": "vn20_p4_t142.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b1.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t143_1.png",
+   "label": "labels/cp_nhat_vn20_p4_t143_1.txt",
+   "image_sha256": "fbe8c5ab84ab9356a4de506e468e5d8d061d9c38d6a97596d51bca6e2b2c5cd4",
+   "label_sha256": "481634e090358c8de6bee63f752b6efc56b69cabc015c5a7932bf2f10915976c",
+   "background": "vn20_p4_t143.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t145_1.png",
+   "label": "labels/cp_nhat_vn20_p4_t145_1.txt",
+   "image_sha256": "9412f31b21a65c869bbba8692b69481f484a9b246e686e81b725d851efd67c8e",
+   "label_sha256": "e920f78c7fb42e3292276d63cd9ada068e25560ff48c97e4c8b45ad11af0a4e1",
+   "background": "vn20_p4_t145.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 50,
+     "class_name": "yody",
+     "crop": "c18_yody__vn20_p11_t1922__b0.png",
+     "crop_source_image": "vn20_p11_t1922",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t146_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t146_1.txt",
+   "image_sha256": "80ab303b4ff62ac21174d7e573090c1ec01bb93b4200384ad97284531c851fed",
+   "label_sha256": "711391754d51e2f5aa478d1d5696982c546671a8e5a53702ca1cda994cff2f93",
+   "background": "vn20_p4_t146.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t148_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t148_1.txt",
+   "image_sha256": "047ddff6eaec0b7790c99653b03050b158a500b82c7502d8677a73bd09627e06",
+   "label_sha256": "6b01f2d909733e1dbfef8f21a04632939a4956cbd033b75ca9df142a15db9882",
+   "background": "vn20_p4_t148.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t153_1.png",
+   "label": "labels/cp_nhat_vn20_p4_t153_1.txt",
+   "image_sha256": "e00cd6955e66bd22f5d054bb5d848393445e9414c2bd60140f3a3e4ebccf99c2",
+   "label_sha256": "88a9cd44b456ba721663d97df814275414e14b0df6a4feee7c43564374f28cf0",
+   "background": "vn20_p4_t153.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2114__b0.png",
+     "crop_source_image": "vn20_p12_t2114",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2114__b0.png",
+     "crop_source_image": "vn20_p12_t2114",
+     "size_sqrt_area_at_1280": 19
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2114__b0.png",
+     "crop_source_image": "vn20_p12_t2114",
+     "size_sqrt_area_at_1280": 19
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t157_1.png",
+   "label": "labels/cp_nhat_vn20_p4_t157_1.txt",
+   "image_sha256": "f093ac671d742f1f8c29f86c021f923208d0f1ec4e27824c0cc1e8d32f7e023e",
+   "label_sha256": "b043212c6d4b9a4548f107ee99ca69d3aefc95aabf49e12021b9e225ee3e04be",
+   "background": "vn20_p4_t157.png",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 1,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t1599_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t1599_1.txt",
+   "image_sha256": "3cbccbf11860fdbc24cd3b0715fba19d58d541124a0859edb96594d5ada09ca0",
+   "label_sha256": "ac415bf3f0d92dbc333a89831a31f2b92e01b218824917a6b707e9c58b41ca41",
+   "background": "vn20_p4_t1599.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 6,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b1.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 15
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t1608_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t1608_1.txt",
+   "image_sha256": "b4e8ae7b86c1e879e3f5bc580b7fccd06ee984169be79d7616ab2a1bf4cededc",
+   "label_sha256": "c129d9c1a7e66ba451519344644b614e3fd809811a7c2016c01b9dabd19498af",
+   "background": "vn20_p4_t1608.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 8,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2392__b64.png",
+     "crop_source_image": "vn20_p13_t2392",
+     "size_sqrt_area_at_1280": 18
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2392__b64.png",
+     "crop_source_image": "vn20_p13_t2392",
+     "size_sqrt_area_at_1280": 18
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t1625_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t1625_1.txt",
+   "image_sha256": "dec71c692a58ea12de7da88d4934adb1aba18e04d9c6499a9ebbdc53b23e0c91",
+   "label_sha256": "59880ab44d7feb47d424b362d21124b7c9237786ff560d1a4b206e610650e326",
+   "background": "vn20_p4_t1625.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 4,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2447__b0.png",
+     "crop_source_image": "vn20_p13_t2447",
+     "size_sqrt_area_at_1280": 18
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t168_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t168_1.txt",
+   "image_sha256": "c8f605e67c3939340a072070d9b3f052e51e9ba54fe50742f931b1dedbf1f366",
+   "label_sha256": "509927f78b7ae81dbd724023cec7b68e94ab335bfd8773cc9ba25cb3e1590a51",
+   "background": "vn20_p4_t168.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t183_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t183_1.txt",
+   "image_sha256": "e8d859799129360180bee95982bd893844a9b227dfa8a0029d96a334db3cc088",
+   "label_sha256": "c5b0bd7ed8b31aeaec95a80e035e9812ec7c52c7009359ae4fede0a2be2275c5",
+   "background": "vn20_p4_t183.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 6,
+   "pasted": [
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b0.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 35,
+     "class_name": "mbbank",
+     "crop": "c03_mbbank__vn20_p12_t2057__b1.png",
+     "crop_source_image": "vn20_p12_t2057",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t215_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t215_1.txt",
+   "image_sha256": "3685e68eab14b9ff9910f24c14dd47b9c7ce3b7eff15fca105e7c9df5ac5227d",
+   "label_sha256": "6f8c02089fe2e1d4940c323ae70d18da5b0129e901c621003519afb1e90322d1",
+   "background": "vn20_p4_t215.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t23_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t23_1.txt",
+   "image_sha256": "ffac67ae1e5a1b44e5fbabf704858658b12bad536a47c03314b18b2352abae75",
+   "label_sha256": "67b2573f80086e33689de226291a5a6813803b6c929913a807ce7051bf6938d6",
+   "background": "vn20_p4_t23.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 10,
+   "pasted": [
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3705__b0.png",
+     "crop_source_image": "vn20_p18_t3705",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 36,
+     "class_name": "techcombank",
+     "crop": "c04_techcombank__vn20_p18_t3701__b1.png",
+     "crop_source_image": "vn20_p18_t3701",
+     "size_sqrt_area_at_1280": 18
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t49_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t49_1.txt",
+   "image_sha256": "3f68719c48a92878c20384a86f91cb1cabed5ec18b76cfbb30a1bd0e6534ebac",
+   "label_sha256": "6d636e5ca871d74d4bbdb1b24597a4655cd08e59d7f76d3c9e98bb8801e84903",
+   "background": "vn20_p4_t49.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 8,
+   "pasted": [
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2444__b0.png",
+     "crop_source_image": "vn20_p13_t2444",
+     "size_sqrt_area_at_1280": 20
+    },
+    {
+     "class_id": 47,
+     "class_name": "vinfast",
+     "crop": "c15_vinfast__vn20_p13_t2443__b1.png",
+     "crop_source_image": "vn20_p13_t2443",
+     "size_sqrt_area_at_1280": 20
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t68_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t68_1.txt",
+   "image_sha256": "65037a6e03e0d5fd465cd0f6b73c93b8657896342d5db34cb664c87af2a61e0d",
+   "label_sha256": "492c2c72a732d66343c78b553dc8eb6b4d45cbd260d39ecc756c9e110af2ff25",
+   "background": "vn20_p4_t68.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t73_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t73_1.txt",
+   "image_sha256": "d049749584e9c841e86c44ba4f7f6a3e3c2acb009f429c919b3ec4599f4fbdd2",
+   "label_sha256": "4ce6768e9cae6d77c560d08300e045ce30561acdf02483014f305aeb320f32ae",
+   "background": "vn20_p4_t73.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 2,
+   "pasted": [
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b0.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    },
+    {
+     "class_id": 39,
+     "class_name": "vpbank",
+     "crop": "c07_vpbank__vn20_p4_t1601__b1.png",
+     "crop_source_image": "vn20_p4_t1601",
+     "size_sqrt_area_at_1280": 16
+    }
+   ]
+  },
+  {
+   "image": "images/cp_nhat_vn20_p4_t79_1.jpg",
+   "label": "labels/cp_nhat_vn20_p4_t79_1.txt",
+   "image_sha256": "da395b12eb768c261697c058a9eefa5093ce878650b73280396167b0fba08113",
+   "label_sha256": "8566824ddeb11bb5b98820786c1b14c72ddbab492732360d0edaaa835a57c3a3",
+   "background": "vn20_p4_t79.jpg",
+   "creator": "nhat",
+   "review": "tự duyệt bởi người làm (không duyệt chéo bằng công cụ)",
+   "n_existing": 5,
+   "pasted": [
+    {
+     "class_id": 45,
+     "class_name": "canifa",
+     "crop": "c13_canifa__vn20_p17_t3397__b0.png",
+     "crop_source_image": "vn20_p17_t3397",
+     "size_sqrt_area_at_1280": 13
+    }
+   ]
+  }
+ ]
+}

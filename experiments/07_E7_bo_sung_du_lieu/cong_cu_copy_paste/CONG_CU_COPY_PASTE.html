@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogoSpot Copy-Paste</title>
+<style>
+:root{--bg:#f6f6f3;--panel:#fff;--ink:#1d1d1b;--muted:#6b6b66;--line:#dcdcd6;--accent:#2563c9;--ok:#1f8a4c;--bad:#c2372f;--warn:#b7791f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0 12px 0 0}
+button,select,input{font:inherit}
+button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+button.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+button:disabled{opacity:.45;cursor:not-allowed}
+input[type=text],select{border:1px solid var(--line);border-radius:6px;padding:5px 8px;background:#fff}
+.tabs{display:flex;gap:4px;padding:8px 16px 0}
+.tabs button{border-radius:6px 6px 0 0;border-bottom:none}
+.tabs button.on{background:var(--panel);font-weight:600}
+main{padding:0 16px 16px}
+.tab{display:none;background:var(--panel);border:1px solid var(--line);border-radius:0 6px 6px 6px;padding:12px}
+.tab.on{display:block}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.layout{display:grid;grid-template-columns:1fr 300px;gap:12px}
+.stage{position:relative;background:#222;border-radius:6px;overflow:hidden;min-height:300px;display:flex;align-items:center;justify-content:center}
+canvas{max-width:100%;display:block}
+.side{border:1px solid var(--line);border-radius:6px;padding:10px;max-height:78vh;overflow:auto}
+.palette{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.palette div{border:1px solid var(--line);border-radius:4px;padding:3px;text-align:center;font-size:11px;cursor:pointer;background:repeating-conic-gradient(#eee 0 25%,#fff 0 50%) 0 0/12px 12px}
+.palette div:hover{border-color:var(--accent)}
+.palette img{max-width:100%;max-height:56px;display:block;margin:0 auto}
+.muted{color:var(--muted)}
+.msg{padding:6px 10px;border-radius:6px;margin:6px 0;font-size:13px}
+.msg.ok{background:#e6f4ec;color:#145c33}.msg.bad{background:#fbeaea;color:#8a1f19}.msg.warn{background:#fdf3e1;color:#7a4f0e}
+.help{background:#f0f4fb;border:1px solid #d6e2f5;border-radius:6px;padding:10px 12px;margin:8px 0;font-size:13px}
+.help ol{margin:4px 0 0 18px;padding:0}
+.list{font-size:12px;max-height:200px;overflow:auto;border:1px solid var(--line);border-radius:4px}
+.list div{padding:3px 6px;border-bottom:1px solid #eee;cursor:pointer}.list div:hover{background:#f2f5fb}.list div.on{background:#dfe8f8}
+.zooms{display:flex;gap:6px;flex-wrap:wrap}.zooms canvas{border:1px solid var(--line);border-radius:4px;background:#fff}
+kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;font-size:12px;background:#fff}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>LogoSpot · Copy-paste thủ công</h1>
+  <label>Tên người làm <input id="who" type="text" placeholder="vd: tv01" size="8"></label>
+  <button id="btnData">1. Mở thư mục dữ liệu VN20</button>
+  <button id="btnOut">2. Mở thư mục kết quả</button>
+  <button id="btnExtra" title="Thư mục ảnh nền mới (không có nhãn), vd DATA_THU_THEM_E8\\da_loc">3. (Tùy chọn) Mở ảnh nền thêm</button>
+  <span id="status" class="muted">Chưa mở thư mục nào.</span>
+</header>
+<div class="tabs">
+  <button data-tab="tabCrop" class="on">Bước 1 · Cắt logo nguồn</button>
+  <button data-tab="tabPaste">Bước 2 · Dán logo</button>
+  <button data-tab="tabReview">Bước 3 · Duyệt chéo</button>
+  <button data-tab="tabStat">Thống kê</button>
+</div>
+<main>
+<!-- ============ BƯỚC 1 ============ -->
+<section id="tabCrop" class="tab on">
+  <div class="help">Chọn thương hiệu → duyệt ảnh <b>train</b> → <b>bấm vào một khung xanh</b> để lưu logo đó thành file nguồn. Chỉ khung có cạnh ngắn ≥ <span id="minSrc">40</span> px (rõ nét) mới bấm được. Nên chọn 5–10 logo khác nhau cho mỗi thương hiệu (góc chụp, màu nền, kiểu logo chữ / biểu tượng).
+  Muốn bỏ nền quanh logo: mở file trong <code>crops\</code> bằng Photopea / remove.bg, xóa nền, lưu đè <b>đúng tên cũ</b> dạng PNG.</div>
+  <div class="row">
+    <label>Thương hiệu <select id="cropCls"></select></label>
+    <button id="cropPrev">◀</button><span id="cropPos" class="muted"></span><button id="cropNext">▶</button>
+    <span id="cropMsg"></span>
+  </div>
+  <div class="layout">
+    <div class="stage"><canvas id="cropCv"></canvas></div>
+    <div class="side"><b>Logo nguồn đã lưu của lớp này</b><div id="cropSaved" class="palette" style="margin-top:6px"></div></div>
+  </div>
+</section>
+<!-- ============ BƯỚC 2 ============ -->
+<section id="tabPaste" class="tab">
+  <div class="help"><ol>
+    <li>Chọn ảnh nền (<b>Ảnh ngẫu nhiên</b> hoặc ◀ ▶). Khung đỏ = logo có sẵn, không được dán đè.</li>
+    <li><b>Cách nhanh:</b> bấm chọn một logo ở cột phải (viền xanh) → <b>bấm thẳng vào chỗ muốn đặt</b> trên ảnh, logo hiện đúng chỗ đó với cỡ đang chọn. Bấm chỗ khác để đặt thêm. Logo đang chọn được giữ cho các ảnh sau.</li>
+    <li>Muốn chỉnh: kéo logo để dời; phím <kbd>[</kbd> <kbd>]</kbd> thu nhỏ / phóng to logo đang chọn; <kbd>Enter</kbd> = lưu và sang ảnh ngẫu nhiên tiếp; <kbd>N</kbd> = bỏ qua ảnh này.</li>
+    <li>Chỉnh <b>cỡ</b> bằng thanh trượt: số px = √(rộng × cao) của logo khi ảnh được đưa về 1280 px lúc train. Dưới 32 là logo nhỏ; nên dùng 12–24. Logo chữ dài sẽ dài và dẹt hơn logo biểu tượng cùng cỡ.</li>
+    <li><b>Phóng to:</b> lăn chuột trên ảnh (hoặc nút + −); <b>kéo chỗ trống</b> để di chuyển ảnh; kéo logo để đặt logo.</li>
+    <li>Mỗi ảnh 1–3 logo. Phím <kbd>Delete</kbd> xóa logo đang chọn. Bấm <b>Lưu ảnh</b> khi thấy tự nhiên; chỗ nào gượng thì bỏ qua ảnh đó.</li>
+  </ol></div>
+  <div class="row">
+    <label>Ảnh nền có lớp <select id="bgCls"><option value="-1">Bất kỳ</option></select></label>
+    <label title="Ảnh nền đã từng được ghép (theo thư mục kết quả đang mở) sẽ không hiện khi bấm Ảnh ngẫu nhiên / ◀ ▶"><input id="skipUsed" type="checkbox" checked> Ẩn ảnh đã ghép</label>
+    <span id="usedCnt" class="muted"></span>
+    <button id="bgRand" class="primary">Ảnh ngẫu nhiên</button>
+    <button id="bgPrev">◀</button><span id="bgPos" class="muted"></span><button id="bgNext">▶</button>
+    <label>Cỡ logo đang chọn <input id="size" type="range" min="8" max="32" step="1" value="16"> <b id="sizeVal">16</b> px @1280 <span class="muted">(√rộng×cao)</span></label>
+    <label><input id="feather" type="checkbox" checked> Làm mềm mép 1 px</label>
+    <span>Phóng to <button id="zoomOut">−</button> <b id="zoomVal">100%</b> <button id="zoomIn">+</button> <button id="zoomReset">Vừa khung</button></span>
+    <button id="delLogo">Xóa logo đang chọn</button>
+    <label id="extraOkWrap" style="display:none;background:#fdf3e1;padding:3px 6px;border-radius:6px"><input id="extraOk" type="checkbox"> Ảnh nền này <b>không có logo nào</b> của 20 lớp VN</label>
+    <button id="saveCp" class="ok">Lưu ảnh</button>
+    <label><input id="autoNext" type="checkbox" checked> Lưu xong tự sang ảnh tiếp</label>
+    <span id="pasteMsg"></span>
+  </div>
+  <div class="layout">
+    <div class="stage"><canvas id="pasteCv"></canvas></div>
+    <div class="side">
+      <div class="row"><label>Lọc lớp <select id="palCls"></select></label><button id="palReload">Tải lại</button></div>
+      <div id="palette" class="palette"></div>
+      <p class="muted" style="font-size:12px">Logo nguồn lấy từ ảnh nền đang mở sẽ bị khóa (không dán logo vào chính ảnh nó được cắt ra).</p>
+    </div>
+  </div>
+</section>
+<!-- ============ BƯỚC 3 ============ -->
+<section id="tabReview" class="tab">
+  <div class="help">Người duyệt <b>phải khác</b> người làm ảnh. Kiểm tra: logo dán có tự nhiên không, có đè lên vật khác không, đúng thương hiệu không, cỡ có quá lạ không. <b>Giữ</b> = đưa vào train; <b>Bỏ</b> = loại (ghi lý do). Phím tắt: <kbd>G</kbd> giữ, <kbd>B</kbd> bỏ, <kbd>→</kbd> ảnh sau.</div>
+  <div class="row">
+    <label>Hiện <select id="revFilter"><option value="todo">Chưa duyệt</option><option value="all">Tất cả</option><option value="keep">Đã giữ</option><option value="drop">Đã bỏ</option></select></label>
+    <button id="revPrev">◀</button><span id="revPos" class="muted"></span><button id="revNext">▶</button>
+    <button id="revKeep" class="ok">Giữ (G)</button>
+    <select id="revReason"><option value="">— lý do bỏ —</option><option>Gượng, lộ mép / sai ánh sáng</option><option>Sai ngữ cảnh</option><option>Đè lên vật thể khác</option><option>Sai thương hiệu</option><option>Cỡ không hợp lý</option><option>Khác</option></select>
+    <button id="revDrop" class="bad">Bỏ (B)</button>
+    <span id="revMsg"></span>
+  </div>
+  <div class="layout">
+    <div class="stage"><canvas id="revCv"></canvas></div>
+    <div class="side"><b>Phóng to logo đã dán</b><div id="revZoom" class="zooms" style="margin-top:6px"></div><div id="revInfo" class="muted" style="font-size:12px;margin-top:8px"></div></div>
+  </div>
+</section>
+<!-- ============ THỐNG KÊ ============ -->
+<section id="tabStat" class="tab">
+  <button id="statRun" class="primary">Cập nhật thống kê</button>
+  <div id="statOut" style="margin-top:10px"></div>
+</section>
+</main>
+<script>
+'use strict';
+// ---------- tham số đã thống nhất ----------
+const TRAIN_SIZE = 1280;          // kích thước đầu vào lúc train (E6)
+const MIN_SRC_SHORT = 40;         // cạnh ngắn tối thiểu (px ảnh gốc) của logo nguồn
+const SIZE_MIN = 8, SIZE_MAX = 32;// cỡ dán: √(rộng×cao) ở thang 1280 (< 32 = logo nhỏ kiểu COCO)
+const MAX_LOGO_PER_IMG = 3;
+const GAP_PX = 2;                 // khoảng cách tối thiểu tới khung khác (px ảnh gốc)
+document.getElementById('minSrc').textContent = MIN_SRC_SHORT;
+
+const $ = id => document.getElementById(id);
+const S = { data: null, out: null, names: [], train: [], labels: new Map(), byCls: new Map(), crops: [], used: new Map() };
+const msg = (el, text, kind = 'ok') => { $(el).innerHTML = text ? `<span class="msg ${kind}">${text}</span>` : ''; };
+const who = () => $('who').value.trim().replace(/[^\w-]/g, '').toLowerCase();
+
+// ---------- tabs ----------
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.id === b.dataset.tab));
+  if (b.dataset.tab === 'tabPaste') loadPalette();
+  if (b.dataset.tab === 'tabReview') loadReview();
+});
+
+// ---------- file helpers ----------
+async function getDir(root, path, create = false) {
+  let d = root; for (const p of path.split('/').filter(Boolean)) d = await d.getDirectoryHandle(p, { create }); return d;
+}
+async function readText(dir, name) { try { return await (await (await dir.getFileHandle(name)).getFile()).text(); } catch { return null; } }
+async function writeFile(dir, name, data) { const h = await dir.getFileHandle(name, { create: true }); const w = await h.createWritable(); await w.write(data); await w.close(); }
+async function listFiles(dir, re) { const out = []; for await (const [n, h] of dir.entries()) if (h.kind === 'file' && re.test(n)) out.push([n, h]); return out.sort((a, b) => a[0].localeCompare(b[0])); }
+function loadImg(blobOrUrl) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = typeof blobOrUrl === 'string' ? blobOrUrl : URL.createObjectURL(blobOrUrl); }); }
+const stem = n => n.replace(/\.[^.]+$/, '');
+function parseLabels(txt) { return (txt || '').split(/\r?\n/).filter(l => l.trim()).map(l => { const [c, x, y, w, h] = l.trim().split(/\s+/).map(Number); return { c, x, y, w, h }; }); }
+function toPx(b, W, H) { return { c: b.c, x1: (b.x - b.w / 2) * W, y1: (b.y - b.h / 2) * H, x2: (b.x + b.w / 2) * W, y2: (b.y + b.h / 2) * H }; }
+
+// ---------- mở thư mục ----------
+$('btnData').onclick = async () => {
+  if (!window.showDirectoryPicker) { alert('Trình duyệt không hỗ trợ. Hãy mở file này bằng Google Chrome hoặc Microsoft Edge trên máy tính.'); return; }
+  try {
+    const d = await showDirectoryPicker({ id: 'lsdata', mode: 'read' });
+    const cls = await readText(d, 'classes.txt');
+    if (!cls) throw new Error('Không thấy classes.txt — hãy chọn thư mục VN20_v6_split_70_15_15');
+    const imgDir = await getDir(d, 'images/train'), labDir = await getDir(d, 'labels/train');
+    S.names = cls.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+    S.data = d; S.imgDir = imgDir; S.labDir = labDir;
+    S.train = (await listFiles(imgDir, /\.(jpe?g|png|webp|bmp)$/i)).map(([n, h]) => ({ name: n, h }));
+    S.labels.clear(); S.byCls.clear();
+    for (const [n, h] of await listFiles(labDir, /\.txt$/)) S.labels.set(stem(n), parseLabels(await (await h.getFile()).text()));
+    for (const t of S.train) for (const b of S.labels.get(stem(t.name)) || []) { if (!S.byCls.has(b.c)) S.byCls.set(b.c, new Set()); S.byCls.get(b.c).add(t); }
+    $('cropCls').innerHTML = S.names.map((n, i) => `<option value="${i}">${i} · ${n} (${S.byCls.get(i)?.size || 0} ảnh)</option>`).join('');
+    $('palCls').innerHTML = '<option value="-1">Tất cả</option>' + S.names.map((n, i) => `<option value="${i}">${n}</option>`).join('');
+    fillBgCls();
+    status(); cropIdx = 0; showCrop();
+  } catch (e) { if (e.name !== 'AbortError') alert(e.message); }
+};
+function fillBgCls() {
+  $('bgCls').innerHTML = '<option value="-1">Bất kỳ (ảnh train VN20)</option>' + (S.extra?.length ? `<option value="-2">Ảnh nền thêm (${S.extra.length})</option>` : '') +
+    S.names.map((n, i) => `<option value="${i}">${n} (${S.byCls.get(i)?.size || 0})</option>`).join('');
+}
+$('btnExtra').onclick = async () => {
+  try {
+    const d = await showDirectoryPicker({ id: 'lsextra', mode: 'read' });
+    S.extra = (await listFiles(d, /\.(jpe?g|png|webp|bmp)$/i)).map(([n, h]) => ({ name: n, h, external: true, dir: d.name }));
+    if (!S.extra.length) { alert('Thư mục không có ảnh.'); return; }
+    fillBgCls(); $('bgCls').value = '-2'; status(); msg('pasteMsg', `Đã nạp ${S.extra.length} ảnh nền thêm. Chọn "Ảnh nền thêm" ở ô Ảnh nền có lớp.`);
+  } catch (e) { if (e.name !== 'AbortError') alert(e.message); }
+};
+$('btnOut').onclick = async () => {
+  try {
+    const d = await showDirectoryPicker({ id: 'lsout', mode: 'readwrite' });
+    for (const p of ['crops', 'images', 'labels', 'log', 'review']) await getDir(d, p, true);
+    S.out = d; status(); refreshCropSaved(); loadPalette(); await loadUsed();
+  } catch (e) { if (e.name !== 'AbortError') alert(e.message); }
+};
+function status() {
+  $('status').innerHTML = `${S.data ? `Dữ liệu: <b>${S.data.name}</b> (${S.train.length} ảnh train, ${S.names.length} lớp)` : 'Chưa mở dữ liệu'} · ${S.out ? `Kết quả: <b>${S.out.name}</b>` : 'Chưa mở thư mục kết quả'}` + (S.extra?.length ? ` · Ảnh nền thêm: <b>${S.extra.length}</b>` : '');
+}
+function need(out = true) {
+  if (!S.data) { alert('Bấm "1. Mở thư mục dữ liệu VN20" trước.'); return false; }
+  if (out && !S.out) { alert('Bấm "2. Mở thư mục kết quả" trước (thư mục chung của nhóm).'); return false; }
+  if (out && !who()) { alert('Điền "Tên người làm" (vd: tv01) trước.'); return false; }
+  return true;
+}
+
+// ---------- vẽ chung ----------
+function fit(cv, W, H) {
+  const stage = cv.parentElement, maxW = stage.clientWidth || 900, maxH = window.innerHeight * 0.72;
+  const k = Math.min(maxW / W, maxH / H, 1); cv.width = Math.round(W * k); cv.height = Math.round(H * k); return k;
+}
+function strokeBox(ctx, b, k, color, lw = 2, label) {
+  ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.strokeRect(b.x1 * k, b.y1 * k, (b.x2 - b.x1) * k, (b.y2 - b.y1) * k);
+  if (label) { ctx.font = '12px system-ui'; const w = ctx.measureText(label).width + 6; ctx.fillStyle = color; ctx.fillRect(b.x1 * k, b.y1 * k - 16, w, 16); ctx.fillStyle = '#fff'; ctx.fillText(label, b.x1 * k + 3, b.y1 * k - 4); }
+}
+
+// ============ BƯỚC 1: CẮT LOGO ============
+let cropIdx = 0, cropView = null;
+function cropList() { const c = +$('cropCls').value; return [...(S.byCls.get(c) || [])].sort((a, b) => a.name.localeCompare(b.name)); }
+$('cropCls').onchange = () => { cropIdx = 0; showCrop(); refreshCropSaved(); };
+$('cropPrev').onclick = () => { cropIdx = Math.max(0, cropIdx - 1); showCrop(); };
+$('cropNext').onclick = () => { cropIdx = Math.min(cropList().length - 1, cropIdx + 1); showCrop(); };
+async function showCrop() {
+  if (!S.data) return;
+  const L = cropList(); if (!L.length) { cropView = null; $('cropPos').textContent = 'không có ảnh'; const cv = $('cropCv'); cv.getContext('2d').clearRect(0, 0, cv.width, cv.height); return; }
+  const t = L[cropIdx], im = await loadImg(await t.h.getFile()), W = im.naturalWidth, H = im.naturalHeight;
+  const cv = $('cropCv'), k = fit(cv, W, H), ctx = cv.getContext('2d'); ctx.drawImage(im, 0, 0, cv.width, cv.height);
+  const c = +$('cropCls').value;
+  const boxes = (S.labels.get(stem(t.name)) || []).map((b, i) => ({ ...toPx(b, W, H), i }));
+  for (const b of boxes) {
+    const short = Math.min(b.x2 - b.x1, b.y2 - b.y1), okb = b.c === c && short >= MIN_SRC_SHORT;
+    strokeBox(ctx, b, k, okb ? '#22c55e' : (b.c === c ? '#f59e0b' : '#9ca3af'), okb ? 3 : 1.5, b.c === c ? `${Math.round(short)}px` : null);
+  }
+  cropView = { t, im, W, H, k, boxes, c };
+  $('cropPos').textContent = `${cropIdx + 1}/${L.length} · ${t.name}`;
+}
+$('cropCv').onclick = async ev => {
+  if (!cropView || !need()) return;
+  const r = ev.target.getBoundingClientRect(), x = (ev.clientX - r.left) / cropView.k, y = (ev.clientY - r.top) / cropView.k;
+  const hit = cropView.boxes.filter(b => b.c === cropView.c && x >= b.x1 && x <= b.x2 && y >= b.y1 && y <= b.y2)
+    .sort((a, b) => (a.x2 - a.x1) * (a.y2 - a.y1) - (b.x2 - b.x1) * (b.y2 - b.y1))[0];
+  if (!hit) return;
+  const short = Math.min(hit.x2 - hit.x1, hit.y2 - hit.y1);
+  if (short < MIN_SRC_SHORT) { msg('cropMsg', `Logo này chỉ ${Math.round(short)} px — quá nhỏ để làm nguồn.`, 'warn'); return; }
+  const x1 = Math.max(0, Math.round(hit.x1)), y1 = Math.max(0, Math.round(hit.y1)), x2 = Math.min(cropView.W, Math.round(hit.x2)), y2 = Math.min(cropView.H, Math.round(hit.y2));
+  const cv = document.createElement('canvas'); cv.width = x2 - x1; cv.height = y2 - y1;
+  cv.getContext('2d').drawImage(cropView.im, x1, y1, cv.width, cv.height, 0, 0, cv.width, cv.height);
+  const name = `c${String(hit.c).padStart(2, '0')}_${S.names[hit.c]}__${stem(cropView.t.name)}__b${hit.i}.png`;
+  const dir = await getDir(S.out, 'crops');
+  if (await readText(dir, name) !== null) { msg('cropMsg', 'Logo này đã được lưu trước đó.', 'warn'); return; }
+  await writeFile(dir, name, await new Promise(res => cv.toBlob(res, 'image/png')));
+  msg('cropMsg', `Đã lưu ${name}`); refreshCropSaved();
+};
+async function refreshCropSaved() {
+  if (!S.out) return; const c = +$('cropCls').value, pre = `c${String(c).padStart(2, '0')}_`;
+  const files = await listFiles(await getDir(S.out, 'crops'), /\.png$/i);
+  $('cropSaved').innerHTML = ''; for (const [n, h] of files.filter(([n]) => n.startsWith(pre))) {
+    const d = document.createElement('div'); d.title = n; d.innerHTML = `<img src="${URL.createObjectURL(await h.getFile())}"><span>${n.split('__')[1].slice(-10)}</span>`; $('cropSaved').append(d);
+  }
+}
+
+// ============ BƯỚC 2: DÁN LOGO ============
+let pv = null, sel = -1, drag = null, bgIdx = -1;
+async function loadPalette() {
+  if (!S.out || !S.data) return;
+  S.crops = [];
+  for (const [n, h] of await listFiles(await getDir(S.out, 'crops'), /^c\d\d_.*__.*__b\d+\.png$/i)) {
+    const im = await loadImg(await h.getFile()), c = +n.slice(1, 3), src = n.split('__')[1];
+    S.crops.push({ name: n, im, c, src, ab: alphaBox(im) });
+  }
+  drawPalette();
+}
+function alphaBox(im) { // khung bao phần không trong suốt (logo đã xóa nền)
+  const cv = document.createElement('canvas'); cv.width = im.naturalWidth; cv.height = im.naturalHeight;
+  const ctx = cv.getContext('2d'); ctx.drawImage(im, 0, 0); const d = ctx.getImageData(0, 0, cv.width, cv.height).data;
+  let x1 = cv.width, y1 = cv.height, x2 = -1, y2 = -1, transparent = false;
+  for (let y = 0; y < cv.height; y++) for (let x = 0; x < cv.width; x++) { const a = d[(y * cv.width + x) * 4 + 3]; if (a < 250) transparent = true; if (a > 20) { if (x < x1) x1 = x; if (y < y1) y1 = y; if (x > x2) x2 = x; if (y > y2) y2 = y; } }
+  if (x2 < 0) return { x: 0, y: 0, w: cv.width, h: cv.height, transparent };
+  return { x: x1, y: y1, w: x2 - x1 + 1, h: y2 - y1 + 1, transparent };
+}
+$('palCls').onchange = drawPalette; $('palReload').onclick = loadPalette;
+function drawPalette() {
+  const f = +$('palCls').value, src = pv ? stem(pv.t.name) : null;
+  $('palette').innerHTML = '';
+  for (const cr of S.crops.filter(c => f < 0 || c.c === f)) {
+    const d = document.createElement('div'); const locked = cr.src === src;
+    d.title = cr.name + (locked ? ' (cắt từ chính ảnh này — khóa)' : ''); d.style.opacity = locked ? .35 : 1;
+    d.innerHTML = `<img src="${cr.im.src}"><span>${S.names[cr.c]}</span>`;
+    if (activeCrop && activeCrop.name === cr.name) d.style.outline = '3px solid #2563c9';
+    d.onclick = () => { if (locked) return; activeCrop = cr; drawPalette(); msg('pasteMsg', `Đã chọn ${S.names[cr.c]} — bấm vào ảnh để đặt.`); }; $('palette').append(d);
+  }
+  if (!S.crops.length) $('palette').innerHTML = '<p class="muted">Chưa có logo nguồn. Làm Bước 1 trước.</p>';
+}
+async function loadUsed() { // ảnh nền đã ghép = trường background trong các file log của thư mục kết quả
+  S.used = new Map(); if (!S.out) return;
+  for (const [n, h] of await listFiles(await getDir(S.out, 'log'), /\.json$/)) {
+    try { const L = JSON.parse(await (await h.getFile()).text()); S.used.set(L.background, (S.used.get(L.background) || 0) + 1); } catch { }
+  }
+  showUsed();
+}
+function showUsed() { if (S.data) $('usedCnt').textContent = `Đã ghép: ${S.used.size}/${S.train.length} ảnh nền`; }
+$('skipUsed').onchange = () => { bgIdx = 0; if (pv) showBg(); };
+function bgList() {
+  const c = +$('bgCls').value; let L = c === -2 ? (S.extra || []) : c < 0 ? S.train : [...(S.byCls.get(c) || [])].sort((a, b) => a.name.localeCompare(b.name));
+  if ($('skipUsed').checked) L = L.filter(t => !S.used.has(t.name)); return L;
+}
+$('bgCls').onchange = () => { bgIdx = -1; if (bgList().length) $('bgRand').onclick(); };
+$('bgRand').onclick = async () => { if (need(false) && bgList().length) { bgIdx = Math.floor(Math.random() * bgList().length); await showBg(); } };
+$('bgPrev').onclick = () => { if (need(false)) { bgIdx = Math.max(0, bgIdx - 1); showBg(); } };
+$('bgNext').onclick = () => { if (need(false)) { bgIdx = Math.min(bgList().length - 1, bgIdx + 1); showBg(); } };
+async function showBg() {
+  const BL = bgList(); if (!BL.length) return; bgIdx = Math.max(0, Math.min(bgIdx, BL.length - 1));
+  const t = BL[bgIdx], im = await loadImg(await t.h.getFile()), W = im.naturalWidth, H = im.naturalHeight;
+  pv = { t, im, W, H, k: 1, scale: TRAIN_SIZE / Math.max(W, H), exist: t.external ? [] : (S.labels.get(stem(t.name)) || []).map(b => toPx(b, W, H)), logos: [], z: 1, vx: 0, vy: 0 };
+  $('extraOkWrap').style.display = t.external ? '' : 'none'; $('extraOk').checked = false;
+  sel = -1; const u = S.used.get(t.name) || 0;
+  $('bgPos').innerHTML = `${bgIdx + 1}/${BL.length} · ${t.name}` + (u ? ` <b style="color:#b7791f">· ĐÃ GHÉP ${u} lần</b>` : ' <span style="color:#1f8a4c">· chưa ghép</span>');
+  msg('pasteMsg', u ? `Ảnh nền này đã được ghép ${u} lần trước đó — nên chọn ảnh khác.` : '', 'warn'); drawPalette(); drawPaste();
+}
+function logoRect(L) { // khung logo trên ảnh gốc
+  const ab = L.cr.ab, sideOrig = L.size / pv.scale, s = sideOrig / Math.sqrt(ab.w * ab.h);
+  const w = ab.w * s, h = ab.h * s; return { x1: L.cx - w / 2, y1: L.cy - h / 2, x2: L.cx + w / 2, y2: L.cy + h / 2, s };
+}
+let activeCrop = null;
+function addLogo(cr, at) {
+  if (!pv) { alert('Chọn ảnh nền trước (Ảnh ngẫu nhiên).'); return; }
+  if (pv.logos.length >= MAX_LOGO_PER_IMG) { msg('pasteMsg', `Tối đa ${MAX_LOGO_PER_IMG} logo mỗi ảnh.`, 'warn'); return; }
+  const cv = $('pasteCv'), K = pv.k * pv.z; // đặt logo vào giữa phần ảnh đang nhìn thấy
+  pv.logos.push({ cr, cx: at ? at.x : pv.vx + cv.width / K / 2, cy: at ? at.y : pv.vy + cv.height / K / 2, size: +$('size').value }); sel = pv.logos.length - 1; drawPaste();
+}
+function conflicts() {
+  const bad = new Set(), R = pv.logos.map(logoRect), sep = (a, b) => a.x2 + GAP_PX <= b.x1 || b.x2 + GAP_PX <= a.x1 || a.y2 + GAP_PX <= b.y1 || b.y2 + GAP_PX <= a.y1;
+  R.forEach((r, i) => {
+    if (r.x1 < 0 || r.y1 < 0 || r.x2 > pv.W || r.y2 > pv.H) bad.add(i);
+    for (const e of pv.exist) if (!sep(r, e)) bad.add(i);
+    R.forEach((q, j) => { if (j !== i && !sep(r, q)) bad.add(i); });
+  });
+  return bad;
+}
+function renderLogo(ctx, L, r, k, feather) {
+  const ab = L.cr.ab, w = (r.x2 - r.x1) * k, h = (r.y2 - r.y1) * k;
+  const tmp = document.createElement('canvas'); tmp.width = Math.max(1, Math.round(w)); tmp.height = Math.max(1, Math.round(h));
+  const t = tmp.getContext('2d'); t.imageSmoothingEnabled = true; t.imageSmoothingQuality = 'high';
+  t.drawImage(L.cr.im, ab.x, ab.y, ab.w, ab.h, 0, 0, tmp.width, tmp.height);
+  if (feather && !ab.transparent && tmp.width > 4 && tmp.height > 4) { // làm mềm mép 1 px cho logo chữ nhật
+    const m = document.createElement('canvas'); m.width = tmp.width; m.height = tmp.height; const mc = m.getContext('2d');
+    mc.filter = 'blur(0.7px)'; mc.fillStyle = '#000'; mc.fillRect(1, 1, m.width - 2, m.height - 2);
+    t.globalCompositeOperation = 'destination-in'; t.drawImage(m, 0, 0);
+  }
+  ctx.drawImage(tmp, Math.round(r.x1 * k), Math.round(r.y1 * k));
+}
+function clampView() {
+  const cv = $('pasteCv'), K = pv.k * pv.z;
+  pv.vx = Math.max(0, Math.min(pv.vx, pv.W - cv.width / K)); pv.vy = Math.max(0, Math.min(pv.vy, pv.H - cv.height / K));
+}
+function drawPaste() {
+  if (!pv) return; const cv = $('pasteCv'); pv.k = fit(cv, pv.W, pv.H); clampView();
+  const K = pv.k * pv.z, ctx = cv.getContext('2d'), sh = b => ({ ...b, x1: b.x1 - pv.vx, y1: b.y1 - pv.vy, x2: b.x2 - pv.vx, y2: b.y2 - pv.vy });
+  ctx.imageSmoothingEnabled = pv.z < 3;
+  ctx.drawImage(pv.im, pv.vx, pv.vy, cv.width / K, cv.height / K, 0, 0, cv.width, cv.height);
+  for (const e of pv.exist) strokeBox(ctx, sh(e), K, '#ef4444', 1.5);
+  const bad = conflicts();
+  pv.logos.forEach((L, i) => {
+    const r = logoRect(L); renderLogo(ctx, L, sh(r), K, $('feather').checked);
+    strokeBox(ctx, sh({ x1: r.x1 - 3 / K, y1: r.y1 - 3 / K, x2: r.x2 + 3 / K, y2: r.y2 + 3 / K }), K, bad.has(i) ? '#ef4444' : (i === sel ? '#22d3ee' : '#a3e635'), i === sel ? 2 : 1, `${S.names[L.cr.c]} ${L.size}px`);
+  });
+  $('zoomVal').textContent = `${Math.round(pv.z * 100)}%`;
+  $('saveCp').disabled = !pv.logos.length || bad.size > 0 || (pv.t.external && !$('extraOk').checked);
+  if (bad.size) msg('pasteMsg', 'Khung đỏ: logo đè lên logo khác hoặc ra ngoài ảnh — kéo ra chỗ trống.', 'bad');
+  else if (pv.logos.length) msg('pasteMsg', '');
+}
+const cvP = $('pasteCv');
+const toImg = ev => { const r = cvP.getBoundingClientRect(), K = pv.k * pv.z, sx = cvP.width / r.width; return { x: (ev.clientX - r.left) * sx / K + pv.vx, y: (ev.clientY - r.top) * sx / K + pv.vy, K }; };
+cvP.onmousedown = ev => {
+  if (!pv) return; const { x, y, K } = toImg(ev), pad = 6 / K;
+  sel = -1; for (let i = pv.logos.length - 1; i >= 0; i--) { const q = logoRect(pv.logos[i]); if (x >= q.x1 - pad && x <= q.x2 + pad && y >= q.y1 - pad && y <= q.y2 + pad) { sel = i; break; } }
+  if (sel >= 0) { drag = { dx: x - pv.logos[sel].cx, dy: y - pv.logos[sel].cy }; $('size').value = pv.logos[sel].size; $('sizeVal').textContent = pv.logos[sel].size; }
+  else drag = { pan: true, moved: false, sx: ev.clientX, sy: ev.clientY, vx: pv.vx, vy: pv.vy, at: { x, y } }; // kéo chỗ trống = di chuyển ảnh; bấm = đặt logo
+  drawPaste();
+};
+window.addEventListener('mousemove', ev => {
+  if (!drag || !pv) return;
+  if (drag.pan) { if (Math.hypot(ev.clientX - drag.sx, ev.clientY - drag.sy) < 4 && !drag.moved) return; drag.moved = true; const r = cvP.getBoundingClientRect(), K = pv.k * pv.z * r.width / cvP.width; pv.vx = drag.vx - (ev.clientX - drag.sx) / K; pv.vy = drag.vy - (ev.clientY - drag.sy) / K; drawPaste(); return; }
+  if (sel < 0) return; const { x, y } = toImg(ev);
+  pv.logos[sel].cx = x - drag.dx; pv.logos[sel].cy = y - drag.dy; drawPaste();
+});
+function zoomAt(f, ev) {
+  if (!pv) return; const r = cvP.getBoundingClientRect(), sx = cvP.width / r.width;
+  const mx = ev ? (ev.clientX - r.left) * sx : cvP.width / 2, my = ev ? (ev.clientY - r.top) * sx : cvP.height / 2;
+  const K0 = pv.k * pv.z, ix = mx / K0 + pv.vx, iy = my / K0 + pv.vy;
+  pv.z = Math.max(1, Math.min(8, pv.z * f)); const K1 = pv.k * pv.z; pv.vx = ix - mx / K1; pv.vy = iy - my / K1; drawPaste();
+}
+cvP.addEventListener('wheel', ev => { if (!pv) return; ev.preventDefault(); zoomAt(ev.deltaY < 0 ? 1.25 : 0.8, ev); }, { passive: false });
+$('zoomIn').onclick = () => zoomAt(1.5); $('zoomOut').onclick = () => zoomAt(1 / 1.5);
+$('zoomReset').onclick = () => { if (pv) { pv.z = 1; pv.vx = pv.vy = 0; drawPaste(); } };
+window.addEventListener('mouseup', () => {
+  if (drag && drag.pan && !drag.moved && pv) {
+    if (!activeCrop) msg('pasteMsg', 'Chọn một logo ở cột phải trước, rồi bấm vào ảnh để đặt.', 'warn');
+    else if (activeCrop.src === stem(pv.t.name)) msg('pasteMsg', 'Logo này cắt từ chính ảnh nền — chọn logo khác.', 'warn');
+    else addLogo(activeCrop, drag.at);
+  }
+  drag = null;
+});
+$('size').oninput = () => { $('sizeVal').textContent = $('size').value; if (pv && sel >= 0) { pv.logos[sel].size = +$('size').value; drawPaste(); } };
+$('feather').onchange = drawPaste; $('extraOk').onchange = drawPaste;
+$('delLogo').onclick = () => { if (pv && sel >= 0) { pv.logos.splice(sel, 1); sel = -1; drawPaste(); } };
+window.addEventListener('keydown', ev => {
+  if (ev.target.tagName === 'INPUT' || ev.target.tagName === 'SELECT') return;
+  if ($('tabPaste').classList.contains('on')) {
+    if (ev.key === 'Delete' || ev.key === 'Backspace') $('delLogo').onclick();
+    if ((ev.key === '[' || ev.key === ']') && pv && sel >= 0) { const L = pv.logos[sel]; L.size = Math.max(SIZE_MIN, Math.min(SIZE_MAX, L.size + (ev.key === ']' ? 1 : -1))); $('size').value = L.size; $('sizeVal').textContent = L.size; drawPaste(); }
+    if (ev.key === 'Enter' && !$('saveCp').disabled) { ev.preventDefault(); $('saveCp').onclick(); }
+    if (ev.key === 'n' || ev.key === 'N') $('bgRand').onclick();
+  }
+  if ($('tabReview').classList.contains('on')) { if (ev.key === 'g' || ev.key === 'G') $('revKeep').onclick(); if (ev.key === 'b' || ev.key === 'B') $('revDrop').onclick(); if (ev.key === 'ArrowRight') $('revNext').onclick(); if (ev.key === 'ArrowLeft') $('revPrev').onclick(); }
+});
+$('saveCp').onclick = async () => {
+  if (!pv || !need()) return; if (conflicts().size) return;
+  const cv = document.createElement('canvas'); cv.width = pv.W; cv.height = pv.H; const ctx = cv.getContext('2d');
+  ctx.drawImage(pv.im, 0, 0); const R = pv.logos.map(logoRect);
+  pv.logos.forEach((L, i) => renderLogo(ctx, L, R[i], 1, $('feather').checked));
+  if (pv.t.external && !$('extraOk').checked) { msg('pasteMsg', 'Ảnh nền thêm chưa có nhãn: chỉ dùng ảnh KHÔNG có logo nào của 20 lớp VN, rồi tick ô xác nhận.', 'warn'); return; }
+  const isPng = /\.png$/i.test(pv.t.name), ext = isPng ? 'png' : 'jpg';
+  const imgDir = await getDir(S.out, 'images'); let n = 1, base;
+  do { base = `cp_${who()}_${stem(pv.t.name)}_${n++}`; } while (await readText(imgDir, `${base}.${ext}`) !== null);
+  const blob = await new Promise(res => cv.toBlob(res, isPng ? 'image/png' : 'image/jpeg', 0.95));
+  const old = pv.t.external ? [] : (S.labels.get(stem(pv.t.name)) || []), f = v => v.toFixed(6);
+  const added = pv.logos.map((L, i) => { const r = R[i]; return { c: L.cr.c, x: (r.x1 + r.x2) / 2 / pv.W, y: (r.y1 + r.y2) / 2 / pv.H, w: (r.x2 - r.x1) / pv.W, h: (r.y2 - r.y1) / pv.H }; });
+  const lines = [...old, ...added].map(b => `${b.c} ${f(b.x)} ${f(b.y)} ${f(b.w)} ${f(b.h)}`).join('\n') + '\n';
+  const log = { image: `${base}.${ext}`, background: pv.t.name, background_external: !!pv.t.external, background_dir: pv.t.external ? pv.t.dir : (S.data && S.data.name), background_no_vn_logo_confirmed: pv.t.external ? $('extraOk').checked : null, creator: who(), created_at: new Date().toISOString(), width: pv.W, height: pv.H, train_size: TRAIN_SIZE,
+    feather: $('feather').checked, n_existing: old.length,
+    pasted: pv.logos.map((L, i) => ({ class_id: L.cr.c, class_name: S.names[L.cr.c], crop: L.cr.name, crop_source_image: L.cr.src, crop_transparent: L.cr.ab.transparent,
+      size_sqrt_area_at_train_px: L.size, short_side_at_train_px: +(Math.min(R[i].x2 - R[i].x1, R[i].y2 - R[i].y1) * pv.scale).toFixed(1), box_xyxy_px: [R[i].x1, R[i].y1, R[i].x2, R[i].y2].map(v => +v.toFixed(1)), yolo: [added[i].c, added[i].x, added[i].y, added[i].w, added[i].h] })) };
+  await writeFile(imgDir, `${base}.${ext}`, blob);
+  await writeFile(await getDir(S.out, 'labels'), `${base}.txt`, lines);
+  await writeFile(await getDir(S.out, 'log'), `${base}.json`, JSON.stringify(log, null, 1));
+  S.used.set(pv.t.name, (S.used.get(pv.t.name) || 0) + 1); showUsed();
+  msg('pasteMsg', `Đã lưu ${base}.${ext} (${pv.logos.length} logo). Chọn ảnh nền tiếp theo.`);
+  pv.logos = []; sel = -1; drawPaste();
+  if ($('autoNext').checked) { const keep = $('pasteMsg').innerHTML; await $('bgRand').onclick(); $('pasteMsg').innerHTML = keep; }
+};
+
+// ============ BƯỚC 3: DUYỆT ============
+let RV = [], rvIdx = 0, rvCur = null;
+async function loadReview() {
+  if (!S.out) return; const logDir = await getDir(S.out, 'log'), revDir = await getDir(S.out, 'review');
+  const all = []; for (const [n, h] of await listFiles(logDir, /\.json$/)) {
+    const L = JSON.parse(await (await h.getFile()).text()); const r = await readText(revDir, n); L.review = r ? JSON.parse(r) : null; all.push(L);
+  }
+  const f = $('revFilter').value;
+  RV = all.filter(L => f === 'all' || (f === 'todo' ? !L.review : L.review && L.review.decision === f));
+  rvIdx = Math.min(rvIdx, Math.max(0, RV.length - 1)); showReview();
+}
+$('revFilter').onchange = () => { rvIdx = 0; loadReview(); };
+$('revPrev').onclick = () => { rvIdx = Math.max(0, rvIdx - 1); showReview(); };
+$('revNext').onclick = () => { rvIdx = Math.min(RV.length - 1, rvIdx + 1); showReview(); };
+async function showReview() {
+  const cv = $('revCv'), ctx = cv.getContext('2d');
+  if (!RV.length) { $('revPos').textContent = 'không có ảnh'; ctx.clearRect(0, 0, cv.width, cv.height); $('revZoom').innerHTML = ''; $('revInfo').textContent = ''; return; }
+  const L = RV[rvIdx]; rvCur = L;
+  const im = await loadImg(await (await (await getDir(S.out, 'images')).getFileHandle(L.image)).getFile());
+  const k = fit(cv, im.naturalWidth, im.naturalHeight); ctx.drawImage(im, 0, 0, cv.width, cv.height);
+  $('revZoom').innerHTML = '';
+  for (const p of L.pasted) {
+    const [x1, y1, x2, y2] = p.box_xyxy_px; strokeBox(ctx, { x1: x1 - 4 / k, y1: y1 - 4 / k, x2: x2 + 4 / k, y2: y2 + 4 / k }, k, '#22d3ee', 1.5, p.class_name);
+    const pad = Math.max(x2 - x1, y2 - y1) * 1.5, zx = Math.max(0, x1 - pad), zy = Math.max(0, y1 - pad), zw = Math.min(im.naturalWidth, x2 + pad) - zx, zh = Math.min(im.naturalHeight, y2 + pad) - zy;
+    const z = document.createElement('canvas'), zk = 260 / Math.max(zw, zh); z.width = Math.round(zw * zk); z.height = Math.round(zh * zk);
+    const zc = z.getContext('2d'); zc.imageSmoothingEnabled = false; zc.drawImage(im, zx, zy, zw, zh, 0, 0, z.width, z.height); $('revZoom').append(z);
+  }
+  $('revPos').textContent = `${rvIdx + 1}/${RV.length} · ${L.image}`;
+  $('revInfo').innerHTML = `Người làm: <b>${L.creator}</b> · nền: ${L.background}<br>` + L.pasted.map(p => `${p.class_name}: ${p.size_sqrt_area_at_train_px ?? p.short_side_at_train_px} px @${L.train_size}, nguồn ${p.crop_source_image}`).join('<br>') +
+    (L.review ? `<br><b>Đã duyệt:</b> ${L.review.decision === 'keep' ? 'GIỮ' : 'BỎ'} bởi ${L.review.reviewer}${L.review.reason ? ' — ' + L.review.reason : ''}` : '');
+  msg('revMsg', '');
+}
+async function decide(decision) {
+  if (!rvCur || !need()) return;
+  if (who() === rvCur.creator) { msg('revMsg', 'Bạn là người làm ảnh này — người khác phải duyệt.', 'bad'); return; }
+  const reason = $('revReason').value; if (decision === 'drop' && !reason) { msg('revMsg', 'Chọn lý do bỏ.', 'warn'); return; }
+  const r = { image: rvCur.image, decision, reason: decision === 'drop' ? reason : '', reviewer: who(), reviewed_at: new Date().toISOString() };
+  await writeFile(await getDir(S.out, 'review'), rvCur.image.replace(/\.[^.]+$/, '.json'), JSON.stringify(r, null, 1));
+  $('revReason').value = ''; rvCur.review = r;
+  if ($('revFilter').value === 'todo') { RV.splice(rvIdx, 1); rvIdx = Math.min(rvIdx, Math.max(0, RV.length - 1)); } else rvIdx = Math.min(RV.length - 1, rvIdx + 1);
+  showReview(); msg('revMsg', decision === 'keep' ? 'Đã giữ.' : 'Đã bỏ.');
+}
+$('revKeep').onclick = () => decide('keep'); $('revDrop').onclick = () => decide('drop');
+
+// ============ THỐNG KÊ ============
+$('statRun').onclick = async () => {
+  if (!need(false) || !S.out) { alert('Mở cả hai thư mục trước.'); return; }
+  const logDir = await getDir(S.out, 'log'), revDir = await getDir(S.out, 'review');
+  const per = S.names.map(() => ({ crops: 0, pasted: 0, keep: 0, drop: 0, todo: 0 })), byWho = {};
+  for (const [n] of await listFiles(await getDir(S.out, 'crops'), /\.png$/i)) { const c = +n.slice(1, 3); if (per[c]) per[c].crops++; }
+  let nImg = 0, nKeep = 0, nDrop = 0;
+  for (const [n, h] of await listFiles(logDir, /\.json$/)) {
+    const L = JSON.parse(await (await h.getFile()).text()), r = await readText(revDir, n), d = r ? JSON.parse(r).decision : 'todo'; nImg++;
+    if (d === 'keep') nKeep++; if (d === 'drop') nDrop++; byWho[L.creator] = (byWho[L.creator] || 0) + 1;
+    for (const p of L.pasted) { per[p.class_id].pasted++; per[p.class_id][d]++; }
+  }
+  $('statOut').innerHTML = `<p>${nImg} ảnh đã làm · giữ ${nKeep} · bỏ ${nDrop} · chưa duyệt ${nImg - nKeep - nDrop}</p><p class="muted">Theo người làm: ${Object.entries(byWho).map(([k, v]) => `${k}: ${v}`).join(' · ') || '—'}</p>` +
+    `<table style="border-collapse:collapse;font-size:13px"><tr>${['Lớp', 'Logo nguồn', 'Logo đã dán', 'Giữ', 'Bỏ', 'Chưa duyệt'].map(h => `<th style="text-align:left;padding:3px 10px;border-bottom:1px solid #ccc">${h}</th>`).join('')}</tr>` +
+    per.map((p, i) => `<tr><td style="padding:2px 10px">${S.names[i]}</td>${[p.crops, p.pasted, p.keep, p.drop, p.todo].map(v => `<td style="padding:2px 10px;text-align:right">${v}</td>`).join('')}</tr>`).join('') + '</table>';
+};
+window.addEventListener('resize', () => { drawPaste(); });
+</script>
+</body>
+</html>

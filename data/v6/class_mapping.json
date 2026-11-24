@@ -1,0 +1,314 @@
+[
+  {
+    "id": 0,
+    "name": "adidas",
+    "source": "FlickrLogos47",
+    "coco_category_id": 1
+  },
+  {
+    "id": 1,
+    "name": "aldi",
+    "source": "FlickrLogos47",
+    "coco_category_id": 2
+  },
+  {
+    "id": 2,
+    "name": "apple",
+    "source": "FlickrLogos47",
+    "coco_category_id": 3
+  },
+  {
+    "id": 3,
+    "name": "becks",
+    "source": "FlickrLogos47",
+    "coco_category_id": 4
+  },
+  {
+    "id": 4,
+    "name": "bmw",
+    "source": "FlickrLogos47",
+    "coco_category_id": 5
+  },
+  {
+    "id": 5,
+    "name": "carlsberg",
+    "source": "FlickrLogos47",
+    "coco_category_id": 6
+  },
+  {
+    "id": 6,
+    "name": "chimay",
+    "source": "FlickrLogos47",
+    "coco_category_id": 7
+  },
+  {
+    "id": 7,
+    "name": "cocacola",
+    "source": "FlickrLogos47",
+    "coco_category_id": 8
+  },
+  {
+    "id": 8,
+    "name": "corona",
+    "source": "FlickrLogos47",
+    "coco_category_id": 9
+  },
+  {
+    "id": 9,
+    "name": "dhl",
+    "source": "FlickrLogos47",
+    "coco_category_id": 10
+  },
+  {
+    "id": 10,
+    "name": "erdinger",
+    "source": "FlickrLogos47",
+    "coco_category_id": 11
+  },
+  {
+    "id": 11,
+    "name": "esso",
+    "source": "FlickrLogos47",
+    "coco_category_id": 12
+  },
+  {
+    "id": 12,
+    "name": "fedex",
+    "source": "FlickrLogos47",
+    "coco_category_id": 13
+  },
+  {
+    "id": 13,
+    "name": "ferrari",
+    "source": "FlickrLogos47",
+    "coco_category_id": 14
+  },
+  {
+    "id": 14,
+    "name": "ford",
+    "source": "FlickrLogos47",
+    "coco_category_id": 15
+  },
+  {
+    "id": 15,
+    "name": "fosters",
+    "source": "FlickrLogos47",
+    "coco_category_id": 16
+  },
+  {
+    "id": 16,
+    "name": "google",
+    "source": "FlickrLogos47",
+    "coco_category_id": 17
+  },
+  {
+    "id": 17,
+    "name": "guinness",
+    "source": "FlickrLogos47",
+    "coco_category_id": 18
+  },
+  {
+    "id": 18,
+    "name": "heineken",
+    "source": "FlickrLogos47",
+    "coco_category_id": 19
+  },
+  {
+    "id": 19,
+    "name": "hp",
+    "source": "FlickrLogos47",
+    "coco_category_id": 20
+  },
+  {
+    "id": 20,
+    "name": "milka",
+    "source": "FlickrLogos47",
+    "coco_category_id": 21
+  },
+  {
+    "id": 21,
+    "name": "nvidia",
+    "source": "FlickrLogos47",
+    "coco_category_id": 22
+  },
+  {
+    "id": 22,
+    "name": "paulaner",
+    "source": "FlickrLogos47",
+    "coco_category_id": 23
+  },
+  {
+    "id": 23,
+    "name": "pepsi",
+    "source": "FlickrLogos47",
+    "coco_category_id": 24
+  },
+  {
+    "id": 24,
+    "name": "rittersport",
+    "source": "FlickrLogos47",
+    "coco_category_id": 25
+  },
+  {
+    "id": 25,
+    "name": "shell",
+    "source": "FlickrLogos47",
+    "coco_category_id": 26
+  },
+  {
+    "id": 26,
+    "name": "singha",
+    "source": "FlickrLogos47",
+    "coco_category_id": 27
+  },
+  {
+    "id": 27,
+    "name": "starbucks",
+    "source": "FlickrLogos47",
+    "coco_category_id": 28
+  },
+  {
+    "id": 28,
+    "name": "stellaartois",
+    "source": "FlickrLogos47",
+    "coco_category_id": 29
+  },
+  {
+    "id": 29,
+    "name": "texaco",
+    "source": "FlickrLogos47",
+    "coco_category_id": 30
+  },
+  {
+    "id": 30,
+    "name": "tsingtao",
+    "source": "FlickrLogos47",
+    "coco_category_id": 31
+  },
+  {
+    "id": 31,
+    "name": "ups",
+    "source": "FlickrLogos47",
+    "coco_category_id": 32
+  },
+  {
+    "id": 32,
+    "name": "acb",
+    "source": "VN20",
+    "coco_category_id": 33
+  },
+  {
+    "id": 33,
+    "name": "agribank",
+    "source": "VN20",
+    "coco_category_id": 34
+  },
+  {
+    "id": 34,
+    "name": "bidv",
+    "source": "VN20",
+    "coco_category_id": 35
+  },
+  {
+    "id": 35,
+    "name": "mbbank",
+    "source": "VN20",
+    "coco_category_id": 36
+  },
+  {
+    "id": 36,
+    "name": "techcombank",
+    "source": "VN20",
+    "coco_category_id": 37
+  },
+  {
+    "id": 37,
+    "name": "vietcombank",
+    "source": "VN20",
+    "coco_category_id": 38
+  },
+  {
+    "id": 38,
+    "name": "vietinbank",
+    "source": "VN20",
+    "coco_category_id": 39
+  },
+  {
+    "id": 39,
+    "name": "vpbank",
+    "source": "VN20",
+    "coco_category_id": 40
+  },
+  {
+    "id": 40,
+    "name": "fpt",
+    "source": "VN20",
+    "coco_category_id": 41
+  },
+  {
+    "id": 41,
+    "name": "mobifone",
+    "source": "VN20",
+    "coco_category_id": 42
+  },
+  {
+    "id": 42,
+    "name": "viettel",
+    "source": "VN20",
+    "coco_category_id": 43
+  },
+  {
+    "id": 43,
+    "name": "vnpt",
+    "source": "VN20",
+    "coco_category_id": 44
+  },
+  {
+    "id": 44,
+    "name": "bitis",
+    "source": "VN20",
+    "coco_category_id": 45
+  },
+  {
+    "id": 45,
+    "name": "canifa",
+    "source": "VN20",
+    "coco_category_id": 46
+  },
+  {
+    "id": 46,
+    "name": "sabeco",
+    "source": "VN20",
+    "coco_category_id": 47
+  },
+  {
+    "id": 47,
+    "name": "vinfast",
+    "source": "VN20",
+    "coco_category_id": 48
+  },
+  {
+    "id": 48,
+    "name": "vinamilk",
+    "source": "VN20",
+    "coco_category_id": 49
+  },
+  {
+    "id": 49,
+    "name": "thtruemilk",
+    "source": "VN20",
+    "coco_category_id": 50
+  },
+  {
+    "id": 50,
+    "name": "yody",
+    "source": "VN20",
+    "coco_category_id": 51
+  },
+  {
+    "id": 51,
+    "name": "owen",
+    "source": "VN20",
+    "coco_category_id": 52
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "version": "DATA_LOGOSPOT_52_20261102_v6_OFFLINE",
+  "base_version": "DATA_LOGOSPOT_52_20261030_v5_OFFLINE",
+  "seed": 42,
+  "classes": 52,
+  "images": 5121,
+  "boxes": 16052,
+  "original_images": 3871,
+  "offline_images": 1250,
+  "negative_images": 17,
+  "groups": 3361,
+  "splits": {
+    "train": {
+      "images": 3961,
+      "boxes": 12508,
+      "offline_images": 1250
+    },
+    "val": {
+      "images": 580,
+      "boxes": 1780,
+      "offline_images": 0
+    },
+    "test": {
+      "images": 580,
+      "boxes": 1764,
+      "offline_images": 0
+    }
+  },
+  "vn20_relabel": {
+    "package_images": 840,
+    "relabeled_images": 820,
+    "excluded": {
+      "PENDING_UNLABELED": 1,
+      "USER_DELETED_DUPLICATE": 19,
+      "PARENT_EXCLUDED": 1
+    },
+    "boxes_v5_on_relabeled": 2114,
+    "boxes_v6_on_relabeled": 3825,
+    "new_crops": {
+      "vn20_p18_t3715": [
+        0,
+        90,
+        994,
+        920
+      ],
+      "vn20_p18_t3856": [
+        0,
+        133,
+        1992,
+        1165
+      ],
+      "vn20_p13_t2342": [
+        0,
+        0,
+        633,
+        300
+      ]
+    },
+    "dropped_box_ids": {
+      "vn20_p13_t2380": [
+        "9vCovUzCpn"
+      ],
+      "vn20_p13_t2542": [
+        "rFLYQgoX0l",
+        "cCUaoZJo2N",
+        "G5Qx2HfjDf",
+        "TgcD4ywn9F",
+        "_KKxwHbqtb",
+        "nC_Ku-sg3W"
+      ],
+      "vn20_p17_t3361": [
+        "oMvVhZ78XW",
+        "lbw-gG-KbJ",
+        "miAmeIR6PP",
+        "J77Vi8d_78"
+      ]
+    }
+  },
+  "box_policy": "10 thương hiệu VN trong gói sửa (agribank, bidv, mbbank, sabeco, techcombank, vietcombank, vietinbank, vinfast, vnpt, vpbank): symbol và wordmark tách rời là hai box cùng class. VCBR tính vào vietcombank; Bia Sài Gòn tính vào sabeco. FlickrLogos giữ hộp thành phần như v5.",
+  "limitations": [
+    "10 thương hiệu VN còn lại (acb, fpt, mobifone, viettel, bitis, canifa, vinamilk, thtruemilk, yody, owen) chưa qua lượt tách symbol/text",
+    "Ảnh tăng cường không phải cảnh độc lập; kế hoạch cân bằng v5 không lập lại",
+    "Kiểm tra trực quan là lấy mẫu, không phải toàn bộ"
+  ]
+}

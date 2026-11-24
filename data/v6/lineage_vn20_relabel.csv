@@ -1,0 +1,1012 @@
+﻿key,split,annotator,task_id,boxes_v5,boxes_v6,dropped,crop
+vn20_p12_t2057,train,Người 03,82,1,2,0,NONE
+vn20_p12_t2058,train,Người 03,83,2,4,0,NONE
+vn20_p12_t2059,train,Người 03,84,2,4,0,NONE
+vn20_p12_t2060,train,Người 03,85,2,3,0,NONE
+vn20_p12_t2061,test,Người 03,86,1,2,0,V5_CROP_REAPPLIED
+vn20_p12_t2062,train,Người 03,87,4,7,0,NONE
+vn20_p12_t2063,train,Người 03,88,2,4,0,NONE
+vn20_p12_t2064,val,Người 03,89,3,5,0,NONE
+vn20_p12_t2065,train,Người 03,90,5,9,0,NONE
+vn20_p12_t2066,train,Người 03,91,2,4,0,NONE
+vn20_p12_t2067,train,Người 03,92,3,5,0,NONE
+vn20_p12_t2068,train,Người 03,93,2,4,0,NONE
+vn20_p12_t2069,train,Người 03,94,1,2,0,NONE
+vn20_p12_t2070,train,Người 03,95,3,5,0,V5_CROP_REAPPLIED
+vn20_p12_t2071,train,Người 03,96,3,5,0,NONE
+vn20_p12_t2072,train,Người 03,97,2,4,0,NONE
+vn20_p12_t2073,val,Người 03,98,2,3,0,NONE
+vn20_p12_t2074,train,Người 03,99,2,4,0,NONE
+vn20_p12_t2075,train,Người 03,100,1,2,0,NONE
+vn20_p12_t2076,val,Người 03,101,1,2,0,NONE
+vn20_p12_t2077,val,Người 03,102,1,2,0,NONE
+vn20_p12_t2078,train,Người 03,103,1,2,0,NONE
+vn20_p12_t2079,train,Người 03,104,2,4,0,NONE
+vn20_p12_t2080,train,Người 03,105,6,10,0,V5_CROP_REAPPLIED
+vn20_p12_t2081,test,Người 03,106,6,9,0,NONE
+vn20_p12_t2082,val,Người 03,107,4,8,0,NONE
+vn20_p12_t2083,train,Người 03,108,2,4,0,NONE
+vn20_p12_t2084,train,Người 03,109,1,2,0,NONE
+vn20_p12_t2085,train,Người 03,110,2,4,0,NONE
+vn20_p12_t2086,train,Người 03,111,1,2,0,V5_CROP_REAPPLIED
+vn20_p12_t2087,train,Người 03,112,3,6,0,NONE
+vn20_p12_t2088,train,Người 03,113,3,4,0,NONE
+vn20_p12_t2089,test,Người 03,114,3,5,0,NONE
+vn20_p12_t2090,train,Người 03,115,8,13,0,NONE
+vn20_p12_t2091,val,Người 03,116,3,5,0,NONE
+vn20_p12_t2092,train,Người 03,117,2,3,0,NONE
+vn20_p12_t2093,test,Người 03,118,3,6,0,NONE
+vn20_p12_t2094,train,Người 03,119,1,2,0,NONE
+vn20_p12_t2095,train,Người 03,120,1,2,0,NONE
+vn20_p12_t2096,train,Người 03,121,1,2,0,NONE
+vn20_p12_t2097,train,Người 03,122,12,20,0,NONE
+vn20_p12_t2098,val,Người 03,123,6,12,0,NONE
+vn20_p12_t2099,test,Người 03,124,6,10,0,NONE
+vn20_p12_t2100,train,Người 03,125,8,11,0,NONE
+vn20_p12_t2101,train,Người 03,126,3,6,0,NONE
+vn20_p12_t2102,train,Người 03,127,2,3,0,NONE
+vn20_p12_t2103,train,Người 03,128,1,2,0,NONE
+vn20_p12_t2104,test,Người 03,129,2,4,0,NONE
+vn20_p12_t2105,train,Người 03,130,6,10,0,NONE
+vn20_p12_t2106,train,Người 03,131,4,7,0,V5_CROP_REAPPLIED
+vn20_p12_t2107,train,Người 03,132,2,4,0,NONE
+vn20_p12_t2108,train,Người 03,133,1,2,0,NONE
+vn20_p12_t2109,train,Người 03,134,3,7,0,NONE
+vn20_p12_t2110,test,Người 03,135,4,8,0,NONE
+vn20_p12_t2111,train,Người 03,136,3,6,0,NONE
+vn20_p12_t2112,train,Người 03,137,5,9,0,V5_CROP_REAPPLIED
+vn20_p12_t2113,train,Người 03,138,1,2,0,NONE
+vn20_p12_t2114,train,Người 03,139,5,8,0,NONE
+vn20_p12_t2115,train,Người 03,140,9,18,0,NONE
+vn20_p12_t2116,val,Người 03,141,9,17,0,NONE
+vn20_p12_t2117,train,Người 03,142,7,13,0,NONE
+vn20_p12_t2118,train,Người 03,143,2,4,0,NONE
+vn20_p12_t2119,train,Người 03,144,1,2,0,NONE
+vn20_p12_t2120,train,Người 03,145,6,12,0,NONE
+vn20_p12_t2135,train,Người 03,146,3,4,0,NONE
+vn20_p12_t2142,train,Người 02,92,18,21,0,NONE
+vn20_p12_t2215,train,Người 02,93,4,5,0,NONE
+vn20_p12_t2220,train,Người 03,147,11,22,0,NONE
+vn20_p12_t2221,train,Người 03,148,1,2,0,NONE
+vn20_p12_t2222,train,Người 03,149,1,2,0,NONE
+vn20_p12_t2223,train,Người 03,150,3,4,0,NONE
+vn20_p12_t2224,train,Người 03,151,2,4,0,NONE
+vn20_p12_t2225,train,Người 03,152,2,4,0,NONE
+vn20_p12_t2226,train,Người 03,153,2,3,0,NONE
+vn20_p12_t2227,train,Người 03,154,2,3,0,NONE
+vn20_p12_t2228,train,Người 03,155,2,3,0,NONE
+vn20_p12_t2229,train,Người 03,156,10,18,0,NONE
+vn20_p12_t2230,train,Người 03,157,9,17,0,NONE
+vn20_p12_t2231,train,Người 03,158,1,2,0,NONE
+vn20_p12_t2232,train,Người 03,159,10,11,0,NONE
+vn20_p12_t2233,train,Người 03,160,1,2,0,NONE
+vn20_p12_t2240,test,Người 03,161,5,10,0,NONE
+vn20_p12_t2241,test,Người 03,162,5,10,0,NONE
+vn20_p12_t2242,test,Người 03,163,1,2,0,NONE
+vn20_p12_t2243,test,Người 03,164,1,2,0,NONE
+vn20_p12_t2244,test,Người 03,165,1,2,0,NONE
+vn20_p12_t2248,test,Người 03,166,2,4,0,NONE
+vn20_p12_t2249,test,Người 03,167,4,8,0,NONE
+vn20_p12_t2250,val,Người 03,168,8,13,0,NONE
+vn20_p12_t2251,val,Người 03,169,4,15,0,NONE
+vn20_p12_t2252,val,Người 03,170,3,5,0,NONE
+vn20_p12_t2253,val,Người 03,171,4,6,0,NONE
+vn20_p12_t2254,val,Người 03,172,1,2,0,NONE
+vn20_p13_t2309,val,Người 02,94,1,2,0,NONE
+vn20_p13_t2310,val,Người 02,95,1,2,0,NONE
+vn20_p13_t2311,val,Người 02,96,1,2,0,NONE
+vn20_p13_t2312,train,Người 02,97,2,3,0,NONE
+vn20_p13_t2313,train,Người 02,98,1,2,0,NONE
+vn20_p13_t2314,train,Người 02,99,2,4,0,NONE
+vn20_p13_t2315,train,Người 02,100,1,2,0,NONE
+vn20_p13_t2316,val,Người 02,101,1,2,0,NONE
+vn20_p13_t2317,val,Người 02,102,3,5,0,NONE
+vn20_p13_t2318,train,Người 02,103,2,4,0,NONE
+vn20_p13_t2319,train,Người 02,104,1,2,0,NONE
+vn20_p13_t2320,train,Người 02,105,1,2,0,NONE
+vn20_p13_t2321,train,Người 02,106,2,4,0,NONE
+vn20_p13_t2322,test,Người 02,107,2,4,0,NONE
+vn20_p13_t2323,train,Người 02,108,1,2,0,NONE
+vn20_p13_t2324,train,Người 02,109,1,2,0,NONE
+vn20_p13_t2325,test,Người 02,110,1,2,0,NONE
+vn20_p13_t2326,train,Người 02,111,5,7,0,V5_CROP_REAPPLIED
+vn20_p13_t2327,train,Người 02,112,1,2,0,V5_CROP_REAPPLIED
+vn20_p13_t2328,val,Người 02,113,2,5,0,NONE
+vn20_p13_t2329,test,Người 02,114,1,2,0,NONE
+vn20_p13_t2330,train,Người 02,115,1,2,0,NONE
+vn20_p13_t2331,train,Người 02,116,2,3,0,NONE
+vn20_p13_t2332,train,Người 02,117,1,2,0,V5_CROP_REAPPLIED
+vn20_p13_t2333,train,Người 02,118,3,6,0,NONE
+vn20_p13_t2334,train,Người 02,119,2,7,0,NONE
+vn20_p13_t2335,val,Người 02,120,1,1,0,NONE
+vn20_p13_t2336,train,Người 02,121,8,11,0,NONE
+vn20_p13_t2337,train,Người 02,122,5,6,0,NONE
+vn20_p13_t2338,train,Người 02,123,3,3,0,NONE
+vn20_p13_t2339,test,Người 02,124,4,6,0,NONE
+vn20_p13_t2340,test,Người 02,125,1,4,0,NONE
+vn20_p13_t2341,train,Người 02,126,4,6,0,NONE
+vn20_p13_t2342,train,Người 02,127,2,2,0,NEW
+vn20_p13_t2343,train,Người 02,128,1,2,0,NONE
+vn20_p13_t2344,train,Người 02,129,3,6,0,NONE
+vn20_p13_t2345,train,Người 02,130,1,2,0,NONE
+vn20_p13_t2346,train,Người 02,131,1,2,0,NONE
+vn20_p13_t2348,test,Người 02,133,2,4,0,NONE
+vn20_p13_t2349,train,Người 02,134,1,2,0,NONE
+vn20_p13_t2350,train,Người 02,135,1,4,0,NONE
+vn20_p13_t2351,train,Người 02,136,6,7,0,NONE
+vn20_p13_t2352,train,Người 01,2,1,2,0,NONE
+vn20_p13_t2353,train,Người 01,3,2,4,0,NONE
+vn20_p13_t2354,train,Người 01,4,2,4,0,NONE
+vn20_p13_t2355,train,Người 01,5,1,2,0,NONE
+vn20_p13_t2356,train,Người 01,6,1,2,0,NONE
+vn20_p13_t2357,train,Người 01,7,1,2,0,NONE
+vn20_p13_t2358,test,Người 01,8,1,2,0,NONE
+vn20_p13_t2359,train,Người 01,9,1,2,0,NONE
+vn20_p13_t2360,val,Người 01,10,1,4,0,NONE
+vn20_p13_t2361,train,Người 01,11,1,2,0,NONE
+vn20_p13_t2362,train,Người 01,12,2,4,0,NONE
+vn20_p13_t2363,train,Người 01,13,1,2,0,NONE
+vn20_p13_t2364,train,Người 01,14,1,14,0,NONE
+vn20_p13_t2365,train,Người 01,15,2,4,0,NONE
+vn20_p13_t2366,test,Người 01,16,1,2,0,NONE
+vn20_p13_t2367,train,Người 01,17,1,2,0,NONE
+vn20_p13_t2368,train,Người 01,18,1,2,0,NONE
+vn20_p13_t2369,train,Người 01,19,4,6,0,NONE
+vn20_p13_t2370,train,Người 01,20,2,4,0,NONE
+vn20_p13_t2372,train,Người 01,22,3,6,0,NONE
+vn20_p13_t2373,val,Người 01,23,3,5,0,NONE
+vn20_p13_t2374,train,Người 01,24,2,58,0,NONE
+vn20_p13_t2375,train,Người 01,25,3,5,0,NONE
+vn20_p13_t2376,train,Người 01,26,2,10,0,NONE
+vn20_p13_t2377,val,Người 01,27,1,2,0,NONE
+vn20_p13_t2378,train,Người 01,28,1,2,0,NONE
+vn20_p13_t2379,train,Người 01,29,2,4,0,NONE
+vn20_p13_t2380,train,Người 01,30,7,23,1,NONE
+vn20_p13_t2381,train,Người 01,31,2,10,0,NONE
+vn20_p13_t2382,train,Người 01,32,1,2,0,NONE
+vn20_p13_t2383,train,Người 01,33,1,2,0,NONE
+vn20_p13_t2384,train,Người 01,34,1,2,0,NONE
+vn20_p13_t2386,test,Người 01,36,2,3,0,NONE
+vn20_p13_t2387,train,Người 01,37,2,3,0,NONE
+vn20_p13_t2388,val,Người 01,38,3,6,0,NONE
+vn20_p13_t2389,test,Người 01,39,1,2,0,NONE
+vn20_p13_t2390,train,Người 01,40,2,3,0,NONE
+vn20_p13_t2391,test,Người 01,41,1,6,0,NONE
+vn20_p13_t2392,train,Người 03,173,64,65,0,NONE
+vn20_p13_t2393,train,Người 03,174,3,4,0,NONE
+vn20_p13_t2394,train,Người 03,175,3,5,0,NONE
+vn20_p13_t2395,test,Người 03,176,1,1,0,NONE
+vn20_p13_t2396,train,Người 03,177,3,3,0,NONE
+vn20_p13_t2397,train,Người 03,178,1,1,0,NONE
+vn20_p13_t2398,train,Người 03,179,1,1,0,NONE
+vn20_p13_t2399,train,Người 03,180,9,14,0,NONE
+vn20_p13_t2400,train,Người 03,181,2,2,0,NONE
+vn20_p13_t2401,test,Người 03,182,20,20,0,NONE
+vn20_p13_t2402,train,Người 03,183,1,1,0,NONE
+vn20_p13_t2404,train,Người 03,184,6,7,0,NONE
+vn20_p13_t2405,train,Người 03,185,2,2,0,NONE
+vn20_p13_t2406,test,Người 03,186,4,6,0,NONE
+vn20_p13_t2407,train,Người 03,187,3,5,0,NONE
+vn20_p13_t2408,train,Người 03,188,1,1,0,NONE
+vn20_p13_t2409,test,Người 03,189,1,1,0,NONE
+vn20_p13_t2410,train,Người 03,190,2,2,0,NONE
+vn20_p13_t2411,val,Người 03,191,2,2,0,NONE
+vn20_p13_t2412,train,Người 03,192,1,1,0,NONE
+vn20_p13_t2413,train,Người 03,193,1,1,0,NONE
+vn20_p13_t2414,val,Người 03,194,1,1,0,NONE
+vn20_p13_t2415,test,Người 03,195,1,1,0,NONE
+vn20_p13_t2416,train,Người 03,196,1,2,0,NONE
+vn20_p13_t2417,train,Người 03,197,7,13,0,NONE
+vn20_p13_t2418,train,Người 03,198,2,3,0,NONE
+vn20_p13_t2419,test,Người 03,199,10,11,0,NONE
+vn20_p13_t2420,train,Người 03,200,1,1,0,NONE
+vn20_p13_t2421,train,Người 03,201,1,1,0,NONE
+vn20_p13_t2422,test,Người 03,202,1,1,0,NONE
+vn20_p13_t2423,train,Người 03,203,1,1,0,NONE
+vn20_p13_t2424,train,Người 03,204,1,1,0,NONE
+vn20_p13_t2425,train,Người 03,205,1,1,0,NONE
+vn20_p13_t2426,val,Người 03,206,1,1,0,NONE
+vn20_p13_t2427,train,Người 03,207,4,4,0,NONE
+vn20_p13_t2428,train,Người 03,208,2,2,0,NONE
+vn20_p13_t2429,train,Người 03,209,2,3,0,NONE
+vn20_p13_t2430,train,Người 03,210,3,3,0,NONE
+vn20_p13_t2431,train,Người 03,211,2,2,0,NONE
+vn20_p13_t2432,test,Người 03,212,2,2,0,NONE
+vn20_p13_t2433,train,Người 03,213,2,2,0,NONE
+vn20_p13_t2434,train,Người 03,214,3,3,0,NONE
+vn20_p13_t2435,train,Người 03,215,11,13,0,NONE
+vn20_p13_t2436,train,Người 03,216,2,2,0,NONE
+vn20_p13_t2437,train,Người 03,217,6,6,0,NONE
+vn20_p13_t2438,train,Người 03,218,1,1,0,NONE
+vn20_p13_t2440,val,Người 03,219,3,4,0,NONE
+vn20_p13_t2441,train,Người 03,220,3,3,0,NONE
+vn20_p13_t2443,train,Người 03,221,3,3,0,NONE
+vn20_p13_t2444,train,Người 03,222,7,7,0,NONE
+vn20_p13_t2445,val,Người 03,223,3,4,0,NONE
+vn20_p13_t2446,val,Người 03,224,5,5,0,NONE
+vn20_p13_t2447,train,Người 03,225,6,7,0,NONE
+vn20_p13_t2448,train,Người 03,226,7,9,0,NONE
+vn20_p13_t2449,train,Người 03,227,17,20,0,NONE
+vn20_p13_t2450,train,Người 03,228,4,4,0,NONE
+vn20_p13_t2451,test,Người 03,229,3,4,0,NONE
+vn20_p13_t2452,train,Người 03,230,5,5,0,NONE
+vn20_p13_t2453,train,Người 03,231,2,2,0,NONE
+vn20_p13_t2454,train,Người 03,232,1,1,0,NONE
+vn20_p13_t2455,train,Người 03,233,3,5,0,NONE
+vn20_p13_t2456,train,Người 03,234,1,1,0,NONE
+vn20_p13_t2458,train,Người 03,236,2,2,0,NONE
+vn20_p13_t2459,train,Người 03,237,2,3,0,NONE
+vn20_p13_t2460,train,Người 03,238,7,9,0,NONE
+vn20_p13_t2461,train,Người 03,239,1,1,0,NONE
+vn20_p13_t2462,train,Người 03,240,1,1,0,NONE
+vn20_p13_t2463,train,Người 03,241,7,11,0,NONE
+vn20_p13_t2464,val,Người 03,242,9,9,0,NONE
+vn20_p13_t2465,train,Người 03,243,8,10,0,NONE
+vn20_p13_t2466,val,Người 03,244,6,8,0,NONE
+vn20_p13_t2467,test,Người 03,245,7,15,0,NONE
+vn20_p13_t2468,val,Người 03,246,4,4,0,V5_CROP_REAPPLIED
+vn20_p13_t2469,val,Người 03,247,6,6,0,NONE
+vn20_p13_t2470,val,Người 03,248,4,5,0,NONE
+vn20_p13_t2471,train,Người 03,249,3,3,0,NONE
+vn20_p13_t2472,train,Người 03,250,9,9,0,NONE
+vn20_p13_t2473,train,Người 03,251,2,2,0,NONE
+vn20_p13_t2474,test,Người 03,252,3,6,0,NONE
+vn20_p13_t2475,val,Người 03,253,11,12,0,NONE
+vn20_p13_t2476,train,Người 03,254,3,3,0,NONE
+vn20_p13_t2477,test,Người 03,255,2,3,0,NONE
+vn20_p13_t2478,train,Người 03,256,1,1,0,NONE
+vn20_p13_t2479,train,Người 01,42,1,6,0,NONE
+vn20_p13_t2480,train,Người 01,43,2,4,0,NONE
+vn20_p13_t2481,train,Người 02,137,15,29,0,NONE
+vn20_p13_t2482,train,Người 02,138,1,1,0,NONE
+vn20_p13_t2483,train,Người 02,139,1,2,0,NONE
+vn20_p13_t2484,train,Người 02,140,1,2,0,NONE
+vn20_p13_t2485,val,Người 02,141,1,2,0,NONE
+vn20_p13_t2486,val,Người 02,142,1,2,0,NONE
+vn20_p13_t2487,val,Người 02,143,5,9,0,NONE
+vn20_p13_t2488,val,Người 02,144,6,12,0,NONE
+vn20_p13_t2489,test,Người 02,145,2,3,0,NONE
+vn20_p13_t2490,test,Người 02,146,3,5,0,NONE
+vn20_p13_t2491,test,Người 02,147,1,2,0,NONE
+vn20_p13_t2492,test,Người 02,148,1,2,0,NONE
+vn20_p13_t2493,test,Người 02,149,1,2,0,NONE
+vn20_p13_t2494,train,Người 02,150,2,2,0,NONE
+vn20_p13_t2495,train,Người 02,151,2,2,0,NONE
+vn20_p13_t2496,train,Người 02,152,1,2,0,NONE
+vn20_p13_t2497,train,Người 02,153,1,2,0,NONE
+vn20_p13_t2498,test,Người 01,44,1,3,0,NONE
+vn20_p13_t2499,test,Người 01,45,3,6,0,NONE
+vn20_p13_t2500,train,Người 01,46,3,7,0,NONE
+vn20_p13_t2501,train,Người 01,47,1,3,0,NONE
+vn20_p13_t2502,train,Người 01,48,2,4,0,NONE
+vn20_p13_t2503,val,Người 01,49,2,4,0,NONE
+vn20_p13_t2504,test,Người 02,154,6,12,0,NONE
+vn20_p13_t2506,test,Người 01,50,0,3,0,NONE
+vn20_p13_t2507,train,Người 02,155,4,8,0,NONE
+vn20_p13_t2509,train,Người 02,156,1,2,0,NONE
+vn20_p13_t2510,train,Người 02,157,1,2,0,NONE
+vn20_p13_t2511,train,Người 02,158,1,2,0,NONE
+vn20_p13_t2512,train,Người 02,159,1,2,0,NONE
+vn20_p13_t2513,train,Người 02,160,1,2,0,NONE
+vn20_p13_t2514,train,Người 02,161,1,2,0,NONE
+vn20_p13_t2515,train,Người 02,162,1,2,0,NONE
+vn20_p13_t2516,train,Người 02,163,1,2,0,NONE
+vn20_p13_t2517,train,Người 02,164,1,2,0,NONE
+vn20_p13_t2518,train,Người 02,165,1,2,0,NONE
+vn20_p13_t2519,train,Người 02,166,8,12,0,NONE
+vn20_p13_t2520,train,Người 02,167,2,3,0,NONE
+vn20_p13_t2521,train,Người 02,168,2,3,0,NONE
+vn20_p13_t2522,train,Người 01,51,1,3,0,NONE
+vn20_p13_t2523,train,Người 01,52,1,2,0,NONE
+vn20_p13_t2524,train,Người 01,53,1,2,0,NONE
+vn20_p13_t2525,train,Người 01,54,3,5,0,NONE
+vn20_p13_t2526,train,Người 01,55,1,2,0,NONE
+vn20_p13_t2527,test,Người 01,56,1,2,0,NONE
+vn20_p13_t2528,test,Người 01,57,0,2,0,NONE
+vn20_p13_t2529,train,Người 02,169,3,9,0,NONE
+vn20_p13_t2530,train,Người 02,170,1,8,0,NONE
+vn20_p13_t2532,train,Người 02,172,3,8,0,NONE
+vn20_p13_t2533,train,Người 02,173,3,6,0,NONE
+vn20_p13_t2534,train,Người 02,174,1,2,0,NONE
+vn20_p13_t2535,train,Người 02,175,1,2,0,NONE
+vn20_p13_t2538,train,Người 01,60,1,2,0,NONE
+vn20_p13_t2539,train,Người 01,61,1,2,0,NONE
+vn20_p13_t2540,val,Người 01,62,1,2,0,NONE
+vn20_p13_t2541,val,Người 01,63,2,4,0,NONE
+vn20_p13_t2542,train,Người 01,64,1,8,6,NONE
+vn20_p13_t2543,train,Người 01,65,2,4,0,NONE
+vn20_p13_t2544,train,Người 01,66,1,2,0,NONE
+vn20_p13_t2546,val,Người 01,68,1,2,0,NONE
+vn20_p13_t2547,test,Người 01,69,3,6,0,NONE
+vn20_p13_t2549,test,Người 01,71,1,2,0,NONE
+vn20_p13_t2550,test,Người 01,72,0,3,0,NONE
+vn20_p13_t2551,val,Người 01,73,2,4,0,NONE
+vn20_p13_t2552,val,Người 01,74,2,4,0,NONE
+vn20_p13_t2553,val,Người 01,75,1,2,0,NONE
+vn20_p13_t2555,train,Người 01,77,1,2,0,NONE
+vn20_p13_t2556,train,Người 01,78,1,2,0,NONE
+vn20_p13_t2557,train,Người 01,79,0,3,0,NONE
+vn20_p13_t2558,train,Người 01,80,0,2,0,NONE
+vn20_p13_t2559,train,Người 01,81,6,12,0,NONE
+vn20_p13_t2560,train,Người 01,82,3,5,0,NONE
+vn20_p14_t2561,train,Người 01,83,1,2,0,NONE
+vn20_p14_t2562,val,Người 01,84,2,8,0,NONE
+vn20_p14_t2563,train,Người 01,85,1,2,0,NONE
+vn20_p14_t2564,train,Người 01,86,4,5,0,NONE
+vn20_p14_t2565,train,Người 01,87,1,2,0,V5_CROP_REAPPLIED
+vn20_p14_t2566,train,Người 01,88,2,4,0,NONE
+vn20_p14_t2567,train,Người 01,89,1,2,0,NONE
+vn20_p14_t2568,train,Người 01,90,1,3,0,NONE
+vn20_p14_t2569,train,Người 01,91,2,6,0,NONE
+vn20_p14_t2571,train,Người 01,93,1,2,0,NONE
+vn20_p14_t2572,test,Người 01,94,1,4,0,NONE
+vn20_p14_t2573,train,Người 01,95,1,4,0,NONE
+vn20_p14_t2574,train,Người 01,96,1,4,0,NONE
+vn20_p14_t2575,train,Người 01,97,1,2,0,NONE
+vn20_p14_t2576,train,Người 01,98,2,3,0,NONE
+vn20_p14_t2577,train,Người 01,99,2,3,0,NONE
+vn20_p14_t2578,train,Người 01,100,1,2,0,NONE
+vn20_p14_t2579,val,Người 01,101,1,4,0,NONE
+vn20_p14_t2580,train,Người 01,102,1,2,0,NONE
+vn20_p14_t2581,train,Người 01,103,1,3,0,NONE
+vn20_p14_t2582,train,Người 01,104,1,2,0,NONE
+vn20_p14_t2583,val,Người 01,105,1,4,0,NONE
+vn20_p14_t2584,train,Người 01,106,1,2,0,NONE
+vn20_p14_t2585,test,Người 01,107,3,10,0,NONE
+vn20_p14_t2586,test,Người 01,108,2,4,0,NONE
+vn20_p14_t2587,train,Người 01,109,3,6,0,NONE
+vn20_p14_t2588,train,Người 01,110,1,2,0,NONE
+vn20_p14_t2589,train,Người 01,111,1,3,0,V5_CROP_REAPPLIED
+vn20_p14_t2590,train,Người 01,112,3,4,0,V5_CROP_REAPPLIED
+vn20_p14_t2591,train,Người 01,113,1,5,0,NONE
+vn20_p14_t2592,train,Người 01,114,2,3,0,NONE
+vn20_p14_t2593,train,Người 01,115,4,7,0,NONE
+vn20_p14_t2594,train,Người 01,116,1,4,0,V5_CROP_REAPPLIED
+vn20_p14_t2595,train,Người 01,117,4,5,0,NONE
+vn20_p14_t2596,train,Người 01,118,1,4,0,NONE
+vn20_p14_t2597,train,Người 01,119,5,10,0,NONE
+vn20_p14_t2598,train,Người 01,120,2,3,0,NONE
+vn20_p14_t2599,train,Người 01,121,2,6,0,NONE
+vn20_p14_t2600,train,Người 01,122,1,4,0,NONE
+vn20_p14_t2601,train,Người 01,123,3,5,0,V5_CROP_REAPPLIED
+vn20_p14_t2602,train,Người 01,124,3,5,0,V5_CROP_REAPPLIED
+vn20_p14_t2603,train,Người 01,125,3,5,0,V5_CROP_REAPPLIED
+vn20_p14_t2604,train,Người 01,126,3,5,0,V5_CROP_REAPPLIED
+vn20_p14_t2605,train,Người 01,127,2,4,0,NONE
+vn20_p14_t2606,train,Người 01,128,1,2,0,NONE
+vn20_p14_t2607,train,Người 01,129,2,6,0,NONE
+vn20_p14_t2608,val,Người 01,130,2,5,0,NONE
+vn20_p14_t2609,test,Người 01,131,3,6,0,NONE
+vn20_p14_t2610,train,Người 01,132,2,8,0,NONE
+vn20_p14_t2611,val,Người 01,133,5,7,0,NONE
+vn20_p14_t2612,train,Người 01,134,1,3,0,NONE
+vn20_p14_t2613,train,Người 01,135,2,4,0,NONE
+vn20_p14_t2615,train,Người 01,137,1,2,0,NONE
+vn20_p14_t2616,train,Người 01,138,2,3,0,NONE
+vn20_p14_t2617,train,Người 01,139,4,5,0,NONE
+vn20_p14_t2618,test,Người 01,140,1,2,0,NONE
+vn20_p14_t2619,val,Người 01,141,1,2,0,NONE
+vn20_p14_t2620,train,Người 01,142,1,2,0,NONE
+vn20_p14_t2621,train,Người 01,143,3,4,0,NONE
+vn20_p14_t2719,val,Người 01,144,2,4,0,NONE
+vn20_p14_t2720,val,Người 01,145,2,4,0,NONE
+vn20_p14_t2721,val,Người 01,146,2,6,0,NONE
+vn20_p14_t2722,val,Người 01,147,2,4,0,NONE
+vn20_p14_t2723,val,Người 01,148,1,2,0,NONE
+vn20_p14_t2724,test,Người 01,149,2,2,0,NONE
+vn20_p14_t2725,test,Người 01,150,1,1,0,NONE
+vn20_p14_t2726,test,Người 01,151,1,3,0,NONE
+vn20_p14_t2734,train,Người 01,152,1,3,0,NONE
+vn20_p14_t2735,val,Người 01,153,1,2,0,NONE
+vn20_p14_t2736,val,Người 01,154,1,2,0,NONE
+vn20_p14_t2737,test,Người 01,155,2,3,0,NONE
+vn20_p14_t2738,test,Người 01,156,3,6,0,NONE
+vn20_p14_t2739,test,Người 01,157,2,4,0,NONE
+vn20_p14_t2740,test,Người 01,158,2,12,0,NONE
+vn20_p14_t2741,train,Người 01,159,2,4,0,NONE
+vn20_p14_t2742,train,Người 01,160,2,4,0,NONE
+vn20_p14_t2743,train,Người 01,161,2,3,0,NONE
+vn20_p14_t2744,train,Người 01,162,1,2,0,NONE
+vn20_p14_t2745,train,Người 01,163,2,3,0,NONE
+vn20_p14_t2746,train,Người 01,164,2,3,0,NONE
+vn20_p14_t2747,train,Người 01,165,1,2,0,NONE
+vn20_p14_t2748,train,Người 01,166,1,2,0,NONE
+vn20_p14_t2749,train,Người 01,167,1,2,0,NONE
+vn20_p14_t2750,train,Người 01,168,2,3,0,NONE
+vn20_p14_t2756,train,Người 02,176,8,12,0,NONE
+vn20_p14_t2757,train,Người 02,177,2,3,0,NONE
+vn20_p14_t2758,train,Người 02,178,2,3,0,NONE
+vn20_p14_t2759,test,Người 01,169,4,6,0,NONE
+vn20_p14_t2760,test,Người 01,170,2,3,0,NONE
+vn20_p14_t2761,test,Người 01,171,2,3,0,NONE
+vn20_p17_t3358,test,Người 02,179,6,11,0,NONE
+vn20_p17_t3359,test,Người 02,180,4,8,0,NONE
+vn20_p17_t3360,train,Người 02,181,5,9,0,NONE
+vn20_p17_t3361,train,Người 02,182,2,7,4,NONE
+vn20_p17_t3362,train,Người 02,183,1,2,0,NONE
+vn20_p17_t3363,train,Người 02,184,1,2,0,NONE
+vn20_p17_t3364,test,Người 02,185,2,4,0,NONE
+vn20_p17_t3365,train,Người 02,186,1,2,0,NONE
+vn20_p17_t3366,train,Người 02,187,2,6,0,V5_CROP_REAPPLIED
+vn20_p17_t3367,train,Người 02,188,1,2,0,NONE
+vn20_p17_t3368,val,Người 02,189,1,2,0,V5_CROP_REAPPLIED
+vn20_p17_t3369,train,Người 02,190,1,2,0,NONE
+vn20_p17_t3370,train,Người 02,191,1,3,0,NONE
+vn20_p17_t3371,train,Người 02,192,5,9,0,NONE
+vn20_p17_t3372,train,Người 02,193,1,2,0,NONE
+vn20_p17_t3373,val,Người 02,194,1,2,0,NONE
+vn20_p17_t3374,train,Người 02,195,2,4,0,NONE
+vn20_p17_t3375,val,Người 02,196,1,2,0,NONE
+vn20_p17_t3376,train,Người 02,197,1,2,0,NONE
+vn20_p17_t3377,train,Người 02,198,2,4,0,NONE
+vn20_p17_t3378,val,Người 02,199,3,5,0,V5_CROP_REAPPLIED
+vn20_p17_t3379,train,Người 02,200,3,6,0,V5_CROP_REAPPLIED
+vn20_p17_t3380,train,Người 02,201,3,6,0,V5_CROP_REAPPLIED
+vn20_p17_t3381,train,Người 02,202,2,3,0,V5_CROP_REAPPLIED
+vn20_p17_t3382,val,Người 02,203,3,5,0,NONE
+vn20_p17_t3383,train,Người 02,204,3,5,0,V5_CROP_REAPPLIED
+vn20_p17_t3384,train,Người 02,205,1,2,0,NONE
+vn20_p17_t3385,train,Người 02,206,2,3,0,NONE
+vn20_p17_t3386,train,Người 02,207,1,2,0,NONE
+vn20_p17_t3387,train,Người 02,208,5,10,0,NONE
+vn20_p17_t3388,train,Người 02,209,3,6,0,V5_CROP_REAPPLIED
+vn20_p17_t3389,train,Người 02,210,4,7,0,NONE
+vn20_p17_t3390,train,Người 02,211,3,5,0,NONE
+vn20_p17_t3391,train,Người 02,212,3,5,0,NONE
+vn20_p17_t3392,val,Người 02,213,1,2,0,NONE
+vn20_p17_t3393,train,Người 02,214,1,2,0,NONE
+vn20_p17_t3394,train,Người 02,215,2,4,0,NONE
+vn20_p17_t3395,train,Người 02,216,2,4,0,NONE
+vn20_p17_t3396,val,Người 02,217,3,6,0,NONE
+vn20_p17_t3439,val,Người 03,257,2,3,0,NONE
+vn20_p17_t3466,train,Người 02,218,2,4,0,NONE
+vn20_p17_t3467,train,Người 02,219,1,2,0,NONE
+vn20_p17_t3468,train,Người 02,220,1,2,0,NONE
+vn20_p17_t3469,train,Người 02,221,2,3,0,NONE
+vn20_p17_t3470,val,Người 02,222,2,4,0,NONE
+vn20_p17_t3472,val,Người 02,223,2,4,0,NONE
+vn20_p17_t3473,val,Người 02,224,1,2,0,NONE
+vn20_p17_t3474,val,Người 02,225,2,4,0,NONE
+vn20_p17_t3475,train,Người 02,226,1,2,0,NONE
+vn20_p17_t3478,test,Người 02,227,1,2,0,NONE
+vn20_p17_t3479,test,Người 02,228,1,2,0,NONE
+vn20_p17_t3480,train,Người 02,229,2,3,0,NONE
+vn20_p17_t3481,train,Người 02,230,1,2,0,NONE
+vn20_p17_t3493,test,Người 02,231,1,2,0,NONE
+vn20_p17_t3494,test,Người 02,232,1,2,0,NONE
+vn20_p17_t3498,test,Người 02,233,1,2,0,NONE
+vn20_p17_t3505,test,Người 02,234,1,2,0,NONE
+vn20_p17_t3506,test,Người 02,235,1,2,0,NONE
+vn20_p17_t3508,test,Người 02,237,1,2,0,NONE
+vn20_p17_t3509,test,Người 02,238,1,2,0,NONE
+vn20_p17_t3514,train,Người 02,240,1,2,0,NONE
+vn20_p17_t3515,train,Người 02,241,2,3,0,NONE
+vn20_p17_t3516,train,Người 02,242,1,2,0,NONE
+vn20_p17_t3517,train,Người 02,243,1,2,0,NONE
+vn20_p17_t3518,train,Người 02,244,2,2,0,NONE
+vn20_p17_t3519,train,Người 02,245,1,2,0,NONE
+vn20_p17_t3520,train,Người 02,246,1,2,0,NONE
+vn20_p17_t3525,train,Người 02,248,3,5,0,NONE
+vn20_p17_t3526,train,Người 02,249,1,2,0,NONE
+vn20_p17_t3527,train,Người 02,250,2,3,0,NONE
+vn20_p17_t3528,train,Người 02,251,2,4,0,NONE
+vn20_p17_t3529,train,Người 02,252,1,2,0,NONE
+vn20_p17_t3530,train,Người 02,253,3,6,0,NONE
+vn20_p17_t3531,train,Người 02,254,2,4,0,NONE
+vn20_p17_t3532,train,Người 02,255,1,2,0,NONE
+vn20_p17_t3533,train,Người 02,256,1,2,0,NONE
+vn20_p17_t3552,val,Người 01,172,13,20,0,NONE
+vn20_p17_t3553,val,Người 01,173,5,7,0,NONE
+vn20_p17_t3554,val,Người 01,174,3,5,0,NONE
+vn20_p18_t3687,val,Người 01,175,4,6,0,NONE
+vn20_p18_t3698,train,Người 01,176,1,2,0,NONE
+vn20_p18_t3699,train,Người 01,177,2,4,0,NONE
+vn20_p18_t3700,train,Người 01,178,2,3,0,NONE
+vn20_p18_t3701,train,Người 01,179,1,2,0,NONE
+vn20_p18_t3702,val,Người 01,180,1,2,0,NONE
+vn20_p18_t3703,train,Người 01,181,1,2,0,NONE
+vn20_p18_t3704,train,Người 01,182,1,2,0,NONE
+vn20_p18_t3705,train,Người 01,183,4,8,0,NONE
+vn20_p18_t3706,train,Người 01,184,3,5,0,NONE
+vn20_p18_t3707,train,Người 01,185,1,2,0,NONE
+vn20_p18_t3708,test,Người 01,186,4,7,0,NONE
+vn20_p18_t3709,train,Người 01,187,1,2,0,NONE
+vn20_p18_t3710,val,Người 01,188,1,2,0,NONE
+vn20_p18_t3711,train,Người 01,189,5,10,0,NONE
+vn20_p18_t3712,train,Người 01,190,2,4,0,NONE
+vn20_p18_t3713,train,Người 01,191,6,12,0,NONE
+vn20_p18_t3714,train,Người 01,192,1,2,0,NONE
+vn20_p18_t3715,train,Người 01,193,3,5,0,NEW
+vn20_p18_t3716,train,Người 01,194,1,2,0,NONE
+vn20_p18_t3717,test,Người 01,195,5,9,0,NONE
+vn20_p18_t3718,train,Người 01,196,3,6,0,NONE
+vn20_p18_t3719,train,Người 01,197,2,3,0,NONE
+vn20_p18_t3720,test,Người 01,198,4,7,0,NONE
+vn20_p18_t3721,train,Người 01,199,1,4,0,NONE
+vn20_p18_t3722,test,Người 01,200,1,2,0,NONE
+vn20_p18_t3723,train,Người 01,201,7,13,0,NONE
+vn20_p18_t3724,train,Người 01,202,1,2,0,NONE
+vn20_p18_t3725,train,Người 01,203,1,4,0,NONE
+vn20_p18_t3726,train,Người 01,204,3,5,0,NONE
+vn20_p18_t3727,train,Người 01,205,1,2,0,NONE
+vn20_p18_t3728,train,Người 01,206,4,7,0,NONE
+vn20_p18_t3729,train,Người 01,207,1,2,0,NONE
+vn20_p18_t3730,train,Người 01,208,3,6,0,NONE
+vn20_p18_t3731,train,Người 01,209,4,6,0,NONE
+vn20_p18_t3732,train,Người 01,210,1,2,0,NONE
+vn20_p18_t3733,val,Người 01,211,3,6,0,V5_CROP_REAPPLIED
+vn20_p18_t3734,train,Người 01,212,4,8,0,NONE
+vn20_p18_t3735,train,Người 01,213,3,5,0,NONE
+vn20_p18_t3736,train,Người 01,214,5,10,0,NONE
+vn20_p18_t3737,val,Người 01,215,7,17,0,NONE
+vn20_p18_t3738,val,Người 01,216,7,14,0,NONE
+vn20_p18_t3739,test,Người 01,217,2,2,0,NONE
+vn20_p18_t3740,train,Người 01,218,3,5,0,NONE
+vn20_p18_t3741,test,Người 01,219,1,2,0,NONE
+vn20_p18_t3742,train,Người 01,220,2,4,0,NONE
+vn20_p18_t3743,train,Người 01,221,1,2,0,NONE
+vn20_p18_t3744,val,Người 01,222,1,2,0,NONE
+vn20_p18_t3745,test,Người 01,223,2,4,0,NONE
+vn20_p18_t3746,val,Người 01,224,1,1,0,NONE
+vn20_p18_t3747,train,Người 01,225,5,10,0,V5_CROP_REAPPLIED
+vn20_p18_t3748,train,Người 01,226,10,17,0,V5_CROP_REAPPLIED
+vn20_p18_t3749,val,Người 01,227,1,2,0,V5_CROP_REAPPLIED
+vn20_p18_t3750,train,Người 01,228,1,2,0,NONE
+vn20_p18_t3751,train,Người 01,229,1,2,0,NONE
+vn20_p18_t3752,train,Người 01,230,2,4,0,NONE
+vn20_p18_t3753,train,Người 01,231,1,2,0,NONE
+vn20_p18_t3754,train,Người 01,232,2,4,0,NONE
+vn20_p18_t3755,val,Người 01,233,2,4,0,NONE
+vn20_p18_t3756,train,Người 01,234,2,4,0,NONE
+vn20_p18_t3757,val,Người 01,235,3,6,0,NONE
+vn20_p18_t3758,val,Người 01,236,1,2,0,NONE
+vn20_p18_t3759,train,Người 01,237,1,2,0,NONE
+vn20_p18_t3760,train,Người 01,238,1,2,0,V5_CROP_REAPPLIED
+vn20_p18_t3761,val,Người 01,239,1,2,0,NONE
+vn20_p18_t3762,train,Người 01,240,1,2,0,NONE
+vn20_p18_t3763,train,Người 01,241,13,21,0,NONE
+vn20_p18_t3764,train,Người 01,242,1,2,0,NONE
+vn20_p18_t3765,test,Người 01,243,1,2,0,NONE
+vn20_p18_t3766,val,Người 01,244,1,3,0,NONE
+vn20_p18_t3767,train,Người 01,245,1,2,0,NONE
+vn20_p18_t3768,train,Người 01,246,2,2,0,NONE
+vn20_p18_t3769,train,Người 01,247,1,2,0,NONE
+vn20_p18_t3770,train,Người 01,248,1,5,0,NONE
+vn20_p18_t3771,train,Người 01,249,3,5,0,NONE
+vn20_p18_t3772,train,Người 01,250,4,8,0,NONE
+vn20_p18_t3773,test,Người 01,251,1,2,0,NONE
+vn20_p18_t3774,train,Người 01,252,1,2,0,NONE
+vn20_p18_t3775,train,Người 01,253,8,10,0,NONE
+vn20_p18_t3776,train,Người 01,254,2,3,0,NONE
+vn20_p18_t3777,train,Người 01,255,5,8,0,NONE
+vn20_p18_t3778,train,Người 01,256,2,2,0,V5_CROP_REAPPLIED
+vn20_p18_t3779,train,Người 01,257,2,4,0,NONE
+vn20_p18_t3780,train,Người 01,258,2,3,0,V5_CROP_REAPPLIED
+vn20_p18_t3781,train,Người 01,259,1,2,0,V5_CROP_REAPPLIED
+vn20_p18_t3782,test,Người 01,260,3,6,0,V5_CROP_REAPPLIED
+vn20_p18_t3783,train,Người 01,261,1,1,0,V5_CROP_REAPPLIED
+vn20_p18_t3784,train,Người 01,262,3,5,0,NONE
+vn20_p18_t3785,val,Người 01,263,7,10,0,V5_CROP_REAPPLIED
+vn20_p18_t3786,train,Người 01,264,11,20,0,NONE
+vn20_p18_t3787,train,Người 01,265,2,4,0,NONE
+vn20_p18_t3788,train,Người 01,266,1,2,0,NONE
+vn20_p18_t3789,val,Người 01,267,2,3,0,NONE
+vn20_p18_t3790,val,Người 01,268,1,2,0,NONE
+vn20_p18_t3791,train,Người 01,269,1,2,0,NONE
+vn20_p18_t3792,train,Người 01,270,2,2,0,NONE
+vn20_p18_t3793,test,Người 01,271,1,2,0,NONE
+vn20_p18_t3794,val,Người 01,272,3,7,0,NONE
+vn20_p18_t3795,train,Người 01,273,5,7,0,NONE
+vn20_p18_t3796,train,Người 01,274,2,4,0,NONE
+vn20_p18_t3797,test,Người 01,275,1,1,0,NONE
+vn20_p18_t3798,test,Người 01,276,2,4,0,NONE
+vn20_p18_t3799,train,Người 01,277,2,4,0,NONE
+vn20_p18_t3800,train,Người 01,278,1,2,0,NONE
+vn20_p18_t3801,train,Người 01,279,2,3,0,NONE
+vn20_p18_t3802,train,Người 01,280,1,2,0,V5_CROP_REAPPLIED
+vn20_p18_t3803,train,Người 01,281,1,2,0,NONE
+vn20_p18_t3804,val,Người 01,282,3,6,0,NONE
+vn20_p18_t3805,train,Người 01,283,1,2,0,NONE
+vn20_p18_t3806,test,Người 01,284,5,7,0,NONE
+vn20_p18_t3807,train,Người 01,285,2,19,0,NONE
+vn20_p18_t3810,test,Người 01,286,1,2,0,NONE
+vn20_p18_t3812,test,Người 01,287,2,2,0,NONE
+vn20_p18_t3813,test,Người 01,288,2,3,0,NONE
+vn20_p18_t3825,test,Người 01,289,3,5,0,NONE
+vn20_p18_t3826,train,Người 01,290,1,1,0,NONE
+vn20_p18_t3835,train,Người 01,291,2,4,0,NONE
+vn20_p18_t3845,train,Người 01,292,2,3,0,NONE
+vn20_p18_t3846,train,Người 01,293,1,1,0,NONE
+vn20_p18_t3847,train,Người 01,294,4,6,0,NONE
+vn20_p18_t3848,train,Người 01,295,1,2,0,NONE
+vn20_p18_t3849,train,Người 01,296,5,7,0,NONE
+vn20_p18_t3850,test,Người 01,297,2,3,0,NONE
+vn20_p18_t3851,train,Người 01,298,1,2,0,NONE
+vn20_p18_t3853,train,Người 01,299,1,2,0,NONE
+vn20_p18_t3856,train,Người 01,300,1,2,0,NEW
+vn20_p18_t3857,train,Người 01,301,2,4,0,NONE
+vn20_p18_t3858,train,Người 01,302,1,2,0,NONE
+vn20_p18_t3859,train,Người 01,303,3,6,0,NONE
+vn20_p18_t3860,train,Người 01,304,12,23,0,NONE
+vn20_p18_t3861,train,Người 01,305,1,2,0,NONE
+vn20_p18_t3862,train,Người 01,306,1,4,0,NONE
+vn20_p18_t3864,train,Người 01,307,1,2,0,NONE
+vn20_p18_t3865,train,Người 01,308,4,8,0,NONE
+vn20_p18_t3866,test,Người 01,309,4,4,0,NONE
+vn20_p18_t3867,train,Người 01,310,4,8,0,NONE
+vn20_p18_t3869,train,Người 01,311,5,6,0,NONE
+vn20_p18_t3870,train,Người 01,312,8,12,0,NONE
+vn20_p18_t3871,train,Người 01,313,1,2,0,NONE
+vn20_p18_t3872,train,Người 01,314,2,4,0,V5_CROP_REAPPLIED
+vn20_p18_t3873,train,Người 01,315,2,4,0,NONE
+vn20_p18_t3874,train,Người 01,316,1,2,0,NONE
+vn20_p18_t3875,train,Người 01,317,1,2,0,NONE
+vn20_p18_t3876,test,Người 01,318,7,11,0,NONE
+vn20_p18_t3877,train,Người 01,319,1,2,0,NONE
+vn20_p18_t3878,val,Người 01,320,1,2,0,NONE
+vn20_p18_t3879,test,Người 01,321,5,9,0,NONE
+vn20_p18_t3880,train,Người 01,322,1,1,0,NONE
+vn20_p18_t3881,train,Người 01,323,1,1,0,NONE
+vn20_p18_t3882,train,Người 01,324,1,2,0,NONE
+vn20_p18_t3883,train,Người 01,325,2,2,0,NONE
+vn20_p18_t3885,train,Người 01,326,1,1,0,NONE
+vn20_p18_t3886,train,Người 01,327,1,2,0,NONE
+vn20_p4_t10,train,Người 02,2,2,4,0,NONE
+vn20_p4_t11,train,Người 02,3,1,2,0,NONE
+vn20_p4_t12,train,Người 02,4,1,2,0,NONE
+vn20_p4_t13,test,Người 02,5,3,6,0,NONE
+vn20_p4_t14,test,Người 02,6,1,2,0,NONE
+vn20_p4_t15,train,Người 02,7,2,4,0,NONE
+vn20_p4_t153,train,Người 01,1,3,4,0,NONE
+vn20_p4_t156,train,Người 03,36,1,2,0,NONE
+vn20_p4_t1589,train,Người 02,76,8,16,0,NONE
+vn20_p4_t1590,train,Người 02,77,2,4,0,NONE
+vn20_p4_t1591,train,Người 02,78,1,5,0,NONE
+vn20_p4_t1592,train,Người 02,79,1,2,0,NONE
+vn20_p4_t1595,train,Người 03,70,1,2,0,NONE
+vn20_p4_t1596,train,Người 03,71,3,6,0,NONE
+vn20_p4_t1597,train,Người 03,72,3,7,0,NONE
+vn20_p4_t1598,train,Người 03,73,1,2,0,NONE
+vn20_p4_t1599,train,Người 03,74,2,6,0,NONE
+vn20_p4_t16,train,Người 02,8,1,2,0,NONE
+vn20_p4_t1600,train,Người 03,75,1,2,0,NONE
+vn20_p4_t1601,train,Người 03,76,1,2,0,NONE
+vn20_p4_t1608,train,Người 02,80,3,8,0,NONE
+vn20_p4_t1609,train,Người 02,81,3,6,0,NONE
+vn20_p4_t161,val,Người 03,37,1,2,0,NONE
+vn20_p4_t1610,train,Người 02,82,2,7,0,NONE
+vn20_p4_t1611,train,Người 02,83,1,2,0,NONE
+vn20_p4_t1612,test,Người 02,84,2,4,0,NONE
+vn20_p4_t1613,test,Người 02,85,1,2,0,NONE
+vn20_p4_t1614,test,Người 02,86,1,2,0,NONE
+vn20_p4_t1615,test,Người 02,87,3,6,0,NONE
+vn20_p4_t1617,test,Người 02,88,6,13,0,NONE
+vn20_p4_t1618,test,Người 02,89,2,3,0,NONE
+vn20_p4_t1619,train,Người 02,90,4,10,0,NONE
+vn20_p4_t162,val,Người 03,38,2,6,0,NONE
+vn20_p4_t1620,train,Người 02,91,1,8,0,NONE
+vn20_p4_t1621,test,Người 03,77,1,2,0,NONE
+vn20_p4_t1622,train,Người 03,78,1,2,0,NONE
+vn20_p4_t1623,train,Người 03,79,1,2,0,NONE
+vn20_p4_t1624,train,Người 03,80,1,2,0,NONE
+vn20_p4_t1625,train,Người 03,81,2,4,0,NONE
+vn20_p4_t163,val,Người 03,39,4,5,0,NONE
+vn20_p4_t164,val,Người 03,40,2,4,0,NONE
+vn20_p4_t167,val,Người 03,41,3,6,0,NONE
+vn20_p4_t168,train,Người 03,42,1,2,0,NONE
+vn20_p4_t169,train,Người 03,43,1,2,0,NONE
+vn20_p4_t17,train,Người 02,9,4,8,0,V5_CROP_REAPPLIED
+vn20_p4_t170,train,Người 03,44,1,2,0,NONE
+vn20_p4_t171,train,Người 03,45,1,2,0,NONE
+vn20_p4_t173,train,Người 03,46,1,2,0,NONE
+vn20_p4_t174,train,Người 03,47,1,2,0,NONE
+vn20_p4_t175,train,Người 03,48,6,8,0,NONE
+vn20_p4_t18,train,Người 02,10,1,2,0,NONE
+vn20_p4_t180,train,Người 03,49,3,6,0,NONE
+vn20_p4_t181,val,Người 03,50,4,6,0,NONE
+vn20_p4_t182,test,Người 03,51,2,4,0,NONE
+vn20_p4_t183,train,Người 03,52,4,6,0,NONE
+vn20_p4_t184,test,Người 03,53,3,6,0,NONE
+vn20_p4_t185,test,Người 03,54,1,2,0,NONE
+vn20_p4_t186,test,Người 03,55,1,2,0,NONE
+vn20_p4_t187,train,Người 03,56,2,4,0,NONE
+vn20_p4_t188,train,Người 03,57,2,4,0,NONE
+vn20_p4_t19,train,Người 02,11,5,13,0,NONE
+vn20_p4_t197,train,Người 03,58,3,5,0,NONE
+vn20_p4_t198,val,Người 03,59,2,4,0,NONE
+vn20_p4_t199,test,Người 03,60,2,4,0,NONE
+vn20_p4_t20,test,Người 02,12,1,2,0,NONE
+vn20_p4_t201,train,Người 03,61,4,8,0,NONE
+vn20_p4_t202,train,Người 03,62,1,2,0,NONE
+vn20_p4_t205,train,Người 03,63,1,2,0,NONE
+vn20_p4_t208,train,Người 03,65,1,2,0,NONE
+vn20_p4_t21,train,Người 02,13,1,3,0,NONE
+vn20_p4_t212,train,Người 03,66,1,2,0,NONE
+vn20_p4_t215,train,Người 03,67,1,2,0,NONE
+vn20_p4_t218,train,Người 02,50,1,2,0,NONE
+vn20_p4_t219,train,Người 02,51,1,2,0,NONE
+vn20_p4_t22,train,Người 02,14,1,2,0,V5_CROP_REAPPLIED
+vn20_p4_t221,train,Người 02,52,2,4,0,NONE
+vn20_p4_t223,train,Người 02,53,1,2,0,NONE
+vn20_p4_t224,train,Người 02,54,1,2,0,NONE
+vn20_p4_t225,train,Người 02,55,1,2,0,NONE
+vn20_p4_t226,train,Người 02,56,1,2,0,NONE
+vn20_p4_t227,train,Người 02,57,1,2,0,NONE
+vn20_p4_t228,train,Người 02,58,2,3,0,NONE
+vn20_p4_t229,train,Người 02,59,1,2,0,NONE
+vn20_p4_t23,train,Người 02,15,5,10,0,NONE
+vn20_p4_t231,train,Người 02,60,1,2,0,NONE
+vn20_p4_t232,train,Người 02,61,1,2,0,NONE
+vn20_p4_t233,train,Người 02,62,4,7,0,NONE
+vn20_p4_t234,train,Người 02,63,1,2,0,NONE
+vn20_p4_t239,train,Người 02,64,1,2,0,NONE
+vn20_p4_t24,train,Người 02,16,3,6,0,NONE
+vn20_p4_t241,train,Người 02,65,3,6,0,NONE
+vn20_p4_t243,val,Người 02,67,1,2,0,NONE
+vn20_p4_t245,val,Người 02,68,1,2,0,NONE
+vn20_p4_t246,val,Người 02,69,1,2,0,NONE
+vn20_p4_t247,val,Người 02,70,2,4,0,NONE
+vn20_p4_t248,val,Người 02,71,1,2,0,NONE
+vn20_p4_t25,test,Người 02,17,1,2,0,NONE
+vn20_p4_t252,val,Người 02,72,1,2,0,NONE
+vn20_p4_t255,val,Người 02,73,3,5,0,NONE
+vn20_p4_t256,val,Người 02,74,1,1,0,NONE
+vn20_p4_t259,val,Người 03,68,3,4,0,NONE
+vn20_p4_t26,val,Người 02,18,3,6,0,NONE
+vn20_p4_t260,train,Người 03,69,3,6,0,NONE
+vn20_p4_t27,val,Người 02,19,1,2,0,NONE
+vn20_p4_t28,train,Người 02,20,3,13,0,NONE
+vn20_p4_t29,train,Người 02,21,1,5,0,NONE
+vn20_p4_t30,val,Người 02,22,3,5,0,NONE
+vn20_p4_t31,train,Người 02,23,3,5,0,NONE
+vn20_p4_t32,train,Người 02,24,2,4,0,NONE
+vn20_p4_t33,train,Người 02,25,1,2,0,NONE
+vn20_p4_t34,train,Người 02,26,1,2,0,NONE
+vn20_p4_t35,train,Người 02,27,1,2,0,NONE
+vn20_p4_t36,train,Người 02,28,1,2,0,NONE
+vn20_p4_t37,train,Người 02,29,1,2,0,NONE
+vn20_p4_t38,train,Người 02,30,1,2,0,NONE
+vn20_p4_t39,train,Người 02,31,2,4,0,NONE
+vn20_p4_t41,train,Người 02,33,4,8,0,NONE
+vn20_p4_t42,train,Người 02,34,3,6,0,NONE
+vn20_p4_t43,train,Người 02,35,3,6,0,NONE
+vn20_p4_t44,train,Người 02,36,3,5,0,NONE
+vn20_p4_t45,train,Người 02,37,2,4,0,NONE
+vn20_p4_t46,test,Người 02,38,4,7,0,NONE
+vn20_p4_t48,val,Người 02,40,5,10,0,NONE
+vn20_p4_t49,train,Người 02,41,4,8,0,NONE
+vn20_p4_t50,train,Người 02,42,5,10,0,NONE
+vn20_p4_t51,train,Người 02,43,1,2,0,NONE
+vn20_p4_t52,train,Người 02,44,3,6,0,NONE
+vn20_p4_t53,test,Người 02,45,3,6,0,NONE
+vn20_p4_t54,train,Người 02,46,3,5,0,NONE
+vn20_p4_t55,train,Người 02,47,2,4,0,NONE
+vn20_p4_t57,train,Người 02,48,2,4,0,NONE
+vn20_p4_t58,val,Người 02,49,4,6,0,V5_CROP_REAPPLIED
+vn20_p4_t59,train,Người 03,1,5,7,0,NONE
+vn20_p4_t60,train,Người 03,2,8,14,0,NONE
+vn20_p4_t62,test,Người 03,3,10,12,0,NONE
+vn20_p4_t63,train,Người 03,4,1,2,0,NONE
+vn20_p4_t64,test,Người 03,5,3,5,0,NONE
+vn20_p4_t65,train,Người 03,6,1,2,0,NONE
+vn20_p4_t66,train,Người 03,7,2,4,0,NONE
+vn20_p4_t68,train,Người 03,8,1,2,0,NONE
+vn20_p4_t69,test,Người 03,9,4,8,0,NONE
+vn20_p4_t70,train,Người 03,10,3,6,0,NONE
+vn20_p4_t71,train,Người 03,11,1,2,0,NONE
+vn20_p4_t72,test,Người 03,12,2,4,0,NONE
+vn20_p4_t73,train,Người 03,13,1,2,0,NONE
+vn20_p4_t74,val,Người 03,14,4,11,0,NONE
+vn20_p4_t75,test,Người 03,15,3,6,0,NONE
+vn20_p4_t76,train,Người 03,16,4,11,0,NONE
+vn20_p4_t77,val,Người 03,17,2,4,0,NONE
+vn20_p4_t78,train,Người 03,18,11,17,0,NONE
+vn20_p4_t79,train,Người 03,19,3,5,0,NONE
+vn20_p4_t80,train,Người 03,20,1,2,0,NONE
+vn20_p4_t82,test,Người 03,21,1,2,0,NONE
+vn20_p4_t83,train,Người 03,22,4,5,0,NONE
+vn20_p4_t86,train,Người 03,23,2,6,0,NONE
+vn20_p4_t87,train,Người 03,24,3,6,0,NONE
+vn20_p4_t88,train,Người 03,25,3,6,0,NONE
+vn20_p4_t89,train,Người 03,26,2,4,0,NONE
+vn20_p4_t9,train,Người 02,1,6,12,0,NONE
+vn20_p4_t90,train,Người 03,27,1,2,0,NONE
+vn20_p4_t91,val,Người 03,28,2,4,0,V5_CROP_REAPPLIED
+vn20_p4_t92,train,Người 03,29,1,2,0,V5_CROP_REAPPLIED
+vn20_p4_t93,train,Người 03,30,2,3,0,V5_CROP_REAPPLIED
+vn20_p4_t95,train,Người 03,31,4,8,0,V5_CROP_REAPPLIED
+vn20_p4_t96,train,Người 03,32,1,3,0,V5_CROP_REAPPLIED
+vn20_p4_t97,train,Người 03,33,10,12,0,NONE
+vn20_p4_t98,train,Người 03,34,11,15,0,NONE
+vn20_p4_t99,train,Người 03,35,4,7,0,NONE
+vn20_p12_t2215_off01,train,(augmentation),,4,5,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2215_off02,train,(augmentation),,4,5,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2390_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2387_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2390_off02,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2387_off02,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2560_off01,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3771_off01,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2365_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p4_t49_off01,train,(augmentation),,4,8,0,TRANSFORM_FROM_PARENT
+vn20_p4_t153_off01,train,(augmentation),,3,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2372_off01,train,(augmentation),,3,6,0,TRANSFORM_FROM_PARENT
+vn20_p4_t49_off02,train,(augmentation),,4,8,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3849_off01,train,(augmentation),,5,7,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2378_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3475_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3771_off02,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2544_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3467_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2142_off01,train,(augmentation),,18,21,0,TRANSFORM_FROM_PARENT
+vn20_p4_t153_off02,train,(augmentation),,3,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2367_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t1608_off01,train,(augmentation),,3,8,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3384_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2142_off02,train,(augmentation),,18,21,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3849_off02,train,(augmentation),,5,7,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2381_off01,train,(augmentation),,2,10,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2427_off01,train,(augmentation),,4,4,0,TRANSFORM_FROM_PARENT
+vn20_p4_t1608_off02,train,(augmentation),,3,8,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3369_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t183_off01,train,(augmentation),,4,6,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2592_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3772_off01,train,(augmentation),,4,8,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2502_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2462_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3700_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3394_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p4_t183_off02,train,(augmentation),,4,6,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2227_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3762_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2375_off01,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2417_off01,train,(augmentation),,7,13,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3699_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3480_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t215_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2758_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2135_off01,train,(augmentation),,3,4,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3779_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2363_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2453_off01,train,(augmentation),,2,2,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3826_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3372_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t208_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2757_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2135_off02,train,(augmentation),,3,4,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3769_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2501_off01,train,(augmentation),,1,3,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2438_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3880_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3362_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t156_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2520_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2592_off02,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3754_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2522_off01,train,(augmentation),,1,3,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2425_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3724_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3370_off01,train,(augmentation),,1,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t71_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2519_off01,train,(augmentation),,8,12,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2227_off02,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3791_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2361_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2430_off01,train,(augmentation),,3,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3743_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3390_off01,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p4_t93_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2521_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3750_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2356_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2454_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2750_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3729_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3519_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t197_off01,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2756_off01,train,(augmentation),,8,12,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3788_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2538_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2471_off01,train,(augmentation),,3,3,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2115_off01,train,(augmentation),,9,18,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3858_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3379_off01,train,(augmentation),,3,6,0,TRANSFORM_FROM_PARENT
+vn20_p4_t175_off01,train,(augmentation),,6,8,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2756_off02,train,(augmentation),,8,12,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3787_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2524_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2473_off01,train,(augmentation),,2,2,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2220_off01,train,(augmentation),,11,22,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3731_off01,train,(augmentation),,4,6,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3366_off01,train,(augmentation),,2,6,0,TRANSFORM_FROM_PARENT
+vn20_p4_t188_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2757_off02,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3763_off01,train,(augmentation),,13,21,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2353_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2407_off01,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2220_off02,train,(augmentation),,11,22,0,TRANSFORM_FROM_PARENT
+vn20_p4_t1619_off01,train,(augmentation),,4,10,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3873_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3395_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p4_t89_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2519_off02,train,(augmentation),,8,12,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3800_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2352_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2443_off01,train,(augmentation),,3,3,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2115_off02,train,(augmentation),,9,18,0,TRANSFORM_FROM_PARENT
+vn20_p4_t55_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3704_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3361_off01,train,(augmentation),,2,7,0,TRANSFORM_FROM_PARENT
+vn20_p4_t65_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2758_off02,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3848_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2383_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2444_off01,train,(augmentation),,7,7,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2568_off01,train,(augmentation),,1,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t223_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3742_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3469_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t1597_off01,train,(augmentation),,3,7,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2521_off02,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3803_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2354_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2424_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2745_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t1591_off01,train,(augmentation),,1,5,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3706_off01,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3389_off01,train,(augmentation),,4,7,0,TRANSFORM_FROM_PARENT
+vn20_p4_t1600_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2520_off02,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3869_off01,train,(augmentation),,5,6,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2479_off01,train,(augmentation),,1,6,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2461_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2607_off01,train,(augmentation),,2,6,0,TRANSFORM_FROM_PARENT
+vn20_p4_t34_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3747_off01,train,(augmentation),,5,10,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3381_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t70_off01,train,(augmentation),,3,6,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3802_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2368_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2398_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2567_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t39_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3711_off01,train,(augmentation),,5,10,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3391_off01,train,(augmentation),,3,5,0,TRANSFORM_FROM_PARENT
+vn20_p4_t96_off01,train,(augmentation),,1,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3770_off01,train,(augmentation),,1,5,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2355_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2428_off01,train,(augmentation),,2,2,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2580_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t51_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3727_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3385_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t63_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3780_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2380_off01,train,(augmentation),,7,23,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2420_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2582_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t21_off01,train,(augmentation),,1,3,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3714_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3360_off01,train,(augmentation),,5,9,0,TRANSFORM_FROM_PARENT
+vn20_p4_t87_off01,train,(augmentation),,3,6,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3862_off01,train,(augmentation),,1,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2362_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2418_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2581_off01,train,(augmentation),,1,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t24_off01,train,(augmentation),,3,6,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2105_off01,train,(augmentation),,6,10,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3713_off01,train,(augmentation),,6,12,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3481_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p4_t187_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3756_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2408_off01,train,(augmentation),,1,1,0,TRANSFORM_FROM_PARENT
+vn20_p14_t2598_off01,train,(augmentation),,2,3,0,TRANSFORM_FROM_PARENT
+vn20_p4_t22_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p12_t2088_off01,train,(augmentation),,3,4,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3867_off01,train,(augmentation),,4,8,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2314_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p17_t3374_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p4_t205_off01,train,(augmentation),,1,2,0,TRANSFORM_FROM_PARENT
+vn20_p18_t3796_off01,train,(augmentation),,2,4,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2369_off01,train,(augmentation),,4,6,0,TRANSFORM_FROM_PARENT
+vn20_p13_t2399_off01,train,(augmentation),,9,14,0,TRANSFORM_FROM_PARENT

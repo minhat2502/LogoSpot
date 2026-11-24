@@ -1,0 +1,5 @@
+﻿mo_hinh,gop_AP,rieng_lr_auto_AP,rieng_lr_gop_AP,chenh_auto,chenh_lr_gop,gop_APs,rieng_auto_APs,rieng_lrgop_APs,ghi_chu
+YOLOv8s,0.429,0.456,0.437,0.026,0.008,0.209,0.254,0.214,"COCO, 244 ảnh val VN; lr auto: AdamW 0,01/(4+nc) → gộp 1,79e-4, VN 4,17e-4; lr_gop: AdamW 1,79e-4 cố định"
+YOLOv9s,0.445,0.469,0.436,0.025,-0.008,0.216,0.242,0.192,"COCO, 244 ảnh val VN; lr auto: AdamW 0,01/(4+nc) → gộp 1,79e-4, VN 4,17e-4; lr_gop: AdamW 1,79e-4 cố định"
+YOLOv10s,0.455,0.47,0.452,0.016,-0.003,0.246,0.261,0.232,"COCO, 244 ảnh val VN; lr auto: AdamW 0,01/(4+nc) → gộp 1,79e-4, VN 4,17e-4; lr_gop: AdamW 1,79e-4 cố định"
+YOLO11s,0.45,0.475,0.458,0.024,0.007,0.245,0.271,0.235,"COCO, 244 ảnh val VN; lr auto: AdamW 0,01/(4+nc) → gộp 1,79e-4, VN 4,17e-4; lr_gop: AdamW 1,79e-4 cố định"

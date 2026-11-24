@@ -1,0 +1,82 @@
+{
+ "image": "cp_abc_anhGhep8_2.jpg",
+ "background": "anhGhep8.jpeg",
+ "background_external": true,
+ "background_dir": "nen_ghep",
+ "background_no_vn_logo_confirmed": true,
+ "creator": "abc",
+ "created_at": "2026-11-07T07:50:02.965Z",
+ "width": 4000,
+ "height": 3000,
+ "train_size": 1280,
+ "feather": true,
+ "n_existing": 0,
+ "pasted": [
+  {
+   "class_id": 3,
+   "class_name": "mbbank",
+   "crop": "c03_mbbank__vn20_p12_t2071__b3.png",
+   "crop_source_image": "vn20_p12_t2071",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 20,
+   "short_side_at_train_px": 15.8,
+   "box_xyxy_px": [
+    3144.6,
+    943.4,
+    3223.9,
+    992.7
+   ],
+   "yolo": [
+    3,
+    0.7960683746494515,
+    0.32269197072878575,
+    0.019812617909589107,
+    0.016429975827464204
+   ]
+  },
+  {
+   "class_id": 3,
+   "class_name": "mbbank",
+   "crop": "c03_mbbank__vn20_p12_t2071__b0.png",
+   "crop_source_image": "vn20_p12_t2071",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 20,
+   "short_side_at_train_px": 18.3,
+   "box_xyxy_px": [
+    3081,
+    933.8,
+    3138,
+    1002.3
+   ],
+   "yolo": [
+    3,
+    0.7773793778939507,
+    0.32269197072878575,
+    0.014263608268363669,
+    0.022821773229381885
+   ]
+  },
+  {
+   "class_id": 3,
+   "class_name": "mbbank",
+   "crop": "c03_mbbank__vn20_p12_t2071__b0.png",
+   "crop_source_image": "vn20_p12_t2071",
+   "crop_transparent": false,
+   "size_sqrt_area_at_train_px": 20,
+   "short_side_at_train_px": 18.3,
+   "box_xyxy_px": [
+    2105.8,
+    1436.8,
+    2162.9,
+    1505.3
+   ],
+   "yolo": [
+    3,
+    0.5335896758737128,
+    0.49034798104648475,
+    0.014263608268363669,
+    0.02282177322938196
+   ]
+  }
+ ]
+}

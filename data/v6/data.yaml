@@ -1,0 +1,58 @@
+path: "/sessions/rcw-01gpvquxjgd4bygm5dawzmsx/mnt/Đồ án/DATA_LOGOSPOT_52_20261102_v6_OFFLINE"
+train: images/train
+val: images/val
+test: images/test
+nc: 52
+names:
+  0: adidas
+  1: aldi
+  2: apple
+  3: becks
+  4: bmw
+  5: carlsberg
+  6: chimay
+  7: cocacola
+  8: corona
+  9: dhl
+  10: erdinger
+  11: esso
+  12: fedex
+  13: ferrari
+  14: ford
+  15: fosters
+  16: google
+  17: guinness
+  18: heineken
+  19: hp
+  20: milka
+  21: nvidia
+  22: paulaner
+  23: pepsi
+  24: rittersport
+  25: shell
+  26: singha
+  27: starbucks
+  28: stellaartois
+  29: texaco
+  30: tsingtao
+  31: ups
+  32: acb
+  33: agribank
+  34: bidv
+  35: mbbank
+  36: techcombank
+  37: vietcombank
+  38: vietinbank
+  39: vpbank
+  40: fpt
+  41: mobifone
+  42: viettel
+  43: vnpt
+  44: bitis
+  45: canifa
+  46: sabeco
+  47: vinfast
+  48: vinamilk
+  49: thtruemilk
+  50: yody
+  51: owen
