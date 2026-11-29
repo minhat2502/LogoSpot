@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔎 LogoSpot
+# LogoSpot
 
 **Nhận diện logo 52 thương hiệu (32 quốc tế + 20 Việt Nam) trong ảnh tự nhiên**
 YOLO26s ở 1280 px + suy luận cắt ô **SAHI-lọc** · web demo FastAPI chạy bằng một lệnh Docker
@@ -40,18 +40,18 @@ flowchart LR
     G --> H[Hộp + thương hiệu<br/>+ điểm tin cậy + độ trễ]
 ```
 
-## 📑 Mục lục
-1. [Kết quả](#1--kết-quả)
-2. [Dữ liệu](#2--dữ-liệu)
-3. [Hành trình cải tiến](#3--hành-trình-cải-tiến)
-4. [Kỷ luật thí nghiệm](#4--kỷ-luật-thí-nghiệm)
-5. [SAHI-lọc và đánh đổi độ trễ](#5--sahi-lọc-và-đánh-đổi-độ-trễ)
-6. [Chạy prototype](#6--chạy-prototype)
-7. [Cấu trúc repo](#7--cấu-trúc-repo)
-8. [Tái lập](#8--tái-lập)
-9. [Trọng số, giấy phép, nhóm](#9--trọng-số-giấy-phép-nhóm)
+## Mục lục
+1. [Kết quả](#1-kết-quả)
+2. [Dữ liệu](#2-dữ-liệu)
+3. [Hành trình cải tiến](#3-hành-trình-cải-tiến)
+4. [Kỷ luật thí nghiệm](#4-kỷ-luật-thí-nghiệm)
+5. [SAHI-lọc và đánh đổi độ trễ](#5-sahi-lọc-và-đánh-đổi-độ-trễ)
+6. [Chạy prototype](#6-chạy-prototype)
+7. [Cấu trúc repo](#7-cấu-trúc-repo)
+8. [Tái lập](#8-tái-lập)
+9. [Trọng số, giấy phép, nhóm](#9-trọng-số-giấy-phép-nhóm)
 
-## 1. 📊 Kết quả
+## 1. Kết quả
 
 Tập test LogoSpot v6.1 (580 ảnh, 1.818 hộp), pycocotools, trung bình hai seed:
 
@@ -68,7 +68,7 @@ Tập test LogoSpot v6.1 (580 ảnh, 1.818 hộp), pycocotools, trung bình hai 
 
 SAHI-lọc giúp nhiều nhất ở **logo nhỏ** (+0,067) và **thương hiệu Việt Nam** (+0,042); thương hiệu quốc tế gần như không đổi. Khoảng cách quốc tế – Việt Nam vẫn còn khoảng 0,10 AP.
 
-## 2. 🗂️ Dữ liệu
+## 2. Dữ liệu
 
 ![Các phiên bản dữ liệu](docs/figures/phien_ban_du_lieu.png)
 
@@ -79,39 +79,28 @@ SAHI-lọc giúp nhiều nhất ở **logo nhỏ** (+0,067) và **thương hiệ
 
 > Repo **không chứa ảnh**. Ảnh FlickrLogos-47 và ảnh web của thương hiệu không được phân phối lại; chỉ có manifest, nhãn do nhóm gán, mã và kết quả.
 
-### Gộp 52 lớp hay huấn luyện riêng hai bộ?
+### Gộp 52 lớp hay huấn luyện riêng từng bộ
 
-Để kiểm tra việc gộp hai bộ dữ liệu có làm giảm kết quả không, mỗi detector được huấn luyện thêm hai lần, mỗi lần **chỉ trên một bộ**: 32 lớp quốc tế (FlickrLogos-47) và 20 lớp Việt Nam. Sau đó chấm trên đúng phần validation tương ứng và so với mô hình gộp 52 lớp. Cấu hình mặc định, 640 px (RF-DETR-S 512 px), seed 42, pycocotools, validation v6.
+Mỗi mô hình cơ sở được huấn luyện ba cách: **gộp** cả 52 lớp, **riêng** 32 lớp quốc tế, và **riêng** 20 lớp Việt Nam. Bảng so sánh mAP@0.5:0.95 trên validation v6 (pycocotools), cấu hình mặc định, 640 px (RF-DETR-S 512 px), seed 42. Số trong ngoặc là chênh lệch so với mô hình gộp trên cùng nhóm.
 
-**Nhóm quốc tế** (336 ảnh val, lớp 1–32), mAP@0.5:0.95:
+| Mô hình | Gộp: tất cả | Gộp: quốc tế | Gộp: Việt Nam | Riêng quốc tế | Riêng Việt Nam | Riêng Việt Nam, cùng lr với gộp |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| YOLOv8s | 0,604 | 0,714 | 0,428 | 0,720 (+0,006) | 0,456 (+0,028) | 0,437 (+0,010) |
+| YOLOv9s | 0,614 | 0,721 | 0,443 | 0,728 (+0,006) | 0,469 (+0,026) | 0,436 (−0,007) |
+| YOLOv10s | 0,625 | 0,732 | 0,454 | 0,735 (+0,003) | 0,471 (+0,016) | 0,452 (−0,002) |
+| YOLO11s | 0,626 | 0,737 | 0,450 | 0,730 (−0,006) | 0,475 (+0,025) | 0,458 (+0,008) |
+| **YOLO26s** | **0,632** | **0,742** | **0,456** | 0,743 (+0,001) | 0,480 (+0,024) | 0,461 (+0,006) |
+| RT-DETR-L | 0,673 | 0,765 | 0,527 | 0,763 (−0,002) | 0,529 (+0,003) | 0,527 (+0,000) |
+| RF-DETR-S | 0,611 | 0,724 | 0,430 | 0,731 (+0,007) | 0,458 (+0,028) | – |
 
-| Mô hình | Gộp 52 lớp | Riêng 32 lớp | Chênh (riêng − gộp) |
-|---|:---:|:---:|:---:|
-| YOLO11s | 0,737 | 0,730 | −0,007 |
-| YOLO26s | 0,742 | 0,743 | +0,001 |
-| RT-DETR-L | 0,765 | 0,763 | −0,002 |
-| RF-DETR-S | 0,724 | 0,731 | +0,007 |
+- **Quốc tế:** gộp hay riêng cho kết quả gần như nhau (chênh trong khoảng ±0,007).
+- **Việt Nam:** mô hình riêng cao hơn khoảng 0,02–0,03, nhưng phần lớn do **learning rate**. Ultralytics tự chọn lr theo số lớp (AdamW 0,01/(4 + số lớp)): gộp 52 lớp nhận 1,79·10⁻⁴, riêng 20 lớp nhận 4,17·10⁻⁴. Khi cho mô hình riêng dùng cùng lr với mô hình gộp, chênh lệch còn −0,007 đến +0,010.
+- RF-DETR-S dùng lr cố định nên không có cột đối chứng; mức chênh +0,028 của mô hình này chưa được giải thích.
+- **Lựa chọn:** một mô hình chung 52 lớp. Chỉ chạy một lần trên mỗi ảnh, không cần biết trước ảnh thuộc nhóm nào, và không mất độ chính xác đáng kể. RT-DETR-L cao nhất nhưng chậm hơn khoảng 5 lần (68 ms so với 13 ms trên T4), nên nhóm chọn YOLO26s để tinh chỉnh tiếp.
 
-**Nhóm Việt Nam** (244 ảnh val, 20 lớp), mAP@0.5:0.95:
+Mã và số liệu: `experiments/09_gop_vs_train_rieng/` (tệp `so_sanh/*__metrics_val.json`, script `so_sanh/sosanh_*.py`).
 
-| Mô hình | Gộp 52 lớp | Riêng 20 lớp (lr tự động) | Riêng 20 lớp (cùng lr với gộp) |
-|---|:---:|:---:|:---:|
-| YOLOv8s | 0,429 | 0,456 (+0,026) | 0,437 (+0,008) |
-| YOLOv9s | 0,445 | 0,469 (+0,025) | 0,436 (−0,008) |
-| YOLOv10s | 0,455 | 0,470 (+0,016) | 0,452 (−0,003) |
-| YOLO11s | 0,450 | 0,475 (+0,024) | 0,458 (+0,007) |
-| YOLO26s | 0,456 | 0,480 (+0,024) | – |
-| RT-DETR-L | 0,527 | 0,529 (+0,002) | – |
-| RF-DETR-S | 0,430 | 0,458 (+0,028) | – |
-
-**Kết luận:**
-- Nhóm quốc tế: gộp hay riêng gần như bằng nhau (chênh trong khoảng ±0,007).
-- Nhóm Việt Nam: mô hình riêng cao hơn khoảng 0,02 ở cấu hình mặc định, nhưng phần lớn là do **learning rate**, không phải do gộp. Ultralytics tự chọn lr theo số lớp (AdamW 0,01/(4 + số lớp)): mô hình gộp nhận 1,79·10⁻⁴, mô hình riêng Việt Nam nhận 4,17·10⁻⁴. Khi huấn luyện mô hình riêng với **cùng lr của mô hình gộp** (thí nghiệm đối chứng, 4 mô hình YOLO), chênh lệch chỉ còn −0,008 đến +0,008. RT-DETR-L cũng chỉ chênh +0,002. Ngoại lệ là RF-DETR-S (+0,028): mô hình này dùng lr cố định, và số liệu gộp lấy từ bảng sàng lọc chứ không ghép cặp từng ảnh, nên chưa giải thích được bằng lr.
-- Vì vậy nhóm dùng **một mô hình chung 52 lớp**: chỉ cần chạy một lần trên mỗi ảnh và không phải biết trước ảnh thuộc nhóm nào.
-
-Mã và số liệu: `experiments/09_gop_vs_train_rieng/` (script chấm `so_sanh/sosanh_*.py`, bảng `so_sanh/so_sanh_gop_vs_rieng_*.csv`).
-
-## 3. 🧭 Hành trình cải tiến
+## 3. Hành trình cải tiến
 
 ![mAP qua các bước cải tiến](docs/figures/chuoi_cai_tien.png)
 
@@ -129,7 +118,7 @@ Phần lớn mức tăng đến từ **độ phân giải** và **cắt ô khi s
 
 **Đã thử nhưng không giữ:** E1, E2, E2b, E3, K1 (đầu dò P2), K2 (Coordinate Attention), A1 (augmentation giảm chất lượng), SAHI gộp NMM. Chẩn đoán và số liệu nằm trong `experiments/`.
 
-## 4. 🔒 Kỷ luật thí nghiệm
+## 4. Kỷ luật thí nghiệm
 
 - **Quy tắc ghi trước.** Ví dụ `SAHI_QUYET_DINH_TRUOC_TEST.json` (ghi lúc 22:48 ngày 09/11, trước khi chấm test) và `QUY_TAC_NHAN_CAI_TIEN.json` cho vòng cải tiến sau E7 (ngưỡng nhận: trung bình hai seed ≥ E7 + 0,005, thương hiệu Việt Nam không giảm, không seed nào thấp hơn E7).
 - **Khai báo số lần dùng test.** Test đã được dùng hai lần cho E7; được ghi rõ trong báo cáo, không mở thêm.
@@ -137,7 +126,7 @@ Phần lớn mức tăng đến từ **độ phân giải** và **cắt ô khi s
 - **Khóa checkpoint.** `e7_seed2026_best.pt` có SHA-256 `98ab54dc…cdf4`; server từ chối nạp nếu không khớp.
 - **Ngoại lệ được ghi nhận.** Khi chọn E6/E7 ngoài quy tắc ghi trước (ví dụ E7: Việt Nam +0,022, mAP +0,006, AP-small −0,003) thì nêu rõ là ngoại lệ.
 
-## 5. ⚖️ SAHI-lọc và đánh đổi độ trễ
+## 5. SAHI-lọc và đánh đổi độ trễ
 
 SAHI-lọc: ô 640×640 px chồng 25%, mỗi ô phóng lên 1280 px; từ các ô **chỉ giữ hộp có cạnh dài ≤ 64 px và không chạm biên trong của ô**, rồi gộp với kết quả ảnh đầy đủ bằng NMS theo lớp (IoU 0,6). Cách lọc này tránh việc logo lớn bị cắt đôi giữa hai ô.
 
@@ -150,7 +139,7 @@ SAHI-lọc: ô 640×640 px chồng 25%, mỗi ô phóng lên 1280 px; từ các 
 
 Prototype có chế độ **Tự động**: dùng SAHI-lọc, nhưng chuyển về một lượt khi cạnh dài của ảnh vượt 2.048 px (GPU) hoặc 1.440 px (CPU) để giữ độ trễ.
 
-## 6. 🐳 Chạy prototype
+## 6. Chạy prototype
 
 Prototype là một ứng dụng web: backend FastAPI phục vụ luôn giao diện HTML, nên **chỉ cần chạy một tiến trình rồi mở trình duyệt**.
 
@@ -225,7 +214,7 @@ python -m uvicorn app:app --host 127.0.0.1 --port 8000 --workers 1
 
 Trang Theo dõi tổng hợp: số ảnh, số lỗi, số logo theo thương hiệu, độ trễ trung vị/P95/lớn nhất kèm biểu đồ, chế độ thực dùng, P/R cộng dồn trên ảnh mẫu, và thông tin mô hình (checkpoint, SHA-256, thiết bị, VRAM). Số liệu giữ trong bộ nhớ và ghi nhật ký JSONL, **không cần Prometheus/Grafana hay cơ sở dữ liệu**; ảnh tải lên không được lưu.
 
-> ⚠️ **Điểm tin cậy không phải độ chính xác.** Ảnh tải lên không có nhãn nên không tính được độ chính xác riêng; trang hiển thị AP đã đo trên test v6.1 làm tham chiếu.
+> **Điểm tin cậy không phải độ chính xác.** Ảnh tải lên không có nhãn nên không tính được độ chính xác riêng; trang hiển thị AP đã đo trên test v6.1 làm tham chiếu.
 
 ### 6.5. API
 
@@ -258,7 +247,7 @@ python -m pytest tests -q
 
 Chi tiết kỹ thuật và kiểm thử tích hợp: [`prototype/README.md`](prototype/README.md).
 
-## 7. 🧱 Cấu trúc repo
+## 7. Cấu trúc repo
 
 ```
 data/
@@ -290,7 +279,7 @@ docs/figures/      biểu đồ minh họa trong README
 
 Một số script cũ còn đường dẫn tuyệt đối trên máy của nhóm (`D:\IUH\TGMT\Đồ án\...`); cần sửa trước khi chạy lại.
 
-## 8. 🔁 Tái lập
+## 8. Tái lập
 
 1. **Môi trường.** Python 3.13, PyTorch 2.11 (CUDA 12.8), Ultralytics 8.4.174, rfdetr 1.11.2, pycocotools. Huấn luyện trên Kaggle (2×Tesla T4), đo tốc độ trên 1×T4. Prototype dùng Python 3.11, PyTorch 2.14.1.
 2. **Dữ liệu.** Tải FlickrLogos-47 từ nguồn chính thức và ảnh Việt Nam theo nguồn trong manifest. Dựng v6 bằng `data/v6/provenance/build_v6.py`, áp `data/v6_1_overlay/` để có v6.1, kiểm bằng `SHA256SUMS.txt` và `DATASET_LOCK_*.json`.
@@ -298,7 +287,7 @@ Một số script cũ còn đường dẫn tuyệt đối trên máy của nhóm
 4. **Đánh giá và SAHI-lọc.** `experiments/08_v6_1_E6_E7_test_SAHI/SAHI/` (`run_raw2.py`, `merge.py`, `ev.py`, `boot.py`).
 5. **Demo.** Mục 6. Khi chạy GPU không qua Docker cần tắt TF32 để khớp luồng đánh giá.
 
-## 9. 📦 Trọng số, giấy phép, nhóm
+## 9. Trọng số, giấy phép, nhóm
 
 - **Trọng số:** `e7_seed2026_best.pt` (20 MB, SHA-256 `98ab54dc3de2800f97aef354b54209bdca8df72b671d9c5027466e49d7e0cdf4`) và gói dự đoán COCO trên validation/test ở [**Release v1.0**](https://github.com/minhat2502/LogoSpot/releases/tag/v1.0).
 - **Giấy phép:** mã nguồn MIT (`LICENSE`). Nhãn 20 thương hiệu Việt Nam do nhóm gán, dùng cho nghiên cứu và học tập. Logo và tên thương hiệu thuộc chủ sở hữu tương ứng. FlickrLogos-47 theo điều khoản của bộ dữ liệu gốc.
