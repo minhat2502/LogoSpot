@@ -31,6 +31,25 @@ Giới hạn upload:
 
 Ảnh vượt giới hạn bị từ chối, không bị thu nhỏ. Ảnh tải lên không được lưu lại.
 
+## 0. Chạy bằng Docker (khuyên dùng khi trình chiếu)
+
+Cần Docker Desktop (WSL2). Không cần cài Python hay `.venv`.
+
+```powershell
+cd "D:\IUH\TGMT\Đồ án\prototype"
+docker compose up --build
+```
+
+Lần đầu build mất vài phút (tải PyTorch). Khi `docker compose ps` báo `healthy`, mở:
+- http://localhost:8000: trang Nhận diện;
+- http://localhost:8000/monitor: trang Theo dõi;
+- http://localhost:8000/docs: tài liệu API.
+
+Dừng: `Ctrl+C` hoặc `docker compose down`. Nhật ký buổi trình chiếu ghi vào `ket_qua/nhat_ky_demo/` trên máy thật.
+
+Nếu Docker không thấy GPU, chạy bản CPU: `docker compose --profile cpu up --build logospot-cpu`.
+Checkpoint E7 không nằm trong image: tải `e7_seed2026_best.pt` ở [Release v1.0](https://github.com/minhat2502/LogoSpot/releases/tag/v1.0), đặt vào `prototype/weights/`; app vẫn kiểm SHA-256 như cũ. Ảnh mẫu có nhãn (`anh_mau_demo/`) không được phân phối; tự tạo bằng `tao_anh_mau_demo.py` nếu có dữ liệu, thiếu thì trang Nhận diện vẫn chạy.
+
 ## 1. Cài đặt (PowerShell, một lần)
 
 ```powershell

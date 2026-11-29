@@ -1,0 +1,48 @@
+# Chay:   docker compose up --build          (GPU RTX 3060, mac dinh)
+#         docker compose --profile cpu up --build logospot-cpu   (neu Docker khong thay GPU)
+# Mo:     http://localhost:8000  (neu cong bi chiem: $env:LOGOSPOT_PORT=8001 roi chay lai, mo cong 8001)
+
+x-logospot: &logospot
+  build: .
+  image: logospot-prototype:e7
+  ports:
+    - "127.0.0.1:${LOGOSPOT_PORT:-8000}:8000"
+  volumes:
+    # tai e7_seed2026_best.pt tu Releases va dat vao prototype/weights/
+    - ./weights:/weights:ro
+    # 24 anh mau co nhan (chi doc)
+    - ./anh_mau_demo:/app/anh_mau_demo:ro
+    # nhat ky buoi trinh chieu ghi ra may that
+    - ./ket_qua/nhat_ky_demo:/app/ket_qua/nhat_ky_demo
+  healthcheck:
+    test: ["CMD", "curl", "-fsS", "http://localhost:8000/api/health"]
+    interval: 10s
+    timeout: 5s
+    retries: 12
+    start_period: 60s
+  restart: unless-stopped
+
+services:
+  logospot:
+    <<: *logospot
+    container_name: logospot
+    environment:
+      LOGOSPOT_WEIGHTS: /weights/e7_seed2026_best.pt
+      LOGOSPOT_SHA256: 98ab54dc3de2800f97aef354b54209bdca8df72b671d9c5027466e49d7e0cdf4
+      LOGOSPOT_DEVICE: "0"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  logospot-cpu:
+    <<: *logospot
+    container_name: logospot
+    profiles: ["cpu"]
+    environment:
+      LOGOSPOT_WEIGHTS: /weights/e7_seed2026_best.pt
+      LOGOSPOT_SHA256: 98ab54dc3de2800f97aef354b54209bdca8df72b671d9c5027466e49d7e0cdf4
+      LOGOSPOT_DEVICE: cpu

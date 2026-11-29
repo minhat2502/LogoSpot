@@ -1,0 +1,9 @@
+.venv
+.pytest_cache
+__pycache__
+*.bak_*
+ket_qua
+anh dua len bao cao
+anh_kiem_thu
+tests
+*.bat

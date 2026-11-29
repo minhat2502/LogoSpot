@@ -125,7 +125,7 @@ function showEval(res,used){const el=$('#evalbar'),ev=res.evaluation;el.replaceC
  else{const ref=(health||{}).reference_ap||{};add(`Ảnh tải lên không có nhãn nên không tính được độ chính xác cho riêng ảnh này. AP đã đo trên test v6.1: Tự động <b>${vn(ref.auto,3)}</b> · SAHI-lọc <b>${vn(ref.sahi,3)}</b> · Một lượt <b>${vn(ref.single,3)}</b>.<small>Điểm tin cậy cạnh mỗi logo là điểm của mô hình, không phải độ chính xác. Chọn ảnh mẫu có nhãn để xem chấm đúng/sai.</small>`);}
  el.hidden=false;}
 fetch('/api/samples').then(r=>r.json()).then(j=>{const sel=$('#sample');(j.samples||[]).forEach(s=>{const o=document.createElement('option');o.value=s.id;o.textContent=`${s.id} · ${s.group==='vn'?'Việt Nam':'Quốc tế'} · ${s.n_gt} logo · ${s.width}×${s.height}`;sel.append(o);});if(!(j.samples||[]).length)$('.sample-pick').hidden=true;}).catch(()=>{$('.sample-pick').hidden=true;});
-fetch('/api/health').then(r=>r.json()).then(h=>{health=h;const el=$('#health');el.className=h.ok?'ready':'error';el.textContent=h.ok?`● Mô hình sẵn sàng · ${h.device}`:'Mô hình chưa sẵn sàng: '+(typeof h.error==='string'?h.error:'Không nạp được mô hình');}).catch(()=>{$('#health').className='error';$('#health').textContent='Không kết nối được máy chủ';});
+function loadHealth(){fetch('/api/health').then(r=>r.json()).then(h=>{health=h;const el=$('#health');el.className=h.ok?'ready':'error';el.textContent=h.ok?`● Mô hình sẵn sàng · ${h.device}`:'Mô hình chưa sẵn sàng: '+(typeof h.error==='string'?h.error:'Không nạp được mô hình');if(!h.ok)setTimeout(loadHealth,3000);}).catch(()=>{$('#health').className='error';$('#health').textContent='Không kết nối được máy chủ';setTimeout(loadHealth,3000);});}loadHealth();
 </script>
 </body>
 </html>

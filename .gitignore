@@ -24,3 +24,7 @@ kaggle.json
 .env
 # Nhật ký chạy demo
 prototype/ket_qua/nhat_ky_demo/
+
+# Hinh minh hoa do nhom ve (bieu do, so do), khong chua anh du lieu
+!docs/figures/*.png
+.pytest_cache/
