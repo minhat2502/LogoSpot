@@ -79,6 +79,38 @@ SAHI-lọc giúp nhiều nhất ở **logo nhỏ** (+0,067) và **thương hiệ
 
 > Repo **không chứa ảnh**. Ảnh FlickrLogos-47 và ảnh web của thương hiệu không được phân phối lại; chỉ có manifest, nhãn do nhóm gán, mã và kết quả.
 
+### Gộp 52 lớp hay huấn luyện riêng hai bộ?
+
+Để kiểm tra việc gộp hai bộ dữ liệu có làm giảm kết quả không, mỗi detector được huấn luyện thêm hai lần, mỗi lần **chỉ trên một bộ**: 32 lớp quốc tế (FlickrLogos-47) và 20 lớp Việt Nam. Sau đó chấm trên đúng phần validation tương ứng và so với mô hình gộp 52 lớp. Cấu hình mặc định, 640 px (RF-DETR-S 512 px), seed 42, pycocotools, validation v6.
+
+**Nhóm quốc tế** (336 ảnh val, lớp 1–32), mAP@0.5:0.95:
+
+| Mô hình | Gộp 52 lớp | Riêng 32 lớp | Chênh (riêng − gộp) |
+|---|:---:|:---:|:---:|
+| YOLO11s | 0,737 | 0,730 | −0,007 |
+| YOLO26s | 0,742 | 0,743 | +0,001 |
+| RT-DETR-L | 0,765 | 0,763 | −0,002 |
+| RF-DETR-S | 0,724 | 0,731 | +0,007 |
+
+**Nhóm Việt Nam** (244 ảnh val, 20 lớp), mAP@0.5:0.95:
+
+| Mô hình | Gộp 52 lớp | Riêng 20 lớp (lr tự động) | Riêng 20 lớp (cùng lr với gộp) |
+|---|:---:|:---:|:---:|
+| YOLOv8s | 0,429 | 0,456 (+0,026) | 0,437 (+0,008) |
+| YOLOv9s | 0,445 | 0,469 (+0,025) | 0,436 (−0,008) |
+| YOLOv10s | 0,455 | 0,470 (+0,016) | 0,452 (−0,003) |
+| YOLO11s | 0,450 | 0,475 (+0,024) | 0,458 (+0,007) |
+| YOLO26s | 0,456 | 0,480 (+0,024) | – |
+| RT-DETR-L | 0,527 | 0,529 (+0,002) | – |
+| RF-DETR-S | 0,430 | 0,458 (+0,028) | – |
+
+**Kết luận:**
+- Nhóm quốc tế: gộp hay riêng gần như bằng nhau (chênh trong khoảng ±0,007).
+- Nhóm Việt Nam: mô hình riêng cao hơn khoảng 0,02 ở cấu hình mặc định, nhưng phần lớn là do **learning rate**, không phải do gộp. Ultralytics tự chọn lr theo số lớp (AdamW 0,01/(4 + số lớp)): mô hình gộp nhận 1,79·10⁻⁴, mô hình riêng Việt Nam nhận 4,17·10⁻⁴. Khi huấn luyện mô hình riêng với **cùng lr của mô hình gộp** (thí nghiệm đối chứng, 4 mô hình YOLO), chênh lệch chỉ còn −0,008 đến +0,008. RT-DETR-L cũng chỉ chênh +0,002. Ngoại lệ là RF-DETR-S (+0,028): mô hình này dùng lr cố định, và số liệu gộp lấy từ bảng sàng lọc chứ không ghép cặp từng ảnh, nên chưa giải thích được bằng lr.
+- Vì vậy nhóm dùng **một mô hình chung 52 lớp**: chỉ cần chạy một lần trên mỗi ảnh và không phải biết trước ảnh thuộc nhóm nào.
+
+Mã và số liệu: `experiments/09_gop_vs_train_rieng/` (script chấm `so_sanh/sosanh_*.py`, bảng `so_sanh/so_sanh_gop_vs_rieng_*.csv`).
+
 ## 3. 🧭 Hành trình cải tiến
 
 ![mAP qua các bước cải tiến](docs/figures/chuoi_cai_tien.png)
